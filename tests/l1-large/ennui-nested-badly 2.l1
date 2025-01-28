@@ -1,6 +1,0 @@
-//test error
-
-/* should /* have /* counted */ better */
-int main() {
-	return 1;
-}

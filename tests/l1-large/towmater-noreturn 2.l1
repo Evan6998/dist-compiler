@@ -1,7 +1,0 @@
-//test error
-
-int main() {
-    int meow = 1;
-    int nya = 2;
-    nya += meow;
-}

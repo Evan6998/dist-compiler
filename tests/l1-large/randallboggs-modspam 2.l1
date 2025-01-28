@@ -1,9 +1,0 @@
-//test return 0
-//Test for repeated mod instructions
-
-int main () {
-    int mod;
-    
-    mod = 5 % 5 % 5 % 5 % 10 % 4;
-    return mod;
-}

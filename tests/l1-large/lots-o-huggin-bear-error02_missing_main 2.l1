@@ -1,9 +1,0 @@
-//test error
-// missing main
-
-int pain() {
-    int pain = 15-611;
-    return pain;
-}
-
-

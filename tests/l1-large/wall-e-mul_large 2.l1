@@ -1,9 +1,0 @@
-//test return -1
-
-int main() {
-    int a = 1073741824;
-    int b = a * 2;
-    int c = b + 2147483647;
-
-    return c;
-}

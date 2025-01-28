@@ -1,9 +1,0 @@
-//test div-by-zero
-// division by zero
-
-int main() {
-    int a = 10;
-    int b = a-10;
-    int c = a / b;
-    return c;
-}

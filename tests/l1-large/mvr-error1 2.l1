@@ -1,8 +1,0 @@
-//test error
-//left operation
-
-int main () {
-    int a = 1;
-    a * a = a * 10000;
-    return a;
-}

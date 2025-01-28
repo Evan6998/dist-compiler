@@ -1,7 +1,0 @@
-//test error
-
-int main () {
-    int sdgklerjdfkldjhgdfklhjdklfjksledjfskdlgjdfklhjlkfdgjsldksdglkcjlkfgjkdflsdlkgfjskldgjkdlfgjdfklgjlksdjflksdjfkljgkldfjhlk = 45;
-    int sdgklerjdfkldjhgdfklhjdklfjksledjfskdlgjdfklhjlkfdgjsldksdglkcjlkfgjkdflsdlkgfjskldgjkdlfgjdfklgjlksdjflksdjfkljgkldfjhkk = 46;
-    return sdgklerjdfkldjhgdfklhjdklfjksledjfskdlgjdfklhjlkfdgjsldksdglkcjlkfgjkdflsdlkgfjskldgjkdlfgjdfklgjlksdjflksdjfkljgkldfjfkk;
-}

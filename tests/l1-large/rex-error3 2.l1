@@ -1,7 +1,0 @@
-//test error
-// keyword
-int main()
-{
-  int struct = 0
-  return struct;
-}

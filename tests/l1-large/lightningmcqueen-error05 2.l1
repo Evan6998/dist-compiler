@@ -1,8 +1,0 @@
-//test error
-//type mismatch
-//expected return type: int
-//found return type: void
-
-int main(){
-    return;
-}

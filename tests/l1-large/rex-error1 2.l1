@@ -1,7 +1,0 @@
-//test error
-// undeclared var
-
-int main()
-{
-  return z;
-}

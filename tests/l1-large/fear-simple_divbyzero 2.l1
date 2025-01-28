@@ -1,9 +1,0 @@
-//test div-by-zero
-
-int main() {
-    int x = 0 + 10;
-    int y = x % 10;
-
-    // 20 / (0 * 2) = 20/0
-    return 20 / (y * 2);
-}

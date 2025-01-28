@@ -1,6 +1,0 @@
-//test div-by-zero
-// division error 
-int main()
-{
-  return 0 % 0;
-}

@@ -1,5 +1,0 @@
-//test error
-
-int main() { 
-    int one = 2 ++ 4;
-    return one; }

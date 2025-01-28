@@ -1,9 +1,0 @@
-//test error
-// undeclared variable
-
-int main() [
-    int a = 10;
-    int b = a * a;
-    int c = 3 * b;
-    return d;
-]

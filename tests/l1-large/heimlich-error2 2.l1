@@ -1,8 +1,0 @@
-//test error
-// return undeclared
-
-int main()
-{
-  int x;
-  return x;
-}

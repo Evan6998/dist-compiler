@@ -1,8 +1,0 @@
-//test error
-
-int main(){
-    // this is bad, too large, hohoho
-    int y = 11111111111111111111;
-    return y;
-}
-

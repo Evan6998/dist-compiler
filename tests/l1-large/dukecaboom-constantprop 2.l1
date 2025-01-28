@@ -1,7 +1,0 @@
-//test return -235
-
-int main() {
-    int a = 54;
-    int b = 5 * 25 / (22 - a + 7);
-    return b - 7 * 33 + 1;
-}

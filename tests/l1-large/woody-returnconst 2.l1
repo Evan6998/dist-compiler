@@ -1,6 +1,0 @@
-//test return 35
-
-int main()
-{
-  return 5 * 7 * (2 - 1);
-}

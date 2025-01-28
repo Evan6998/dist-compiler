@@ -1,8 +1,0 @@
-//test return 4
-
-int main(){
-    int x = - - - 5;
-    int y = 4;
-    
-    return y % x;
-}
