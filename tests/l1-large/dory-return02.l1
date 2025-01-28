@@ -1,0 +1,9 @@
+//test return -60
+// Test nested expressions
+int main() {
+    int a;
+    int b;
+    a = 12 * -5;
+    b = a * 2;
+    return a;
+}

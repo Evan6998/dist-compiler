@@ -1,0 +1,6 @@
+//test error
+// missing closing bracket
+
+int main() {
+  int a = 0;
+  return a;

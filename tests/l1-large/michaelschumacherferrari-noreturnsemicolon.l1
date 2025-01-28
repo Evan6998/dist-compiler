@@ -1,0 +1,22 @@
+//test error
+// missing semicolon
+int main()
+{
+  int m;
+  int n;
+  int o;
+  int p;
+  int q;
+  int r;
+  int s;
+  int t;
+  int u;
+  int v;
+  int w;
+
+  n = 2;
+  o = 3;
+  p = 4;
+
+  return p
+}

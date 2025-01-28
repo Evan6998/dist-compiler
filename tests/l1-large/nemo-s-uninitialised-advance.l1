@@ -1,0 +1,14 @@
+//test return 5
+
+int main() {
+    int a = 1;
+    int b = 5;
+    int c = b / a;
+
+    // uninteresing analysis
+    int d;
+    return c;
+
+    int k;
+    int y = d / 5;
+}

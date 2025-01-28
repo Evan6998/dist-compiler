@@ -1,0 +1,19 @@
+//test return 4
+// test dynamic semantics
+int main()
+{
+  int x;
+  int y;
+  int z;
+
+  x = 0;
+  x += 100;
+  y = 10;
+  x -= y;
+  x *= 1;
+  y -= 1;
+  x /= y;
+  z = 6;
+  x %= z;
+  return x; // (0 + 100 - 10) / 9 % 6 = 4
+}

@@ -1,0 +1,9 @@
+//test error
+// reserved keywords
+
+int main() {
+    int struct = 15411;
+    return struct;
+}
+
+

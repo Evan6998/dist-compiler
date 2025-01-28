@@ -1,0 +1,10 @@
+//test return 99
+int main()
+{
+  int a;
+  a = 11;
+  int b;
+  b = 9;
+  return a * b;
+  return 1;
+}

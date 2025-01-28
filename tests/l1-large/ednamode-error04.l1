@@ -1,0 +1,9 @@
+//test error
+// undeclared variable
+
+int main()
+{
+    int a;
+    a = b;
+    return 1;
+}

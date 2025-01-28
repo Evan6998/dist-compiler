@@ -1,0 +1,10 @@
+//test div-by-zero
+//modular arithmetic with division by zero
+
+int main() {
+    int i = 9;
+    int j = 0;
+    int k = 0;
+    k = i % j;
+    return k;
+}

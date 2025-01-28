@@ -1,0 +1,31 @@
+//test return 16
+
+int main() {
+    {
+        int x1 = 1;
+        int x2 = x1 + x1;
+        int x4 = x2 * x2;
+        int x8 = (2 * x4); 
+        int x16 = x8 + x8;
+        return x16;
+        return 12;
+{
+    int y1 = 1;
+    int y2 = y1 + y1;
+    int y4 = y2 * y2;
+    int y8 = (2 * y4); 
+    return y8;
+
+    int z1 = 1;
+    int z2 = z1 + z1;
+    int z4 = z2 * z2;
+    return z4;
+{
+    return 7;
+}
+}
+
+    }
+
+
+}

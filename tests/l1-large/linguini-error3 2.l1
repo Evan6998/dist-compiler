@@ -1,0 +1,14 @@
+//test error
+
+// compile time error
+// uses uninitialized variable
+
+int main(){
+
+    int x;
+    int y = 10;
+    int z = x / y;
+
+    return z;
+
+}

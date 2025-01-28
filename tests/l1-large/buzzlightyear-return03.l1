@@ -1,0 +1,6 @@
+//test return 0
+// test goofy signed division, negation, and mod
+int main()  
+{  
+    return -(-((-0xFFF / 0x55) / 0xFFFF6 % -67)) / -6;
+}

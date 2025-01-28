@@ -1,0 +1,12 @@
+//test error
+
+int main() {
+  int x = 10;
+  int void = 12;
+  int z = 14;
+
+  x += z;
+  z -= y;
+
+  return z;
+}

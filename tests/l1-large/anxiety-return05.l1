@@ -1,0 +1,9 @@
+//test return 1
+//the control flow after return does not have a return statement
+
+int main() {
+    return 1;
+    int x;
+    x = 0;
+    x = x + 1;
+}

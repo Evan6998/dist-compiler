@@ -1,0 +1,14 @@
+//test error
+
+int main() {
+    int a = 54;
+    int b = 9;
+    int c = a / 5;
+    int d = b * c;
+    int e = d * c * b * a;
+    int f = e / a;
+    int g = f + e;
+    int h = 1000/405;
+    int i  = h * 75 * 83;
+    return d + i2 - 30;
+}

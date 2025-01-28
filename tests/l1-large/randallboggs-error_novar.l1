@@ -1,0 +1,10 @@
+//test error
+//Use a variable that hasn't been properly declared
+
+int main () {
+    int one;
+    int two;
+
+    three = one + two;
+    return three;
+}

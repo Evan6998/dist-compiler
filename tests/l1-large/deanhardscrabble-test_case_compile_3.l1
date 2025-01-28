@@ -1,0 +1,9 @@
+//test error
+
+int main (){
+    // Simple test returning an out of scope variable
+    {
+        int a = 5;
+    }
+    return a;
+}

@@ -1,0 +1,8 @@
+//test return 1
+int main () {
+  int hex1 = 0xabcedf;
+  int hex2 = 0XABCDEF;
+  int hex3 = 0xffffffff;
+  int hex4 = 2147483647;
+  return hex1 / hex2;
+}

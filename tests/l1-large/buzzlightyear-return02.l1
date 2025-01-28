@@ -1,0 +1,32 @@
+//test return 200
+// test more mixed arithmetic operations with stack alloc
+int main()  
+{  
+    int a = 10;  
+    int b = 3;  
+    int c = 7;  
+    int d = 4;  
+    int e = -2;  
+    int f = 8;  
+    int g = 5;  
+    int h = 12;  
+    int i = 6;  
+    int j = -9;  
+    int k = 15;  
+    int l = 11;  
+    int m = 14;  
+    int n = 1;  
+    int o = 0;  
+    int p = -5;  
+
+    int result1 = (a * b) + (c / d) - (e % f) + (g * h) / (i + j) - (k % l);  
+    int result2 = (m * n) + (o / p) - (a % b) + (c * d) / (e + f) - (g % h);  
+    int result3 = (i * j) + (k / l) - (m % n) + (o * p) / (a + b) - (c % d);  
+    int result4 = (e * f) + (g / h) - (i % j) + (k * l) / (m + n) - (o % p);  
+    int result5 = (a * c) + (b / d) - (e % g) + (f * h) / (i + j) - (k % m);  
+    int result6 = (n * o) + (p / a) - (b % c) + (d * e) / (f + g) - (h % i);  
+    int result7 = (f * g) + (h / i) - (j % k) + (l * m) / (n + o) - (p % a);  
+
+    return result1 + result2 + result3 + result4  
+                     + result5 + result6 + result7;
+}

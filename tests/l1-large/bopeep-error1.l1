@@ -1,0 +1,9 @@
+//test error
+
+void what_is_this() {
+    return 10;
+}
+
+int main() {
+    return 11;
+}

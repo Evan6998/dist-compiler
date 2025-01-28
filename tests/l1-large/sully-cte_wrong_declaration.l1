@@ -1,0 +1,6 @@
+//test error
+
+int main(){
+    imt w = 1;
+    return w;
+}

@@ -1,0 +1,20 @@
+//test return 1
+
+int main() {
+
+    int x = 5;
+    int y = 10;
+    int z = x + y; // 15
+
+    // All 5 required arithmetic 'shortcuts'
+    z -= 2; // 13
+    x += 1; // 6
+    x /= 2; // 3
+    z %= 2; // 1
+    y *= 5; // 50
+
+    int w = y * z; // 50
+
+    // 50 / 50 = 1
+    return w / 50;
+}

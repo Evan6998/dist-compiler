@@ -1,0 +1,8 @@
+//test return -2147483647
+// test ind max signed div by -1
+int main()  
+{  
+    int INT_MAX = 0x7FFFFFFF;  
+    int INT_MIN = 0x80000000;  
+    return INT_MAX / -1;
+}

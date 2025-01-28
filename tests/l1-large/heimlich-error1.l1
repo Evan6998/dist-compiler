@@ -1,0 +1,7 @@
+//test error
+// return undeclared
+
+int main()
+{
+  return x;
+}

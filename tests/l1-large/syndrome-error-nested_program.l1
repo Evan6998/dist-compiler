@@ -1,0 +1,11 @@
+//test error
+// cannot have nested main functions
+
+int main()
+{
+  int main()
+  {
+    return 1;
+  }
+}
+

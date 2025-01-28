@@ -1,0 +1,7 @@
+//test return 2147483647
+
+int main() {
+    int x = 2147483646;
+
+    return x+1;
+}

@@ -1,0 +1,14 @@
+//test return -105
+//test negative numbers
+
+int main() {
+    int a;
+    int b;
+    int c;
+    a = 3; 
+    b = 15; 
+    c = 123;
+    int d;
+    d = a + b;
+    return d - c;
+}

@@ -1,0 +1,33 @@
+//test return 0
+
+int main() {
+    int x = 2; 
+    int y = x*x;
+    int z = y*y;
+    int a = z*z;
+    int b = a*a; 
+    int c = x * y * z * a * b; 
+    c -= 1;
+    int d = 0x80000000;
+    d += c;
+    int e = x + y + z + a + b + c + d; 
+
+    int x_plus_1 = x;
+    int y_plus_1 = y;
+    int z_plus_1 = z;
+    int a_plus_1 = a;
+    int b_plus_1 = b;
+    int c_plus_1 = c;
+
+    c_plus_1 += 1; 
+    b_plus_1 += 1;
+    a_plus_1 += 1; 
+    z_plus_1 += 1; 
+    y_plus_1 += 1;
+    x_plus_1 += 1;
+
+    int result = x * y * z * a * b * c * x_plus_1 * y_plus_1 * z_plus_1 * a_plus_1 * b_plus_1 * c_plus_1 * e;
+    result *= d;
+
+    return result;
+}

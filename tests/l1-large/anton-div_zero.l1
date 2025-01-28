@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int main()
+{
+    int x = 5000000;
+    int y = 1;
+    int z = x/(y-1);
+    return z;
+}

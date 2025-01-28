@@ -1,0 +1,14 @@
+//test return 8
+// test arithmetic operation with binop and asnop
+
+int main() { 
+    int a;
+    int b;
+    int c;
+    a = 20;
+    b = 5;
+    c = 4;
+    b += c;
+    c *= a / b;
+    return c;
+}

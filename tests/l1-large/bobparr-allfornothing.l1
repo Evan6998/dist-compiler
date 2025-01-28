@@ -1,0 +1,15 @@
+//test div-by-zero
+int main() {
+   /* testing everything
+    * (at least a lot of things)
+    */
+   int x = -1;
+   x += 5;
+   x = x*x - x;
+   int y = x % 5;
+   y = (x + 1 * y + 1) / 4;
+   y *= 0xA;
+   x -= y;
+   x /= x - x;
+   return 0;
+}

@@ -1,0 +1,10 @@
+//test return 1
+
+int main () {
+    int x = 0;
+    int y = 1;
+    int z = 3;
+    int a = x + y * z;
+    return a - 2;
+    return 7;
+}

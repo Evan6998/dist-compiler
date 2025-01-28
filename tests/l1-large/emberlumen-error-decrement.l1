@@ -1,0 +1,5 @@
+//test error
+int main () {
+  int x = 5;
+  return --x;// should have '--' lexed and raise a parser error
+}

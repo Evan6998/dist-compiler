@@ -1,0 +1,10 @@
+//test div-by-zero
+// division by 0
+int main()
+{  
+  int x;
+  x = 31337;  
+  int j;
+  j = x * 0;
+  return 99 / (j + ((x - x) - (x - x)));  
+}

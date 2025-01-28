@@ -1,0 +1,37 @@
+//test return 70 
+
+int main() {
+    int a = 1;
+    int b = 2;
+    int c = 3; 
+    int d = 4; 
+    int e = 5; 
+    int f = 6;
+    int g = 7;
+
+    int aa = a;
+    int ab = b; 
+    int ac = c;
+    int ad = d;
+    int ae = e;
+    int af = f;
+    int ag = g;
+    
+    a = 10;
+    b = 20; 
+    c = 30; 
+    d = 40; 
+    e = 50; 
+    f = 60;
+    g = 70;
+
+    int a_div_aa = a / aa;
+    int b_div_ab = b / ab;
+    int c_div_ac = c / ac;
+    int d_div_ad = d / ad;
+    int e_div_ae = e / ae;
+    int f_div_af = f / af;
+    int g_div_ag = g / ag;
+
+    return a_div_aa + b_div_ab + c_div_ac + d_div_ad + e_div_ae + f_div_af + g_div_ag;
+}

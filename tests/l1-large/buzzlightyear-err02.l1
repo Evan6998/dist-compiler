@@ -1,0 +1,15 @@
+//test error
+
+int main()
+{
+  int DONALD;
+  int DUCK;
+
+  DONALD = 5;
+  DUCK = 3;
+
+  int GOOFY;
+  GOOFY = DONALD + DUCK += 4;
+
+  return GOOFY;
+}

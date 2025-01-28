@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int main (){
+    // Testing comment: Testing whether or not the order of precedence is being correctly followed; if so runtime error occurs
+    int a;
+    int min_val = -2147483648;
+
+    int b = 8; int c = 13; int d = 5;
+    a = -(b + c - d * 4);
+
+    return min_val / a;
+}

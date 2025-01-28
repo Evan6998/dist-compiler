@@ -1,0 +1,38 @@
+//test return 2337535
+// just a comment test
+/*
+Another comment test
+but over multiple lines
+
+
+*/
+
+// // double comment
+
+/*
+nested comment 1
+/*
+nested comment 2
+*/
+*/
+
+
+int main()
+{
+    int x10 = 20;
+    {
+        int x1;
+        int x2;
+        int x3;
+        int x4;
+        int x5 = -45;
+        int x6 = 0;
+        int x7 = -x5;
+        x5 -= x6;
+        x4 = x5%x5+x6-x7;
+        x3 = 0x23AaFf;
+        x2 = x3/(x6+1);
+        return x3;
+        return x4;
+    }
+}

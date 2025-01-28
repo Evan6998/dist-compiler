@@ -1,0 +1,7 @@
+//test return -37
+
+int main() { 
+    int i = 5;
+    int k = 10;
+    return (i+k) * (i-k) / 2;
+}

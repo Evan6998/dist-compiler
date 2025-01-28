@@ -1,0 +1,10 @@
+//test div-by-zero
+int main()
+{
+  int x;
+
+
+  x = 5;
+  x %= 0;     // modulo by zero error
+  return x;
+}

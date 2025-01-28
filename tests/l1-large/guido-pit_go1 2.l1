@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int main () {
+    int luigi = 0;
+    int fiat = 500;
+    int casa = 0xca5a;
+    int della = 0xde11a;
+    int tires = casa % della;
+    fiat = (della * tires) % fiat;
+    fiat /= luigi;
+    int python = 1000;
+    int isdabest = 10000000;
+    int thetruth = python + isdabest;
+    return thetruth;
+}

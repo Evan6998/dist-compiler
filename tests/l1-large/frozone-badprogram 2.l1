@@ -1,0 +1,6 @@
+//test error
+
+int main(){
+    3 = x;
+    return 1231231231231231232;
+}

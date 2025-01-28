@@ -1,0 +1,5 @@
+//test error
+int main () {
+  int 6aaa = 1; // illegal identifier
+  return 6aaa;
+}

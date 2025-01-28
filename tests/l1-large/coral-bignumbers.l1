@@ -1,0 +1,7 @@
+//test return 100020001
+
+int main() { 
+    int i = 10000;
+    int k = 10000;
+    return i + k + (i - k) + (i * k) + (i / k);
+}

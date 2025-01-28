@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int main() {
+    int a = 0;
+    int b = 53;
+    int c = 88;
+    int d = 99;
+    int e = 22;
+    int f = 10003;
+    int g = 45;
+    int h = 65;
+    int i = 245;
+    int j = 243;
+    return 256 / (a * b * c * d * e * f * g * h * i * j);
+}

@@ -1,0 +1,10 @@
+//test error
+// variable name using reserved keyword
+
+int main()
+{
+  int struct;
+  struct = 0;
+  return struct;
+}
+

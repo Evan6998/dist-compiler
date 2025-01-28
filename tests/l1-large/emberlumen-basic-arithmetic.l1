@@ -1,0 +1,7 @@
+//test return 16
+int main () {
+  int num = 8;
+  int base = 1;
+  num = num * 4 / 2 + 8 - 8;
+  return num;
+}

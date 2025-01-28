@@ -1,0 +1,7 @@
+//test error
+//undeclared variable error after return still results in compilation error
+
+int main() {
+    return 0;
+    x = 1;
+}

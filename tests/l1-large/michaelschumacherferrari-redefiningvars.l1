@@ -1,0 +1,19 @@
+//test return 15
+// testing redefining the same vars multiple times
+int main()
+{
+  int x;
+  int y;
+
+  x = 5;
+  y = 10;
+  x = 10;
+  y = 5;
+  x = 3;
+  y = 12;
+  int z;
+
+  z = x + y;
+
+  return z;
+}

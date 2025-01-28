@@ -1,0 +1,6 @@
+//test div-by-zero
+
+int main(){
+    int d = 0;
+    return 15411 % d;
+}

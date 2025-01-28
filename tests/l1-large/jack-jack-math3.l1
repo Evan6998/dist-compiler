@@ -1,0 +1,17 @@
+//test return 8
+//tests arithmetic operations
+int main(){
+    int a;
+    int b;
+    int c;
+    int d;
+    int e;
+
+    a = 1;
+    b = 2;
+    c = a * b;
+    d = c * b;
+    e = c * d;
+
+    return e;
+}

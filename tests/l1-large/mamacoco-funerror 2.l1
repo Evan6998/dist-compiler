@@ -1,0 +1,7 @@
+//test error
+// VALIDATED
+
+int main() {
+    error("functions are values!");
+    return 0;
+}

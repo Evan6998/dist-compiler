@@ -1,0 +1,14 @@
+//test return 16
+int main () {
+  int a = 8;
+  int b = 4;
+  int c = 2;
+  int d = 8 / 8;
+  a += b;
+  a -= b;
+  a *= b;
+  a /= b;  // a = 8
+  c %= b;  // c = 2
+  a *= c;  // 8 * 2
+  return a;
+}

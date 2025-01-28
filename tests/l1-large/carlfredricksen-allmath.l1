@@ -1,0 +1,17 @@
+//test return -39
+
+int main() {
+	int x = 5; 
+	int y = -x;
+	int z = x*y; 
+	int a = x * y + z; 
+	a += x;
+	x *= 0xA;
+	int b = 20 / 2;
+	int c = 21 % 5; 
+	c %= 2; 
+	x /= 2; 
+	
+	int result = x + y + z + a + b + c;
+	return result;
+}

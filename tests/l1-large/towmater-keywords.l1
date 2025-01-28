@@ -1,0 +1,8 @@
+//test error
+
+int main() {
+    int return = 122;
+    int typedef = 122;
+    int if = 122;
+    return return;
+}

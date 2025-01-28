@@ -1,0 +1,15 @@
+//test error
+
+int main() {
+    int a = 11;
+    int b = -8;
+    int w = (4 % 2) + 2 * 21 / (22 - a - 55);
+    int d = -4;
+    int e = 6;
+    int g = 4;
+    int i = 2;
+    int h = 62;
+    int one = 1;
+    int k = e * one;
+    int z = a * b * c * e * f * g * h * k;
+}

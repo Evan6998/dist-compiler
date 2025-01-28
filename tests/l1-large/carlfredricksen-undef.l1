@@ -1,0 +1,9 @@
+//test error
+
+int main() {
+    undef = 0x7FFFFFFF;
+    int temp1 = 0x800000000;
+    int undef = 0x7FFFFFFF;
+
+    return temp1 + undef;
+}

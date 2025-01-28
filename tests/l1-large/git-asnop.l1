@@ -1,0 +1,11 @@
+//test error
+// text failed asnop
+int main() {
+  int a;
+  int b;
+
+  a = 3;
+  b /= a;
+
+  return b;
+}

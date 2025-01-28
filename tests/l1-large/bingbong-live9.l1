@@ -1,0 +1,10 @@
+//test div-by-zero
+int main() {
+    int x = 5;
+    int y = 6;
+    int z = 8 + x;
+    int w = 11 + y;
+    int wff = x + y * z - w;
+    int feof = x * z - wff + w;
+    return feof / (5 + (-5));
+}

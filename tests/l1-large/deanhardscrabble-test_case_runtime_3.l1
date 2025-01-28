@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main (){
+    // Testing comment: Testing -- operator
+    
+    int b = 1;
+    int a = --b;
+
+    return 2/a;
+}

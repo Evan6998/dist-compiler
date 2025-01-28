@@ -1,0 +1,11 @@
+//test return 1
+int main() {
+    int a = 1;
+    int b = a;
+    int c = b;
+    int d = c;
+    int e = d;
+    int f = e;
+    int g = f;
+    return g;
+}

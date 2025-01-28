@@ -1,0 +1,4 @@
+//test error
+int main() {
+  return unknown_variable; // undefined variable
+}

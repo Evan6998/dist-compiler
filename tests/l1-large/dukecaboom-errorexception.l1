@@ -1,0 +1,18 @@
+//test error
+
+int main() {
+    int y = 25;
+    int x = 5 * 5;
+    int z = 54;
+    b = 5 * 25 / (22 - z + 7);
+    int a = b - 7 * 33 + 1;
+    int w = (x + y) * 4;
+    int s = 7 * 7 - 14 + w;
+    int k = 2 * (s + a) % 2;
+    int o = 27;
+    o /= k;
+    int q = 54;
+    q /= 22;
+
+    return 0;
+}

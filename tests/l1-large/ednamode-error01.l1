@@ -1,0 +1,11 @@
+//test error
+// Incremementing an uninitialized variable
+
+int main() { 
+    int a;
+    int b;
+
+    b = 0;
+    a += b;
+    return 0;
+}

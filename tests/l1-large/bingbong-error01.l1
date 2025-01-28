@@ -1,0 +1,7 @@
+//test error
+// invalid syntax assigning and assigning
+
+int main() {
+    int a = int b = 0;
+    return b;
+}

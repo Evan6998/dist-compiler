@@ -1,0 +1,11 @@
+//test error
+
+int main () {
+    int foo = 42;
+    int bar = foo + 4;
+    int baz = bar + foo;
+    int bazinga = baz + foo + bar + bar + bar + foo + baz + foo + foo + foo + baz + foo + baz + bar;
+    int bazing *= foo;
+    int bazin = bazing + bazinga * bazin;
+    return 0;
+}

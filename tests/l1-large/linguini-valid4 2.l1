@@ -1,0 +1,13 @@
+//test return 1220
+
+int main(){
+
+    int x = 20;
+    int y = x % 100;
+
+    x = y * 50;
+    x += 200;
+    x = x + y;
+    
+    return x;
+}

@@ -1,0 +1,15 @@
+//test return 0
+// Tests operators
+
+int main() { 
+    int a;
+    int b;
+    int c;
+    int d;             // constant propagation at work
+    a = -(-(-(1)));    // a <- -1
+    b = a * 2;         // b <- -2 
+    c = a;             // c <- -1
+    c = c + 3;         // c <- 2  
+    d = 2 * a / b * c + 2; // d <- 2 * (-1) / (-2) * (2) + (2) = 0
+    return d % c;      // ret 0 % 2 = 0
+}

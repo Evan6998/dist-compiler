@@ -1,0 +1,6 @@
+//test div-by-zero
+int main() {
+  int x = -2147483648; // minimum value for a 32-bit integer
+  int y = -1;
+  return x % y; // overflow
+}

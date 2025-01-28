@@ -1,0 +1,10 @@
+//test div-by-zero
+//Tests for division error with arbitrary number
+int main () {
+    int a;
+    int divby;
+
+    divby = 43 / 2 + 6;
+    a = divby / 0;
+    return a;
+}

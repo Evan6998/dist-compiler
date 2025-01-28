@@ -1,0 +1,15 @@
+//test error
+
+int main() {
+    int declared_1;
+    int declared_2;
+    int declared_3;
+    int declared_4;
+
+    declared_1 = 25;
+    declared_2 = -23;
+    declared_3 = declared_1 + declared_2;
+    declared_4 = declared_3 * undeclared_var;
+    
+    return declared_4;
+}

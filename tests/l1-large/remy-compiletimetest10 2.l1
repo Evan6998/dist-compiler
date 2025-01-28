@@ -1,0 +1,5 @@
+//test error
+int main()
+{
+  5 = 10; // LHS is a literal instead of identifier
+}

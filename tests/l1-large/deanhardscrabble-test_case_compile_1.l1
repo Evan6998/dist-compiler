@@ -1,0 +1,14 @@
+//test error
+
+int main (){
+    int a = 5;
+    int a = 7;
+    int b;
+    {
+        int a = 12;
+        int b = 3;
+    }
+
+    int c = b * 2;
+    return c;
+}

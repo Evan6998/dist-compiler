@@ -1,0 +1,10 @@
+//test error
+//Tests for invalid left side var declaration
+int main () {
+    int x;
+    int y;
+
+    x = 19 + 2;
+    -y = 42 - x;
+    return y;
+}

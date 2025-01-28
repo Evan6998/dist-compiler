@@ -1,0 +1,27 @@
+//test return 122
+
+int main() {
+    int honk1 = 1;
+    int honk2 = 2;
+    int honk3 = 3;
+    int honk4 = 4;
+    int honk5 = 5;
+    int honk6 = 6;
+    int honk7 = 7;
+    int honk8 = 8;
+    int honk9 = 9;
+    int honk10 = 10;
+    int honk11 = 11;
+    int honk12 = 12;
+    int honk13 = 13;
+    int honk14 = 14;
+    int honk15 = 15;
+
+    int chonk1 = honk1 + honk2 + honk3 + honk4 + honk5;
+    int chonk2 = honk6 + honk7 + honk8 + honk9 + honk10;
+    int chonk3 = honk11 + honk12 + honk13 + honk14 + honk15;
+
+    int goose = chonk1 + chonk2 + chonk3;
+
+    return 122;
+}

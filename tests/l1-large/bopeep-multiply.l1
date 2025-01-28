@@ -1,0 +1,11 @@
+//test return 12
+
+int main() {
+    int ok = 1;
+    int notok = 12;
+    int wtf = 2;
+    int bob = 3;
+    int john = 2;
+
+    return ok * wtf * bob * john;
+}

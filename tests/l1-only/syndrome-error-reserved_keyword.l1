@@ -1,0 +1,10 @@
+//test error
+// cannot use reserved keyword to serve as double negative
+
+int main()
+{
+  int x;
+  x = 2 << 5;
+  return x;
+}
+

@@ -1,0 +1,46 @@
+//test return 100
+// VALIDATED
+
+int main() {
+  int x = 1;
+  int counter = 3;
+
+  x += counter; 
+  // 4
+  
+  counter += 2;
+  x += counter;
+  // 9
+
+  counter += 2;
+  x += counter;
+  // 16
+
+  counter += 2;
+  x += counter;
+  // 25
+
+
+  counter += 2;
+  x += counter;
+  // 36
+
+
+  counter += 2;
+  x += counter;
+  // 49
+
+  counter += 2;
+  x += counter;
+  // 64
+
+  counter += 2;
+  x += counter;
+  // 81
+
+  counter += 2;
+  x += counter;
+  // 100
+
+  return x;
+}

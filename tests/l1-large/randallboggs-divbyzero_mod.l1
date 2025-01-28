@@ -1,0 +1,13 @@
+//test div-by-zero
+//Perform a modulus by zero operation that should result in an error
+
+int main () {
+    int a;
+    int b;
+    int c;
+
+    a = 0;
+    b = -10;
+    c = b%a;
+    return a;
+}

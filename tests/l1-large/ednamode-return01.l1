@@ -1,0 +1,11 @@
+//test return 37
+// add two hex numbers
+
+int main() { 
+    int a;
+    int b;
+
+    a = 0xa;
+    b = 0x1b;
+    return a+b;
+}

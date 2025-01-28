@@ -1,0 +1,16 @@
+//test return 1
+int main()
+{
+  int m;
+  int n;
+
+
+  m = 3;
+  n = 2;
+  m *= n;         // 6
+  m -= n;         // 4
+  m /= (n + 1);   // 1
+  return m;
+}
+
+

@@ -1,0 +1,11 @@
+//test return 0
+// VALIDATED
+
+int main() {
+  int aaaaaaaaaaaaaaa = 0;
+  int bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb = 0;
+  int cccccccccccccccccccccccccccccccccccccc = 0;
+  int ddddddddddddddddddddddddddddddddddddddddddddddddddd = 0;
+  int eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee = 0;
+  return 0;
+}

@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int main() {
+    int a = 8;
+    int b = 2;
+    a = a / b / b / b / b;
+    return 10 / a;
+
+}

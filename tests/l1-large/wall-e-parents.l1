@@ -1,0 +1,8 @@
+//test error
+
+int main() {
+    int boom = (2 + 4) - 5;
+    int ohnomyvolcano = ((99)
+    
+    return boom;
+}

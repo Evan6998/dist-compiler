@@ -1,0 +1,9 @@
+//test return 1
+
+int main() {
+    return 1;
+
+    int x = 5 % 0;
+    int y = x;
+    return 10;
+}

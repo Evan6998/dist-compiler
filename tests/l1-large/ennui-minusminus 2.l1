@@ -1,0 +1,5 @@
+//test error
+
+int bad_func() {
+	return 1+1--2+5--10--9--5+2/2;
+}

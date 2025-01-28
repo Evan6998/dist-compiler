@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int main() {
+    int max = 2147483647;   
+    int min = max + 2;
+        int sum = max+max+min+min;
+    int out = max/sum;
+    return out;
+}

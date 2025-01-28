@@ -1,0 +1,14 @@
+//test return 2
+// test basic arithmetic operations except div, multiply and mod
+int main()
+{
+  int a;
+  int b;
+  int c;
+
+
+  a = 1;
+  b = a + 0;
+  c = b + 1;
+  return c;
+}

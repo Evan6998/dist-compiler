@@ -1,0 +1,7 @@
+//test div-by-zero
+
+int main()
+{
+  int overflow = -2147483648 % -1;
+  return 0;
+}

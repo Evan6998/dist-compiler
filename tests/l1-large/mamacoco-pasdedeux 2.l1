@@ -1,0 +1,17 @@
+//test return 0
+// VALIDATED
+
+int main() {
+    int a = 0;
+    int b = a;
+    a = b;
+    b = a;
+    a = b;
+    b = a;
+    a = b;
+    b = a;
+    a = b;
+    b = a;
+    a = b;
+    return a;
+}

@@ -1,0 +1,20 @@
+//test div-by-zero
+
+/*/ //*/ <3 */
+int main();
+//**/ /**/ */
+//int main();*/
+
+int main	(
+){
+int a;int b;//int c;int d;
+int c;int d;/*int a;int b;
+int e=3;*/int e=3;
+((a))=7-e;b=(a+a*a+a)%7;a*=b+e-4;
+c=a+b-a*b/a%b;d=-c--e;a/=(3+(7)/-3+1)/*4;
+return-a*b*c*d*e*//-1;int
+f=0XDeadBeef+0;e*=f/a;int g;
+return((a+(b*c)	/4 - - c%2)*0xffffffff+10)
++123894129*f/(d/e);
+return g;
+}

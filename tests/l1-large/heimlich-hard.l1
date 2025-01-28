@@ -1,0 +1,15 @@
+//test return 1337
+// test many additions and substractions
+int main()
+{
+  int t1;
+  int t2;
+  int t3;
+  int t4;
+
+  t1 = 100;
+  t2 = 1000;
+  t3 = 10000;
+  t4 = 100000;
+  return t4 + t3 + t2 + t1 - t4 - t3 - t2 - t1 + 1337;
+}

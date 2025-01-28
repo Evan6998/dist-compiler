@@ -1,0 +1,21 @@
+//test return 0
+
+int main (){
+    // Testing statement within statements
+
+    int a = 13;
+    int b = 13;
+    {
+        int c = 3;
+        int d = 4;
+        a += (c-d);
+    }
+    
+    {
+        int e = 4;
+        int f = 5;
+        b += (e-f);
+    }
+    return b - a;
+    return 4;
+}

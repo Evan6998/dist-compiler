@@ -1,0 +1,8 @@
+//test error
+
+int main() {
+    int int = 0; 
+    void *y = NULL;
+    int char = -1; 
+    return assert y;
+}

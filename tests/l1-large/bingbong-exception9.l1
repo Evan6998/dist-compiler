@@ -1,0 +1,8 @@
+//test div-by-zero
+int main() {
+    int gonna_divide = 0;
+    int idk_man = 102;
+    idk_man = gonna_divide;
+    gonna_divide /= idk_man;
+    return idk_man;
+}

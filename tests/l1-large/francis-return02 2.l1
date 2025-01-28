@@ -1,0 +1,11 @@
+//test return -2
+// test modulo with negative numbers
+int main()
+{
+  int x;
+  int y;
+
+  x = -2;
+  y = -4;
+  return x%y;
+}

@@ -1,0 +1,9 @@
+//test error
+int main()
+{
+    int x1;
+    int x2 = 3;
+    int x4 = x3+x2;
+    int x3 = 45;
+    return x4;
+}

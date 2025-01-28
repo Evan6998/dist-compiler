@@ -1,0 +1,7 @@
+//test return 20
+
+int main() { 
+    int i = 20;
+    int k = 3;
+    return (i/k) * k + (i % k);
+}

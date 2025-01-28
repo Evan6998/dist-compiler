@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int main() {
+    int beefed = 0xbeefed;
+    int cow = 0x92a55;
+    int i = 0x1;
+    int eat = 0xea1;
+    int beef = i * eat * cow;
+    int ed = beefed - beef;
+    ed -= 0x7aaaaa78;
+
+    int kooolnumber = beef / ed;
+    return kooolnumber;
+}
+

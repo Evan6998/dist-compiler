@@ -1,0 +1,5 @@
+//test return -2147483648
+
+int main(){
+    return 2147483647 + 1;
+}

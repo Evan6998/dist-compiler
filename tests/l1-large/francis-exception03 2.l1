@@ -1,0 +1,14 @@
+//test div-by-zero
+// division by 0
+int main()
+{
+  int x;
+  int y;
+  int z;
+  
+  x = 0;
+  y = 1;
+  z = 2;
+  int res = y/z;
+  return x / res;
+} 

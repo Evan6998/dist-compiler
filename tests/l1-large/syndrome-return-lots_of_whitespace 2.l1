@@ -1,0 +1,18 @@
+//test return -1
+// lots of newlines in the program
+
+int main()
+{
+  int x
+  = 3 - 5;
+
+  int 
+  y = 1;
+
+  return
+  x 
+  +
+  y
+  ;
+}
+

@@ -1,0 +1,15 @@
+//test error
+
+int main() {
+    int red = 2;
+    int orang = 2;
+    int teal = 3;
+
+    // bro did not help with reactor 
+    int white;
+
+    red = orang;
+    teal = -1;
+    
+    return red * white;
+}

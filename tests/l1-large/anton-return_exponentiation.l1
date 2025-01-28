@@ -1,0 +1,12 @@
+//test return 16
+int main() { 
+    int x; 
+    int y; 
+    int z;
+
+    x = 3;
+    y = x * x * x * x * x;
+    z = 2 * (y / y);
+
+    return z * z * z * z;
+}

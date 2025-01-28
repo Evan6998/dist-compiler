@@ -1,0 +1,10 @@
+//test return 1
+//simple modular arithmetic
+
+int main() {
+    int i = 9;
+    int j = 2;
+    int k = 0;
+    k = i % j;
+    return k;
+}

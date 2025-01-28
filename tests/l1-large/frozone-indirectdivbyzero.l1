@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main(){
+    int y = 0;
+    int x = 33;
+    y *= 5555555;
+    y += 124124;
+    y -= y;
+    return x/y;
+}

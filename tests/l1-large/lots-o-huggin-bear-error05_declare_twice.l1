@@ -1,0 +1,10 @@
+//test error
+// declare twice
+
+int main() {
+    int x = 15411;
+    int x = 12;
+    return x;
+}
+
+

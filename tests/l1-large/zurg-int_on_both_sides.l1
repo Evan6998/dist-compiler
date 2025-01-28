@@ -1,0 +1,7 @@
+//test error
+// not a variable on left
+int main()
+{
+  15411 = 15611;
+  return 2;
+}

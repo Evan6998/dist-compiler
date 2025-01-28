@@ -1,0 +1,10 @@
+//test return 42
+// can use many negatives in succession as long as they are separated by spaces
+
+int main()
+{
+  int x;
+  x = - - - - - -42;
+  return x;
+}
+

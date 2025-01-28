@@ -1,0 +1,80 @@
+//test div-by-zero
+
+int main() {
+    int j = 0x61;
+    int f = 0x68;
+    int v = 0x72;
+    int k = 0x0a;
+    
+
+    int number = j + f + v + k;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     number -= f;
+     number -= k;
+     number -= j;
+     number -= v;
+
+
+     return ((number * number - f % k) / number);
+
+}

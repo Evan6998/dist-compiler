@@ -1,0 +1,9 @@
+//test return 1
+//no control flow path (return separates declaration and use) but still valid
+
+int main() {
+    int x;
+    return 1;
+
+    x = 1;
+}

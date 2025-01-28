@@ -1,0 +1,9 @@
+//test error
+// invalid variable name
+
+int main()
+{
+    int 0a;
+    0a = 10;
+    return 0a;
+}

@@ -1,0 +1,12 @@
+//test return -6
+// test arithmetic operations and chained signed modulo
+int main()  
+{  
+    int x = 123 % -10 % 56 % -10912091 % 5 % -1029 % 6;
+    int y = 4 + x;
+    y -= x;
+    y /= x;
+    y %= 791;
+    y *= 9;
+    return x-y;
+}

@@ -1,0 +1,7 @@
+//test exception
+// mod by 0 (divide by 0)
+
+int main(){
+  int a = 0xFFFFFFFF + 1;
+  return 1%a;
+}

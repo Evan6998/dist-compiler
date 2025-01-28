@@ -1,0 +1,10 @@
+//test return 117980231
+
+int main(){
+    int a = 0xFACEB00C;
+    int b = 123456;
+    int c = 7;
+    int d = -0xDEADBEEF;
+
+    return (d + a) / (b % c);
+}

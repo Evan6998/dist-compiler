@@ -1,0 +1,11 @@
+//test return 16798
+
+int main(){
+    int w;
+    int x = 5;
+    int y = 769;
+    int z = 263;
+    int t = x * y - z + 4;
+    w = 43 + t % y * z /8 - 56 / x;
+    return w;
+}

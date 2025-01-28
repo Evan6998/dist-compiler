@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main() {
+    int meow = -2;
+    int nya = 2;
+    int mraow = meow + nya;
+    int miaow = 4 / mraow;
+    
+    return 122;
+}

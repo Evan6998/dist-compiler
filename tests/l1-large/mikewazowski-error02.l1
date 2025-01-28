@@ -1,0 +1,6 @@
+//test error
+// use undeclared variable
+
+int main() {
+    return x;
+}

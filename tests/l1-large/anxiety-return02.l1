@@ -1,0 +1,7 @@
+//test return 0
+//mixed declaration and statement
+
+int main() {
+    int x = 0;
+    return x;
+}

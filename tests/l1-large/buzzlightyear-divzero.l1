@@ -1,0 +1,5 @@
+//test div-by-zero
+int main() {
+    int a = (3 + 4 * 1) / (6 - 3 * 5 + 9);
+    return a;
+}

@@ -1,0 +1,11 @@
+//test return 6
+
+int main () {
+    int guido = 1;
+    int tires = 0;
+    tires += guido;
+    tires = tires + guido;
+    tires += tires + guido;
+    tires = tires + guido;
+    return tires;
+}

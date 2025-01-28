@@ -1,0 +1,13 @@
+//test div-by-zero
+
+int main() {
+    int x = 3;
+    int y = 7;
+    y -= x;
+    x = -x;
+    y += x;
+    y -= 1;
+    int z = 7 / y;
+
+    return z;
+}

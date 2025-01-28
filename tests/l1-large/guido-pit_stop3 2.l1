@@ -1,0 +1,7 @@
+//test return 1929643516
+
+int main () {
+    int pit = 0x706974;
+    int stop = 0x73746f70;
+    return stop - pit;
+}

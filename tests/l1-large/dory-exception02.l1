@@ -1,0 +1,9 @@
+//test div-by-zero
+// Test modulo of expression evaluating to zero
+int main() {
+    int a;
+    int b;
+    a = 5;
+    b = a - 5;
+    return 100 % b;
+}

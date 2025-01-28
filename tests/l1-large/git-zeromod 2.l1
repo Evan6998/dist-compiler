@@ -1,0 +1,13 @@
+//test div-by-zero
+// test mod by zero
+int main() {
+  int w;
+  int x;
+  int y;
+
+  w = 4 % 2;
+  x = 3 * 4 / 2;
+  y = (x * -1 * 0) % (w - 2 + 4 / 2);
+
+  return w + x - y;
+}

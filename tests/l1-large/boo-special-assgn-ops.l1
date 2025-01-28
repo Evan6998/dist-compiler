@@ -1,0 +1,11 @@
+//test return 4
+
+int main() {
+    int x = 0;
+    x += 1;
+    x *= 20;
+    x -= 2;
+    x /= 2;
+    x %= 5;
+    return x;
+}

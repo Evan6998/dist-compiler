@@ -1,0 +1,16 @@
+//test div-by-zero
+
+int main() {
+    int x = 25;
+    int y = 5 * 5;
+    int a = 54;
+    int b = 5 * 25 / (22 - a + 7);
+    int z = b - 7 * 33 + 1;
+    int w = (x + y) * 4;
+    int s = 7 * 7 - 14 + w;
+    int k = s + z;
+    int o = 88;
+    o /= k;
+
+    return 0;
+}

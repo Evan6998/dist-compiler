@@ -1,0 +1,10 @@
+//test error
+// cannot put a number in first position of variable name
+
+int main()
+{
+  int 1x;
+  1x = -5;
+  return 1x;
+}
+

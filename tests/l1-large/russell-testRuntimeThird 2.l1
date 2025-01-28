@@ -1,0 +1,12 @@
+//test div-by-zero
+int main()
+{
+  int a = 69;
+  int b = 420;
+  int z = a + b;
+
+  int t = 0;
+
+
+  return z % t;
+}

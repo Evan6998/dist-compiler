@@ -1,0 +1,8 @@
+//test error
+// testing undefined variable starting with same letter as another
+
+int main() {
+    int a = 0;
+    ab = 10;
+    return ab;
+}

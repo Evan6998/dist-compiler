@@ -1,0 +1,9 @@
+//test return 5
+// multiple operations prioritize parenthesis
+
+int main() {
+    int a = 10;
+    int b = 2;
+    int c = (a % b) + (a / b);
+    return c;
+}

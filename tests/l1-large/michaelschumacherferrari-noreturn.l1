@@ -1,0 +1,35 @@
+//test error
+// no return statement
+int main()
+{
+  int x;
+  int y;
+  int z;
+  int a;
+  int b;
+  int c;
+  int d;
+  int e;
+  int f;
+  int g;
+  int h;
+  int i;
+  int j;
+  int l;
+  int k;
+  int m;
+  int n;
+  int o;
+  int p;
+  int q;
+  int r;
+  int s;
+  int t;
+  int u;
+  int v;
+  int w;
+
+  a = 2;
+  b = 3;
+  c = 4;
+}

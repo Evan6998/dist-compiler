@@ -1,0 +1,19 @@
+//test return 14608041
+
+int main() {
+    int modulus = 0x80000000;    
+    int multiplier = 65539;
+    int increment = 0;
+    int x = 1;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    x = (multiplier * x + increment) % modulus;
+    return x;
+}

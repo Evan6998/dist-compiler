@@ -1,0 +1,11 @@
+//test return 100
+
+int main(){
+
+    int x = -20;
+    int y = 120;
+
+    x = x + y;
+    
+    return x;
+}

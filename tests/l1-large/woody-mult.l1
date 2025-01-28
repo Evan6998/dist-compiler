@@ -1,0 +1,16 @@
+//test return 4
+
+int main()
+{
+  int a;
+  int b;
+  int c;
+  int d;
+  int e;
+  a = 8;
+  b = a*3; 
+  c = 2+b; 
+  d = b-c; 
+  e = d*d; 
+  return e;
+}

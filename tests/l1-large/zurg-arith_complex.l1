@@ -1,0 +1,9 @@
+//test return 14
+// test complicated arithmatic opration
+
+int main() { 
+    int a = 25;
+    int b = 7;
+    int c = 9;
+    return (a + b / -c + b) * (a % b) / c;
+}

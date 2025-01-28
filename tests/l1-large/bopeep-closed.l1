@@ -1,0 +1,7 @@
+//test error
+int main() {{
+    hi = 2;
+    bye = 3;
+    
+    return 5;
+}

@@ -1,0 +1,13 @@
+//test return 5
+
+int main() {
+    int x;
+    int y;
+    int z;
+    int a;
+    x = 4;
+    y = 15*x;
+    z = y / 5;
+    a = z % 7;
+    return a;
+}

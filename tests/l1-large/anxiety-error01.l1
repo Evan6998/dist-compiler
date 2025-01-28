@@ -1,0 +1,11 @@
+//test error
+//type not allowed in L1
+
+int main() {
+    int x;
+    float y;
+
+    x = 1;
+    y = 1.5;
+    return 0;
+}

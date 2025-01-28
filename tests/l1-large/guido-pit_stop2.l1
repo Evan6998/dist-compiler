@@ -1,0 +1,14 @@
+//test return 536
+
+int main () {
+    int g = 103;
+    int u = 117;
+    int i = 105;
+    int d = 100;
+    int o = 111;
+    int gu = g + u;
+    int id = i + d;
+    int guid = gu + id;
+    int guido = guid + o;
+    return guido;
+}

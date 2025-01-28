@@ -1,0 +1,9 @@
+//test return 24
+
+int main() {
+    int goblin = 3;
+    int nine = 9;
+    int three = 3;
+    int multiplier = 4;
+    return 3 + goblin * multiplier + 9;
+}

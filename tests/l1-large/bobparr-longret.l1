@@ -1,0 +1,95 @@
+//test return 5853
+
+int main() {
+    int a = 0;
+    int b = 1;
+    int c = 2;
+    int d = 3;
+    int e = 4;
+    int f = 5;
+    int g = 6;
+    int h = 7;
+    int i = 8;
+    int j = 9;
+    int k = 10;
+    int l = 11;
+    int m = 12;
+    int n = 13;
+    int o = 14;
+    int p = 15;
+    int q = 16;
+    int r = 17;
+    int s = 18;
+    int t = 19;
+    int u = 20;
+    int v = 21;
+    int w = 22;
+    int x = 23;
+    int y = 24;
+    int z = 25;
+
+    a += b + c + d + e + f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    b += c + d + e + f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    c += d + e + f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    d += d + e + f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+    
+    e += f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    f += g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    g += h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    h += i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    i += j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    j += k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    k += l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    l += m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    m += n + o + p + q + r + s + t + u + v + w + x + y + z;
+
+    n += o + p + q + r + s + t + u + v + w + x + y + z;
+
+    o += p + q + r + s + t + u + v + w + x + y + z;
+
+    p += q + r + s + t + u + v + w + x + y + z;
+
+    q += r + s + t + u + v + w + x + y + z;
+
+    r += s + t + u + v + w + x + y + z;
+
+    s += t + u + v + w + x + y + z;
+
+    t += u + v + w + x + y + z;
+
+    u += v + w + x + y + z;
+
+    v += w + x + y + z;
+
+    w += x + y + z;
+
+    x += y + z;
+
+    y += z;
+
+    return a + b + c + d + e + f + g + h + i + j + k + l + m + 
+    n + o + p + q + r + s + t + u + v + w + x + y + z;
+}

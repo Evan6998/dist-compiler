@@ -1,0 +1,8 @@
+//test return 21
+//Tests multiple operations being used in one variable declaration
+int main () {
+    int a;
+
+    a = 4 * 3 + 10 - 5423 % 2;
+    return a;
+}

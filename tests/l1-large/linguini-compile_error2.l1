@@ -1,0 +1,16 @@
+//test error
+
+// return an uninitialized variable
+
+int main(){
+
+    int z;
+
+    int x = 10;
+    int y = 20;
+    int a = 30;
+
+    int c = x + y + a;
+
+    return z;
+}

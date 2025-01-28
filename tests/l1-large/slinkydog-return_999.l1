@@ -1,0 +1,15 @@
+//test return 999
+
+
+int main(){
+
+int x;
+int y;
+int z;
+
+x = 900;
+y=90;
+z = 9;
+return z + y + x;
+
+}

@@ -1,0 +1,10 @@
+//test div-by-zero
+
+
+int main(){
+
+int x = 10 * 3 / 0;
+
+return x;
+
+}

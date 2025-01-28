@@ -1,0 +1,6 @@
+//test error
+// invalid literal
+int main() {
+    int a = 123-hello-this-is-invalid-321;
+    return a;
+}

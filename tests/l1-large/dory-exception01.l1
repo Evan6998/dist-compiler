@@ -1,0 +1,7 @@
+//test div-by-zero
+// Test divide by variable containing zero
+int main() {
+    int x;
+    x = 0;
+    return 42 / x;
+}

@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main() {
+    int iliano = 122;
+    iliano -= 122;
+    int mackey = 151;
+    mackey %= iliano;
+
+    return 15122;
+}

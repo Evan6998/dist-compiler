@@ -1,0 +1,18 @@
+//test error
+
+int main()
+{
+  int a;
+  int b;
+  int c;
+  int d;
+  int e;
+
+  a = 8;
+  b = a;
+  c = b - a;
+  d = c + a * b;
+  e = d * c - d;
+  f = e + a + b + c;
+  return f;
+}

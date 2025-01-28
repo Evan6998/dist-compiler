@@ -1,0 +1,11 @@
+//test error
+
+int main() {
+    int ia = 1;
+    int ib = 2;
+    int ic = 3;
+    int id = 4;
+    int ie = 5 / 0;
+    int if = 6;
+    return ia * ib * ic * id * ie;
+}

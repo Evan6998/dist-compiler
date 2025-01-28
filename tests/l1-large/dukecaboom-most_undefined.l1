@@ -1,0 +1,57 @@
+//test error
+// tests divide by zero exception and many undefined variables
+int main()
+{
+  a = 0;
+  b = a / 0;
+  c = b / 0;
+  d = c / 0;
+  e = d / 0;
+  f = e / 0;
+  g = f / 0;
+  h = g / 0;
+  i = h / 0;
+  j = i / 0;
+  k = j / 0;
+  l = k / 0;
+  m = l / 0;
+  n = m / 0;
+  o = n / 0;
+  p = o / 0;
+  q = p / 0;
+  r = q / 0;
+  s = r / 0;
+  t = s / 0;
+  u = t / 0;
+  v = u / 0;
+  w = v / 0;
+  x = w / 0;
+  y = x / 0;
+  z = y / 0;
+  aa = z / 0;
+  ab = aa / 0;
+  ac = ab / 0;
+  ad = ac / 0;
+  ae = ad / 0;
+  af = ae / 0;
+  ag = af / 0;
+  ah = ag / 0;
+  ai = ah / 0;
+  aj = ai / 0;
+  ak = aj / 0;
+  al = ak / 0;
+  am = al / 0;
+  an = am / 0;
+  ao = an / 0;
+  ap = ao / 0;
+  aq = ap / 0;
+  ar = aq / 0;
+  as = ar / 0;
+  at = as / 0;
+  au = at / 0;
+  av = au / 0;
+  aw = av / 0;
+  ax = aw / 0;
+
+  return ax;
+}

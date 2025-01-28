@@ -1,0 +1,11 @@
+//test return 12
+
+int main (){
+    // Testing statements of complex expressions
+    int b = 0;
+    b = -((24 / 8) - 1);
+    int a = 1;
+    a = (12 / (0 + b)) * b;
+    
+    return a;
+}

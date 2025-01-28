@@ -1,0 +1,7 @@
+//test error
+//raises a compiler error from incorrect return type
+
+int main(){
+    return 5 / 0;
+    return;
+}

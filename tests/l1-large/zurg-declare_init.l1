@@ -1,0 +1,6 @@
+//test return 0
+// variable declaration and initialization on the same line
+int main(){
+    int a = 0;
+    return a;
+}

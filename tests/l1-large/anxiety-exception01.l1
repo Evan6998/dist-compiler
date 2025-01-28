@@ -1,0 +1,13 @@
+//test div-by-zero
+//division by zero should result in a runtime error
+
+int main() {
+    int x;
+    int y;
+    int z;
+
+    x = 1;
+    y = 0;
+    z = x / y;
+    return z;
+}

@@ -1,0 +1,10 @@
+//test error
+// undeclared variable
+
+int main() {
+    int x = 0;
+    return y;
+    return 1;
+}
+
+

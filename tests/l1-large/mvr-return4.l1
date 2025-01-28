@@ -1,0 +1,10 @@
+//test return 32
+
+int main() {
+    int a = 0;                     // 0
+    int b = a + 1;                 // 1
+    int c = b * b;                 // 1
+    int d = c + 1 / b;             // 2
+    int e = d * d * d * d * d;     // 32
+    return e;
+}

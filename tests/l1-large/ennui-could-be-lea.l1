@@ -1,0 +1,10 @@
+//test return 399
+
+int main() {
+  int a = 5;
+  int b = 3; 
+  int c = a + 4; // lea
+  int d = c + a * 8; // still lea
+  int e = c * 37; // also lea
+  return a+b+c+d+e; // all leas
+}

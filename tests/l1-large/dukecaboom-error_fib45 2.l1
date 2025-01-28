@@ -1,0 +1,53 @@
+//test error
+// tests use of many undeclared variables
+int main()
+{
+  a = 0;
+  b = 1;
+  c = b + a;
+  d = c + b;
+  e = d + c;
+  f = e + d;
+  g = f + e;
+  h = g + f;
+  i = h + g;
+  j = i + h;
+  k = j + i;
+  l = k + j;
+  m = l + k;
+  n = m + l;
+  o = n + m;
+  p = o + n;
+  q = p + o;
+  r = q + p;
+  s = r + q;
+  t = s + r;
+  u = t + s;
+  v = u + t;
+  w = v + u;
+  x = w + v;
+  y = x + w;
+  z = y + x;
+  aa = z + y;
+  ab = aa + z;
+  ac = ab + aa;
+  ad = ac + ab;
+  ae = ad + ac;
+  af = ae + ad;
+  ag = af + ae;
+  ah = ag + af;
+  ai = ah + ag;
+  aj = ai + ah;
+  ak = aj + ai;
+  al = ak + aj;
+  am = al + ak;
+  an = am + al;
+  ao = an + am;
+  ap = ao + an;
+  aq = ap + ao;
+  ar = aq + ap;
+  as = ar + aq;
+  at = as + ar;
+
+  return as;
+}

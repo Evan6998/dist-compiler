@@ -1,0 +1,16 @@
+//test return 35
+
+int main() {
+	int a = 1;
+	int b = 1;
+	int j = 1;
+	int c = a + b;
+	int d = b + c;
+	int e = c + d;
+	int f = d + e;
+	int g = e + f;
+	int h = f + g;
+	int i = h + j;
+	a = g + h;
+	return a+j;
+}

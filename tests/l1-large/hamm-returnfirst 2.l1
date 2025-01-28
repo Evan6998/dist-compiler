@@ -1,0 +1,15 @@
+//test return 3
+
+int main(){
+    int negativeone;
+    int overflow;
+
+    int x = 7;
+    int y;
+    int z = 24;
+
+    return (z - x) % x;
+
+    negativeone = -1;
+    overflow = -2147483648 / negativeone;
+}

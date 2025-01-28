@@ -1,0 +1,8 @@
+//test error
+
+int main(){
+    int x = 12345678;
+    cat;
+    x = x % 0;
+    return x;
+}

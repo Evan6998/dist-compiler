@@ -1,0 +1,8 @@
+//test return 3
+
+int main() {
+    int meow = 1;
+    int nya = 4 / meow;
+    int mraow = 7 % nya;
+    return mraow;
+}

@@ -1,0 +1,27 @@
+//test return 1024
+// register alloc
+
+int main() {
+    int n1;
+    int n2;
+    int n3;
+    int n4;
+    int n5;
+    int n6;
+    int n7;
+    int n8;
+    int n9;
+    int n10;
+
+    n1 = 1;
+    n2 = n1 * 2;
+    n3 = n2 * 2;
+    n4 = n3 * 2;
+    n5 = n4 * 2;
+    n6 = n5 * 2;
+    n7 = n6 * 2;
+    n8 = n7 * 2;
+    n9 = n8 * 2;
+    n10 = n9 * 2;
+    return n10 * 2;
+}
