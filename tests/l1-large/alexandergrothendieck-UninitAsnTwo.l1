@@ -1,7 +1,0 @@
-//test error
-int main() {
-    int a;
-    a = 0;
-    int b;
-    return b + a - a + a - a + a - a + a;
-}

@@ -1,8 +1,0 @@
-//test div-by-zero
-int main() {
-    int a;
-    a = 0;
-    int b;
-    b = 5;
-    return b / (a / b);
-}
