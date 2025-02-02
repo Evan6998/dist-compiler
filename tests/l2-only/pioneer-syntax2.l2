@@ -1,0 +1,9 @@
+//test error
+
+int fib(int count) {
+  return fib(count - 1) + fib(count - 2);
+}
+
+int main() {
+  return fib(1000);
+}

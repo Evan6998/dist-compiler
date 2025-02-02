@@ -1,0 +1,6 @@
+//test error
+struct x {
+};
+int main() {
+  return 0;
+}
