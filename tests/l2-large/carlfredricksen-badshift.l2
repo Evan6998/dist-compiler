@@ -1,0 +1,21 @@
+//test div-by-zero
+
+int main() {
+    int x = 0;
+    int y = 1;
+
+    // All shifts legal here
+    while (x < 31) {
+        y <<= x; 
+        x ++; 
+    }
+
+    // Still legal here
+    for (int i = 0; i < 31; i++) {
+        y >>= x; 
+    }
+    y = y & ~y; 
+
+    // induce error behaviour during return
+    return (y == 0) ? 1 << ((x + 2) - 1) : 1;
+}

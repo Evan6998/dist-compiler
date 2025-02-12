@@ -1,0 +1,15 @@
+//test return 100
+
+int main()
+{
+    int a = -10;
+    {
+        int i;
+        i = 0;
+        a = a + i;
+    }
+    {
+        a = 100;
+    }
+    return a;
+}

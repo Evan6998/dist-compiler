@@ -1,0 +1,12 @@
+//test div-by-zero
+//Raise a SIGFPE exception from shifting by 33
+int main() {
+    int shift_by;
+    int num;
+    shift_by = 0;
+    num = 5;
+    for (int i = 0; i < 36; i++) {
+        shift_by++;
+    }
+    return (num << shift_by);
+}

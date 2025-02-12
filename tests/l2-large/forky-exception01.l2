@@ -1,0 +1,10 @@
+//test div-by-zero
+// division by 0 should raise FPE
+int main()
+{  
+  int x = 100;
+  while (x > 0) {
+    x--;
+  }
+  return 5 / x;  // x will equal 0 here, so this should raise an exception
+} 

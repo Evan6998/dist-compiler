@@ -1,0 +1,11 @@
+//test div-by-zero
+//dividing by zero in loop conditions
+
+int main() {
+    int i;
+    int x = 1;
+    for (i = 0; i < 10; i /= x) {
+        x -= 1;
+    }
+    return 0;
+}

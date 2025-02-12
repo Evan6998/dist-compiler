@@ -1,0 +1,9 @@
+//test return 2000000
+int main() {
+    int a = 0;
+    int i;
+    for (i = 0; i < 1000000; i++) {
+        a += 2;
+    }
+    return a;
+}

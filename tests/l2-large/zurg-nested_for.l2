@@ -1,0 +1,16 @@
+//test return 270
+// test nested for-loop
+
+int main() { 
+    int a = 10;
+    int b = 7;
+    int c = 2;
+    int d = 0;
+    for (int i = 1; i < a; i++){
+        for (int j = 1; j < b; j++){
+            d += ((j % i) < c) ? i : -j;
+        }
+        c++;
+    }
+    return d;
+}

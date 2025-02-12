@@ -1,0 +1,14 @@
+//test return 1
+// Test nested expressions + if condition
+int main() {
+    int a;
+    int b;
+    a = 12 * -5;
+    b = a * 2;
+    if (a > 0) {
+        b = 0;
+    } else {
+        b = 1;
+    }
+    return b;
+}

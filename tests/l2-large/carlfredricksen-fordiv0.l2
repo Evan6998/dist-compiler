@@ -1,0 +1,9 @@
+//test div-by-zero
+int main() {
+    int result = 0;
+    for (int i = ~(1 << 31); i >= 0; i /= 2) {
+        result += ((~(1 << 31)) / i);
+    }
+
+    return result; 
+}

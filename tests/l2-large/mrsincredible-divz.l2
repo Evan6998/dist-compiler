@@ -1,0 +1,16 @@
+//test div-by-zero
+
+int main() {
+    int x = 10;
+    int y = 0;
+
+    while (x > y + 5) {
+        x--;
+    }
+
+    if (x > 0) {
+        y = x / y;
+    }
+    
+    return y;
+}

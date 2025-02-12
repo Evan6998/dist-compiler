@@ -1,0 +1,6 @@
+//test error
+
+int main() {
+    int x = (true ? 7 : false);
+    return 0;
+}

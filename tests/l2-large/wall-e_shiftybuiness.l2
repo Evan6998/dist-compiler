@@ -1,0 +1,10 @@
+//test div-by-zero
+int main() {
+    int a = 1;
+    a << 31;
+    a >> 31;
+    a <<= 31;
+    a >>= 31;
+    a += 1;
+    return 10/a;
+}

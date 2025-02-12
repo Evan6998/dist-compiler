@@ -1,0 +1,13 @@
+//test error
+// tests shadowing where there are different types 
+int main() {
+    int x; 
+    int y; 
+    int z; 
+    {
+        bool a = true;
+        bool b = false; 
+        bool z = a || b; 
+    }
+    return 0; 
+}

@@ -1,0 +1,12 @@
+//test return 81920
+// test multiple shift statements in one line
+
+int main() { 
+    int a = 10;
+    int b = 7;
+    int c = 2;
+    int d = 5;
+    int e = 3;
+    int f = 6;
+    return ((((a << b) >> c) << d) >> e) << f;
+}

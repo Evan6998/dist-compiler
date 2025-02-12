@@ -1,0 +1,7 @@
+//test error
+// tests edgecase in overloaded == and != by putting different types on both sides
+
+int main() {
+    int target = 0; 
+    return (target > 0) ? ((target != true) ? 1 : 0) : ((target == false) ? 0 : 1);
+}

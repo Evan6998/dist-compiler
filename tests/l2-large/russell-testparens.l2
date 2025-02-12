@@ -1,0 +1,13 @@
+//test return 99
+
+int main ()
+{
+  int x;
+  x = 99;
+  int i;
+  for (i = 0; i < 100; i++){
+    x = i;
+  }
+  
+  return x;
+}

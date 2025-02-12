@@ -1,0 +1,8 @@
+//test return 2
+int main(){
+    int x = 1;
+    int y = ~(x << 3);
+    y++;
+    int z = -y;
+    return z>>2;
+}

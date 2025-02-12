@@ -1,0 +1,36 @@
+//test return 961
+
+int main ()
+{
+    for(int i = 0; i < 1000; i++) {
+        int j = 0;
+        for(; j < 10; j ++) {
+            i *= 2;
+        }
+
+        for(; i < 4;) {
+            i ++;
+        }
+
+        for(int k = 0; k < i;) {
+            k ++;
+        }
+
+        int k = 0;
+        for(; k < 50; k ++) {
+            i ++;
+        }
+    }
+
+
+    int i = 0;
+    while (i < 1000) {
+        i ++;
+
+        if (i == 961) {
+            return i;
+        }
+    }
+
+    return 765;
+}

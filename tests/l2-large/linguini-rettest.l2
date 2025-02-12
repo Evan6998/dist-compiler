@@ -1,0 +1,10 @@
+//test error
+int main() {
+    bool z = false;
+    if (z) {
+       return 1;
+    }
+
+    int x;
+    x = x + 1;
+}

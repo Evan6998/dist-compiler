@@ -1,0 +1,7 @@
+//test error
+// x used but never declared
+
+int main()
+{
+    return x;
+}

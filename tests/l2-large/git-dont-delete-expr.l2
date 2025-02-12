@@ -1,0 +1,14 @@
+//test div-by-zero
+int main () {
+    5;
+    true;
+    false;
+    5 + 1;
+    8 + 6;
+    true || false;
+    int y = 9;
+    y - y;
+    y++;
+    y / 0;
+    return y;
+}

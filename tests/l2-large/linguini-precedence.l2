@@ -1,0 +1,16 @@
+//test return 181551
+int main() {
+	int x = 1;
+    int y = 0;
+    int a = 0x1234;
+    int b = 0x5678;
+    int c = 0x9abc;
+    int d = 0xdef0;
+	(((x)));
+	((((y)))) = ((((((((x)))) + 1)) * 2));
+    int k = ~-y + a;
+    int l = (1-a)*b/(c+d);
+    int m = 1-a*b/c+d;
+	return k+l+m+a+b+c+d+x+y;
+}
+

@@ -1,0 +1,17 @@
+//test error
+// Should fail to compile due to Return not being on all paths
+
+int main ()
+{
+  int a = 10;
+  int b = 100;
+
+  while ( true ) {
+    b -= a;
+    if ( b == 0 ) {
+      return 0;
+    }
+  }
+
+  // Errors because we don't look inside loops for return
+}

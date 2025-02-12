@@ -1,0 +1,7 @@
+//test error
+// x uninitialized
+int main() {
+    if (true) {x = 5;} else {x = 9;}
+    if (true) {int x;} else {bool y;}
+    return 0;
+}

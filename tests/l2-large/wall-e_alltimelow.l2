@@ -1,0 +1,19 @@
+//test return 1
+int main() {
+    int i = 1;
+    int was = 2;
+    int the = 3;
+    int night = 4;
+    int in = 5;
+    int shining = 6;
+    int armor = 7;
+    int at = 8;
+    int in2 = 9;
+    int your = 10;
+    int movie = 11;
+    if (((i << was) + (the << night) + (in << shining) + (armor << at) + (in2 << your) + movie) == 3) {
+        return 100;
+    } else {
+        return 1;
+    }
+}

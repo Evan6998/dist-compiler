@@ -1,0 +1,13 @@
+//test error
+//Declaring/initializing variable inside of if statement and using it later
+
+int main() {
+    int holaski;
+    int adioski;
+    if (true) {
+        int holaskidos = 0;
+    } else {
+        int holaskidos = 50000;
+    }
+    return holaskidos;
+}

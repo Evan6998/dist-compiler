@@ -1,0 +1,7 @@
+//test error
+
+int main() {
+  for (i=0; i < 33; i++) {
+    int j = 0;
+  }
+}

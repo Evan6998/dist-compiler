@@ -1,0 +1,13 @@
+//test return 100
+
+int main() { 
+    int i = 10000;
+    int k = 10000;
+
+    if (i == k) {
+        return 100;
+    }
+    else {
+        return 0;
+    }
+}

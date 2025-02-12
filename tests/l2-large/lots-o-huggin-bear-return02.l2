@@ -1,0 +1,11 @@
+//test return 32
+int main() {
+    int x = 23;
+    int y = 32;
+    bool gt = x > y;
+    if (gt) {
+        return x;
+    } else {
+        return y;
+    }
+}

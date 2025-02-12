@@ -1,0 +1,15 @@
+//test return 0
+//Nested loop testing
+int main() {
+    int add;
+    int guard_one;
+    add = 0;
+    guard_one = 0;
+    while (guard_one < 10) {
+        for (int i = 0; i < 5; i++) {
+            add += (add % 4);
+        }
+        guard_one++;
+    }
+    return add;
+}

@@ -1,0 +1,11 @@
+//test div-by-zero
+//shifty shafts
+
+int main() {
+    int j = 1;
+    for (int i = 0; i < 33; i++) {
+        j >> i;
+        j << i;
+    }
+    return 0;
+}

@@ -1,0 +1,6 @@
+//test div-by-zero
+
+int main() {
+    1/0; /* should err div-by-zero */
+    return 0;
+}

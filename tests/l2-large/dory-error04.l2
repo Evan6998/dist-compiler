@@ -1,0 +1,8 @@
+//test error
+// Test invalid multiple declarations and operations
+int main() {
+    int x, y;  // Multiple declarations not allowed
+    x = 10;
+    y = x * (5 + 2;  // Missing parenthesis
+    return y;
+}

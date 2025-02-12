@@ -1,0 +1,10 @@
+//test return 231
+int main() { 
+    bool x; 
+    bool y;
+    int z;
+    x = false;
+    y = true;
+    z = 1232901371;
+    return ((x || y) && ((z >> 3) >= 154112671)) ? 231 : 21 / (15 - 15);
+}

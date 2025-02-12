@@ -1,0 +1,70 @@
+//test return 14
+// test a bunch of if statements
+int main()  
+{
+    int i = 14;
+    
+    if (i <= 8) {
+        if (i <= 4) {
+            if (i <= 2) {
+                if (i == 1) {
+                    return i;  // i is 1
+                } else {  // i is 2
+                    return i;
+                }
+            } else {  // i is 3 or 4
+                if (i == 3) {
+                    return i;  // i is 3
+                } else {  // i is 4
+                    return i;
+                }
+            }
+        } else {  // i is 5, 6, 7, or 8
+            if (i <= 6) {
+                if (i == 5) {
+                    return i;  // i is 5
+                } else {  // i is 6
+                    return i;
+                }
+            } else {  // i is 7 or 8
+                if (i == 7) {
+                    return i;  // i is 7
+                } else {  // i is 8
+                    return i;
+                }
+            }
+        }
+    } else {  // i is 9, 10, 11, 12, 13, 14, 15, or 16
+        if (i <= 12) {
+            if (i <= 10) {
+                if (i == 9) {
+                    return i;  // i is 9
+                } else {  // i is 10
+                    return i;
+                }
+            } else {  // i is 11 or 12
+                if (i == 11) {
+                    return i;  // i is 11
+                } else {  // i is 12
+                    return i;
+                }
+            }
+        } else {  // i is 13, 14, 15, or 16
+            if (i <= 14) {
+                if (i == 13) {
+                    return i;  // i is 13
+                } else {  // i is 14
+                    return i;
+                }
+            } else {  // i is 15 or 16
+                if (i == 15) {
+                    return i;  // i is 15
+                } else {  // i is 16
+                    return i;
+                }
+            }
+        }
+    }
+
+    return 0;
+}  

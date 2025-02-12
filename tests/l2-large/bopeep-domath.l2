@@ -1,0 +1,11 @@
+//test return 131
+
+int main () {
+    int x = 0;
+    int i = 0; 
+    while (i < 10) {
+        x += 10;
+        i++;
+    }
+    return x + 31;
+}

@@ -1,0 +1,14 @@
+//test div-by-zero
+// shift out of range
+
+int main ()
+{
+    int n = 0;
+    int a = 10;
+    int i;
+    for (i = 0; i < 10; i++) {
+        n = n + 5;
+    }
+    a = a << n;
+    return a;
+}

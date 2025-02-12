@@ -1,0 +1,21 @@
+//test return 1024
+
+int main () {
+    bool y = true;
+    bool x = false;
+    bool z = true;
+    bool b = true;
+    bool c = true;
+    bool d = true;
+    bool e = true;
+    bool f = true;
+    int a = -73;
+    if ((x && y && c && b && d && e && f) || ((a & 1) == 1)) {
+        x = !x;
+    }
+    if (x && y && c && b && d && e && f) return a & (1 << 10);
+    else {
+        int j;
+    }
+    return a & 1;
+}

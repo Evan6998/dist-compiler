@@ -1,0 +1,8 @@
+//test return 3
+
+int main(){
+    int x = 3;
+    bool y = true;
+    int z = 0;
+    return y ? x : z;
+}

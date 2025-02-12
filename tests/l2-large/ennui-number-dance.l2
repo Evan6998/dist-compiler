@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int main() {
+    int v = 50000;
+    for (int i = 0; i < 33; i++) {
+        v = (v << i) >> i;
+    }
+    return v;
+}

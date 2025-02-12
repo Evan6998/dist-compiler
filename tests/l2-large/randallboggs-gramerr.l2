@@ -1,0 +1,19 @@
+//test error
+//Improperly formatted code, no proper return statement
+int main() {
+    int hola;
+    int adios;
+    if (5 >= 2) {
+        while (true) {
+            hola = 6;
+            hola--;
+            adios += hola;
+        }
+        return hola;
+    } else {
+        int minecraft;
+        minecraft = 2;
+        minecraft *= minecraft;
+        minecraft *= (2 * minecraft);
+    }
+}

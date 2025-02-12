@@ -1,0 +1,19 @@
+//test error
+// attempting to break while outside of a loop should result in a compilation error
+
+int main()
+{
+  {
+    if (false) {
+      return 0;
+    }
+
+    while (true) {
+      continue;
+    }
+
+    break;  // nope, not in a loop
+  }
+
+  return 1;
+}

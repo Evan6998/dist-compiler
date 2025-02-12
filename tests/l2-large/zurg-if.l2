@@ -1,0 +1,17 @@
+//test return 8
+// test arithmetic operation with binop, asnop, and if-statement
+
+int main() { 
+    int a;
+    int b;
+    int c;
+    a = 20;
+    b = 5;
+    c = 4;
+    if (a > 5)
+       b += c;
+    else
+        b -= c;
+    c *= a / b;
+    return c;
+}

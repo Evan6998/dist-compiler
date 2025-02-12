@@ -1,0 +1,11 @@
+//test div-by-zero
+// division by zero
+
+int main()
+{
+    int a = -1;
+    if(a < 1) {
+        return a/0; // raise error 
+    }
+    return a;
+}

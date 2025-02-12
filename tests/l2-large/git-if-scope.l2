@@ -1,0 +1,18 @@
+//test return 1
+int main() {
+	int x;
+	if (true) {
+		if (true) {
+			x = 1;
+		} else {
+			x = 2;
+		}
+	} else {
+		if (true) {
+			x = 3;
+		} else {
+			x = 4;
+		}
+	}
+	return x;
+}

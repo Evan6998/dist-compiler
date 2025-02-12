@@ -1,0 +1,12 @@
+//test error
+
+int main(){
+    int x = 1;
+
+    (((x))) = 5;
+
+    (((x + 1))) = 6;
+
+    return 5;
+}
+

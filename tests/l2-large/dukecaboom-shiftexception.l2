@@ -1,0 +1,18 @@
+//test div-by-zero
+
+int main()
+{
+    int bits = 64;
+    bool all_ones = true;
+
+    if (all_ones) {
+        int ret = 0;
+        for (int i = 0; i < bits; i++) {
+            ret += 1 << i;
+        }
+        return ret;
+    }
+    else {
+        return 0;
+    }
+}

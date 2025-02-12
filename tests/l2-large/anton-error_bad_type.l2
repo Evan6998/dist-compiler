@@ -1,0 +1,13 @@
+//test error
+
+int main()
+{
+    int x = 1;
+    int y = 2;
+    bool b = false;
+    if(x!=true)
+    {
+        return 0;
+    }
+    return 1;
+}

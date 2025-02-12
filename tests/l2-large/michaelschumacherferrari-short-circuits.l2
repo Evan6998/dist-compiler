@@ -1,0 +1,15 @@
+//test return 15411;
+// short circuiting on boolean binops should dodge the divide by 0 errors
+int main()
+{
+  int z = 3 + 5 - 8;
+  
+  if ((6 + 7 == 12) && (5 / z == 5)) {
+    return -1;
+  }
+  if ((6 + 7 == 13) || (5 / z == 5)) {
+    return 15411;
+  }
+  return -2;
+    
+}

@@ -1,0 +1,10 @@
+//test return 1
+
+int main() {
+    int x = 0;
+    bool y = x == 0 || 1 / x > 0;
+    for (int i = 0; i < 10; i++) {
+        y = !y;
+    }
+    return y ? y ? y ? 1 : 2 : 3 : 4;
+}

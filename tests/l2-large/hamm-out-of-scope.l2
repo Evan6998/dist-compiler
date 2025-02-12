@@ -1,0 +1,11 @@
+//test error
+
+int main () {
+  int x = 5;
+
+  {
+    int z = 2;
+  }
+
+  return z;
+}

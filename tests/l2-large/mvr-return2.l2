@@ -1,0 +1,16 @@
+//test return 300
+
+int main() 
+{
+  int ret;
+  ret = 100;
+  {
+    int x = 200;
+    ret += x;
+  }
+  {
+    int y = 0;
+    ret += y;
+  }
+  return ret;
+}

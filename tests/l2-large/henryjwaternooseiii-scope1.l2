@@ -1,0 +1,21 @@
+//test return 0
+//testing scope
+
+int main() {
+    int x = 1;
+    {
+        x = 2;
+        {
+            x += 1;
+        }
+    }
+    {
+        int y = 2;
+    }
+    {
+        int y = 3;
+    }
+    x -= 3;
+
+    return x;
+}

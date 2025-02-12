@@ -1,0 +1,19 @@
+//test return 1
+
+int main(){
+
+    int x;
+    int y;
+    int z;
+
+    if(true){
+        return 1;
+        int w = x + y + z;
+    }else{
+        return 2;
+        int w = x + y + z;
+    }
+
+    int w = x + y + z;
+}
+

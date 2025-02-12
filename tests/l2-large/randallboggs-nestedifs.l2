@@ -1,0 +1,21 @@
+//test return 4
+//Test nested if statements
+
+int main() {
+    if (true) {
+        if (false) {
+            return 3;
+        } else {
+            if (true) {
+                return 4;
+            }
+            return 2;
+        }
+    } else {
+        if (false) {
+            return 69;
+        } else {
+            return 420;
+        }
+    }
+}

@@ -1,0 +1,21 @@
+//test div-by-zero
+
+int main()
+{
+  int bananas = 2;
+  int apples = 7;
+
+  if (apples == 2) {
+    return 2;
+  } else if (apples == 7) {
+    if (bananas == 2) {
+      bananas = 0;
+    } else {
+      bananas = 3;
+    }
+  } else {
+    apples = 700;
+  }
+
+  return apples % bananas;
+}

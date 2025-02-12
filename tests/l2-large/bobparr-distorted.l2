@@ -1,0 +1,15 @@
+//test return -2147483648
+
+int main() {
+    int x;
+    {
+        int y = 0;
+        x = y;
+    }
+    {
+        int y = x;
+        y++;
+        x = y << 31;
+    }
+    return x;
+}

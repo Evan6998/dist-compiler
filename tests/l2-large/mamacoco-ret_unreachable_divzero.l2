@@ -1,0 +1,6 @@
+//test return 9
+
+int main() {
+    return 9;
+    1/0;
+}

@@ -1,0 +1,13 @@
+//test error
+// attempt to compare an int to a bool
+
+int main ()
+{
+  int a = 1;
+
+  if (a == true) { // Should error here
+    return 0;
+  } else {
+    return 1;
+  }
+}

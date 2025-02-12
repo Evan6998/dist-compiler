@@ -1,0 +1,22 @@
+//test return 0
+int main(){
+
+    {
+        {
+            {
+                {
+                    bool b = true;
+                    if(b){
+                        return 0;
+                    }
+                    while(b){
+                        return 0;
+                    }
+                }
+            }
+        }
+
+    }
+
+    return 2;
+}

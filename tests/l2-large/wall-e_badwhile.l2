@@ -1,0 +1,9 @@
+//test div-by-zero
+int main() {
+    int a = -500;
+    while (a < 500) {
+        a += 1;
+        int b = 1 / a;
+    }
+    return a;
+}

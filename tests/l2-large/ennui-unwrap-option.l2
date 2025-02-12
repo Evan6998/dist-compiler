@@ -1,0 +1,7 @@
+//test error
+
+int main() {
+    bool option = true;
+    int test = option?;
+    return 556--; 
+}

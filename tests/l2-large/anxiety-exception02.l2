@@ -1,0 +1,11 @@
+//test div-by-zero
+//out of range shift
+
+int main() {
+    int x;
+    int k;
+
+    x = 2147483648;
+    k = -1;
+    return x << k;
+}

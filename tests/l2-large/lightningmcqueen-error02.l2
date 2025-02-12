@@ -1,0 +1,11 @@
+//test error
+//scope error
+
+int main(){
+    bool x = true;
+
+    if (x){
+        int y = 5;
+    }
+    return y;
+}

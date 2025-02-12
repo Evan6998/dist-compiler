@@ -1,0 +1,5 @@
+//test div-by-zero
+//shift by > 32
+int main () {
+    return 1 << 35;
+}

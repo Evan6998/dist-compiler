@@ -1,0 +1,14 @@
+//test div-by-zero
+
+int main () {
+    bool y = true;
+    int x = 1999999;
+    if (y && 43 / 7 == 6) x = 5;
+    for (int i = 0; i < 2000000; i++) {
+        if (y || !y) {
+            y != i % x < 73 && y;
+            x--;
+        }
+    }
+    return x;
+}

@@ -1,0 +1,33 @@
+//test return 8
+
+int main() {
+    int x;
+    int y;
+
+    x = 0;
+    y = 0;
+
+    if (true) { 
+        if (false) {
+            x = x + 1;
+            x = x + 2;
+            y = y + 1;
+            y = y + 2;
+            return 0;
+        } else {
+            x = x + 3;
+            x = x + 4;
+        }
+
+        x = x + 1;
+        x = x + 2;
+    } else {
+        x = x + 5;
+        y = y + 5;
+    }
+
+    int z;
+    z = x + y;
+
+    return 8;
+}

@@ -1,0 +1,40 @@
+//test return 52
+
+int main ()
+{
+  int res;
+  int n;
+  int x;
+  int y;
+  int z;
+  bool is_true = false;
+  if (is_true) {
+    n = 0;
+  }
+  else {
+    n = 1;
+  }
+  x = n + 1;
+  y = x * 10 + x;
+  z = y + 5;
+  if (z % 3 != 0 || y % 2 == 1) {
+    n << x;
+    if (n % 5 != 0) {
+      y += 5;
+      z += 10;
+    }
+    else {
+      x += 100;
+      if (x % 2 != 0) {
+        n += 1;
+        y += 60;
+      }
+      else {
+        z >> 2;
+        n -= 7;
+      }
+    }
+  }
+  res = n + x + y + z;
+  return res;
+}

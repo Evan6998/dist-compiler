@@ -1,0 +1,13 @@
+//test error
+// operation with wrong types
+
+int main () {
+    int a;
+    bool b = true;
+    int c;
+    int d;
+    a = b ? 4 : 5;
+    c = (a <= 4) ? a : 5;
+    d = b + c;
+    return d;
+}

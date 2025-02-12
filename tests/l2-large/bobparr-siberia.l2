@@ -1,0 +1,18 @@
+//test div-by-zero
+
+int main() {
+    int shift = 1;
+    while (shift < 25) {
+        if ((shift & 7) == 0) {
+            shift |= 7;
+        }
+        // add 1 to shift
+        int i = 1;
+        shift ^= i;
+        while ((shift & i) == 0) {
+            i <<= 1;
+            shift ^= i;
+        }
+    }
+    return 1 << shift;
+}

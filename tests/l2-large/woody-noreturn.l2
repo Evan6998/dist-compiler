@@ -1,0 +1,14 @@
+//test error
+
+int main () {
+    if (true) {
+        if (false)
+            return 0;
+    }
+    else {
+        if (false) 
+            return 3;    
+        else 
+            return 1;
+    }
+}

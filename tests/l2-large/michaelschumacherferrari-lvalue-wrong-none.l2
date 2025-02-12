@@ -1,0 +1,12 @@
+//test error
+// lvalue doesnt actually exist
+int main()
+{
+  int a;
+  a = 15410;
+
+  ((((()))))++;
+
+  return a;
+    
+}

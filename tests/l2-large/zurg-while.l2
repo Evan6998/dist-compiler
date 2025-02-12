@@ -1,0 +1,22 @@
+//test return 15000
+
+int main ()
+{
+  int n;
+  int i;
+  int o = 5;
+
+  i = 0;
+  n = 15;
+  while (i <= o) {
+    n *= 10;
+    i += 2;
+  }
+
+  if (o < 3) {
+    return 1 % 0;
+  } 
+  else {
+    return n;
+  }
+}

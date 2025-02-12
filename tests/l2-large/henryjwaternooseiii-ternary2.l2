@@ -1,0 +1,10 @@
+//test return 2
+//testing that ternaries only execute the correct path
+
+int main() {
+    int x = 0;
+    
+    x = false ? (1 / 0) : 2;
+
+    return x;
+}

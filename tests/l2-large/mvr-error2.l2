@@ -1,0 +1,19 @@
+//test error
+// a declaration out of scope
+
+int main()
+{
+    int a = 0;
+    int b = 1;
+    int c = 2;
+    int d = 3;
+
+    {
+        int e = a + b;
+        e = e + c;
+        e = e + d;
+    }
+
+    int a = a + e;
+    return a;
+}

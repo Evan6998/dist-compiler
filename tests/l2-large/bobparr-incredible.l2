@@ -1,0 +1,9 @@
+//test return 55
+
+int main() {
+    int x = 0;
+    for (int y = 10; y > 0; y--) {
+        x += y;
+    }
+    return x;
+}

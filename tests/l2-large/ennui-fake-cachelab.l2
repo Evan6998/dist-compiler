@@ -1,0 +1,13 @@
+//test return 1200000
+
+int main() {
+    int res = 0;
+    for (int i = 0; i < 10000; i++) {
+        int block_off = 0;
+        for (int block = 0; block < 16; block++) {
+            res += i*block_off + block;
+        }
+        block_off += 1;
+    }
+    return res;
+}

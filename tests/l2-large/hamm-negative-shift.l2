@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main () {
+  bool neg = true;
+  int shift = 5;
+  if (true) {
+    shift = 0 - shift;
+  }
+  return 1 >> shift;
+}

@@ -1,0 +1,14 @@
+//test return 17
+
+int main() {
+    bool a = false;
+    int c = 7;
+
+    for (int i = 0; i < 10; i++) {
+        int b = 7;
+        c++;
+        a = true;
+    }
+
+    return c;
+}

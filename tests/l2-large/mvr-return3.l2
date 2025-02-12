@@ -1,0 +1,17 @@
+//test return 2
+
+int main()
+{
+  int ret = 0;
+  {
+    int x = 0;
+    x++;
+    ret += x;
+  }
+  {
+    int x = 0X2;
+    ret += x;
+  }
+  ret = 2;
+  return ret;
+}

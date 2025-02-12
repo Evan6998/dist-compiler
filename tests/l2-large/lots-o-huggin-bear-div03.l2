@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int main() {
+    int x = 0;
+    for (int i = 1; i <= 10; i++) {
+        x = 0;
+        x += i;
+    }
+    return x / 0;
+}

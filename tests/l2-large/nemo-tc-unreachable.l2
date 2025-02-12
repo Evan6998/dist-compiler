@@ -1,0 +1,18 @@
+//test return 1
+
+int main() {
+    int x = 1;
+    bool y = x == 1;
+
+    if (!y) {
+        int z; int z2;
+        return x;
+        x = z + 5;
+        int w = z + z2;
+        int lk = (y ? z : z2) + x + (false ? z2 : z);
+    }
+
+    return x;
+}
+
+

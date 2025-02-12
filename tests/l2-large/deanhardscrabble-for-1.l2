@@ -1,0 +1,11 @@
+//test return 45
+
+int main() {    
+  int a = 0;
+  int i = 9;
+  for (; i >= 0;) {
+    a += i;
+    i--;
+  }
+  return a;
+}

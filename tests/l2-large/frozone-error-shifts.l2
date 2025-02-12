@@ -1,0 +1,7 @@
+//test error
+
+int main(){
+    bool x = 3;
+    x += 4000;
+    return x;
+}

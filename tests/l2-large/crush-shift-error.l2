@@ -1,0 +1,13 @@
+//test div-by-zero
+
+int main ()
+{
+    int a = 1;
+    
+    int i;
+    for (i = 0; i < 64; i++) {
+        a <<= i;
+    }
+    
+    return a;
+}

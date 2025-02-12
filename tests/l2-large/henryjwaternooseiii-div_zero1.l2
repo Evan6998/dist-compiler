@@ -1,0 +1,14 @@
+//test div-by-zero
+//dividing by zero in conditionals
+
+int main() {
+    int x = 1;
+    int y = 1;
+
+    if (x == y){
+        y -= 1;
+        int z = x / y;
+    }
+
+    return 0;
+}

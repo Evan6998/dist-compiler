@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int main() {
+    int x = 0;
+    int y = 0;
+    y = x + 1 * 2;
+
+    bool bruh = (x == y) && (y == 0);
+
+    if ((y >= x) && (0 < 122)) {
+        return 122 << -1;
+    } else {
+        return 15122;
+    }
+}

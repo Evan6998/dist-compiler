@@ -1,0 +1,16 @@
+//test return 45
+
+int main() 
+{
+  int a;
+  int b;
+  int c;
+
+  c = 10;
+  b = 0;
+  for(a = 1; a < c; a+=1) 
+  {
+    b += a;
+  }
+  return b;
+}

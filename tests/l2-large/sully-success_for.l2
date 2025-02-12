@@ -1,0 +1,9 @@
+//test return 1300
+
+int main(){
+    int x = 666;
+    for (int i = 634; i > 0; i--){
+        x++;
+    }
+    return x;
+}

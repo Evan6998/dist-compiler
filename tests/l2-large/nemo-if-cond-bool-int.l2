@@ -1,0 +1,17 @@
+//test return 6
+
+int main() {
+    int x = 1;
+    bool y = x == 1;
+
+    if(y) {
+        y = false;
+    }
+
+    x += 3;
+
+    int z = y ? 1 : 2 + x;
+
+    return z;
+}
+

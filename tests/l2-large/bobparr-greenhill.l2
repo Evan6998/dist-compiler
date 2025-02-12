@@ -1,0 +1,25 @@
+//test return -1
+
+int main() {
+    int min = -2147483648;
+    int a = min;
+
+    for (int z = a; z != -1; z >>= 1) {
+        if (z < 0 || (z < 0 ? (2-2)/(1-1) == 2 : 32 << -1 == 16)) {
+            a ^= z;
+        }
+        if ((a & min) != 0 && true ? 0/0 == 1 : false) {
+            a |= min;
+        } else {
+            // this path always executes, and a is 0
+            int i = 15;
+            while (i > 0) {
+                a += i;
+                i >>= a & 3;
+            }    
+        }
+        a += (z >> 1) - 17;
+    }
+
+    return a;
+}

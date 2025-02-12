@@ -1,0 +1,9 @@
+//test div-by-zero
+int main() {
+    int x = 23;
+    {
+        int y = 23;
+        x -= y;
+    }
+    return 23 / x;
+}

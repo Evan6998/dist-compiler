@@ -1,0 +1,26 @@
+//test return -15
+int main() {
+	int x = 0;
+	int y = 0;
+	{
+		x++;
+		y--;
+	}
+	int z = (x == y) ? 1 : 2;
+	while (z < 5)
+	{
+		z++;
+		{
+			(x) *= y;
+			(y) -= 2;
+		}
+		bool q = y < x;
+	}
+	while (false)
+		bool c = true;
+	return x;
+	{
+	}
+	while (true)
+		int c = 0;
+}

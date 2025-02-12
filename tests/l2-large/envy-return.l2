@@ -1,0 +1,12 @@
+//test error
+
+int main() {
+    if (true) {
+        return 0;
+    }
+    else {
+        while (true) {
+            return 1;
+        }
+    }
+}

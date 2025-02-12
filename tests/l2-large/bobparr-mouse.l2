@@ -1,0 +1,13 @@
+//test error
+
+int main() {
+    int x = 0;
+    while (int i < 10) {
+        i = 1;
+        x += i;
+        i += x;
+    } else {
+        i = 11;
+    }
+    return x;
+}

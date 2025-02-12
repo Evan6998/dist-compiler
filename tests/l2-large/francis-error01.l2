@@ -1,0 +1,12 @@
+//test error
+
+int main ()
+{
+  int n;
+  int x;
+  int y;
+  int z;
+  bool is_true;
+  is_true = -1;
+  return is_true;
+}

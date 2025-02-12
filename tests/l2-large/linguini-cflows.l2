@@ -1,0 +1,29 @@
+//test return 3
+int main(){
+
+    bool b = false;
+    int x = 2;
+    {
+        b = true;
+        while(b){
+            x += 1;
+            if(x == 100){
+                return 3;
+            }else{
+                x - 200;
+            }
+
+            if (x < 0){
+                b = false;
+            }
+        }
+
+        int y = 3;
+        for(y = 4; y<100; y--){
+            y++;
+        }
+
+        return y;
+
+    }
+}

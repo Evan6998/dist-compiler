@@ -1,0 +1,12 @@
+//test error
+
+int main(){
+    int y = 0;
+    if (true){
+        int x = 6;
+    }
+    else {
+        y = 4;
+    }
+    return x + y;
+}

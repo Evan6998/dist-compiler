@@ -1,0 +1,12 @@
+//test return -11117368
+
+int main () {
+    int a = 13;
+    int b = a << 15;
+    int c = 1234567;
+    int d = c >> 8;
+    int e = c - d;
+    int f = (~52) ^ (9876 | 12345432);
+    return f + e;
+    
+}

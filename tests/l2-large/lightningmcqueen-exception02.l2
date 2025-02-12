@@ -1,0 +1,7 @@
+//test div-by-zero
+
+int main() {
+    int x = 0xdeadbeef;
+    int y = ~x;
+    return (5 / (x & y));
+}

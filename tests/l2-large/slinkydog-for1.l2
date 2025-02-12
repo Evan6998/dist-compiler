@@ -1,0 +1,13 @@
+//test return 4950
+
+
+
+int main(){
+    int result = 0;
+
+    for (int x = 0; x < 100;x++){
+        result+=x;
+    }
+
+    return result;
+}

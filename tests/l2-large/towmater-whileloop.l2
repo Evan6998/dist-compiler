@@ -1,0 +1,12 @@
+//test return 13
+
+int main() {
+  int x = 0;
+  while (x < 10) x += 1; x += 3;
+
+  while (false) {
+    x += 10;
+  }
+  
+  return x;
+}

@@ -1,0 +1,29 @@
+//test return 0
+
+int main()
+{
+    bool b = false;
+    bool a = true;
+    bool c = false;
+    bool d = true;
+    bool e = false;
+    int ans = 0;
+    if(a)
+    {
+        if(!b)
+        {
+            if(c || d)
+            {
+                if(!!!!!e)
+                {
+                    ans = 0;
+                }
+                else
+                {
+                    ans = 1;
+                }
+            }
+        }
+    }
+    return ans;
+}

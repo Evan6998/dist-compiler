@@ -1,0 +1,13 @@
+//test error
+
+int main() {
+  int a = 10, b = 5;
+  while (a > 0 &&) {
+    a -= 2;
+    if (a == 0) {
+      b -= 5;
+      int result = 10 / b;
+  }
+  return 0;
+}
+}

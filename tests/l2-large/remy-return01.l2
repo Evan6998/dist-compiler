@@ -1,0 +1,25 @@
+//test return 15611
+// in place multi and add
+// has an expr as the return argument
+
+int main ()
+{
+  int a = 10;
+  int b = 20;
+  int c = 3;
+  int d = 500;
+  int e = 11;
+
+  b *= a; // 200
+  a *= c; // 30
+  c *= b; // 600
+
+  int result = a * d; // 15000
+  result += c; // 15600
+
+  if (result > 15611) {
+    return 1; //Should not reach this
+  } else {
+    return result + e; // 15611
+  }
+}

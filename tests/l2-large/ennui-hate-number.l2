@@ -1,0 +1,11 @@
+//test div-by-zero
+
+int main() {
+    int least_favorite_number = 88;
+    for (int i = 0; i < 100; i++) {
+        if (i == least_favorite_number) {
+            least_favorite_number /= 0;
+        }
+    }
+    return least_favorite_number-1;
+}

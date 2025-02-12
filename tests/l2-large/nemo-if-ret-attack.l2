@@ -1,0 +1,32 @@
+//test error
+
+int main(){
+    int x = 0;
+
+    if(true)
+        if(true)
+            if(true)
+                if(true)
+                    if(true)
+                        return x;
+                    else
+                        return x;
+                else
+                    return x;
+            else
+                return x;
+        else
+            return x;
+    else
+        if(true)
+            if(true)
+                if(true)
+                    if(true)
+                        return x;
+                    else
+                        return x;
+                else
+                    return x;
+            else
+                return x;
+}

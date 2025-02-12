@@ -1,0 +1,8 @@
+//test return 0
+//shift arithmetic
+
+int main() {
+    int i = 9;
+    int k = 31;
+    return i >> k;
+}

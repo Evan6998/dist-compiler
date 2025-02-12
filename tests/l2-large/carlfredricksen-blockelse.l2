@@ -1,0 +1,17 @@
+//test error 
+// Ensures that elses aren't found inside of if's body
+
+int main() {
+    int x = 0; 
+    int y = 1; 
+    if (x > -1) {
+        {
+            int z = 10;
+            else {
+                return z; 
+            }
+        }
+    } 
+
+    return 1; 
+}

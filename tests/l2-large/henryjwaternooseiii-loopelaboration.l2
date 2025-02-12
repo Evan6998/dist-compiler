@@ -1,0 +1,12 @@
+//test return 10
+//loop elaboration?
+
+int main() {
+    int x = 0;
+
+    int i = 100;
+
+    for (i = 0; i < 10; i++) {}
+
+    return i;
+}

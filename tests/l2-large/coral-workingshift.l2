@@ -1,0 +1,6 @@
+//test return 32
+
+int main() { 
+    int i = 1 << 5;
+    return i;
+}

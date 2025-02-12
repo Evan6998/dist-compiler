@@ -1,0 +1,16 @@
+//test return 289
+
+int main() {
+    int x = 15411;
+    int y;
+
+    if (x > 15122) {
+        return x - 15122;
+    }
+    else {
+        return 15122;
+    }
+
+    int z = y << 32;
+    return ~z;
+}

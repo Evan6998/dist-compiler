@@ -1,0 +1,18 @@
+//test error
+// test that a variable which is only possibly initialized in a loop is caught by the compiler
+
+int main()
+{
+  int hey;
+  int hello;
+  int WASSUP;
+  int possibly_uninitialized;
+
+  hey = 0;
+  hello = 1;
+  for (WASSUP = 2; hello < 5; hello += 1) {
+    possibly_uninitialized = hey + hello;  // initialize it here, but what if this loop doesn't run?
+  }
+
+  return possibly_uninitialized;  // using it should result in an error
+}

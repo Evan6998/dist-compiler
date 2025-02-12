@@ -1,0 +1,10 @@
+//test error
+
+int main() {
+  bool integer = false;
+  int x = 1;
+
+  integer = (x < 5) || integer;
+
+  return integer;
+}

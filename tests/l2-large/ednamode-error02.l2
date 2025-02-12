@@ -1,0 +1,6 @@
+//test error
+int main () {
+    int i = 0;
+    bool b = false;
+    return i & b;
+}

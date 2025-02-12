@@ -1,0 +1,9 @@
+//test return 1
+
+int main() { 
+    int a = 1;
+    while (false)
+    {
+        a = 0;
+    }
+    return a; }

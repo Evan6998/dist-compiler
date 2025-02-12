@@ -1,0 +1,65 @@
+//test div-by-zero
+
+int main () {
+    int a;
+    int b;
+    int c; 
+    int d;
+    int e;
+    int f;
+    int g;
+    int h;
+    int i;
+    int j;
+    int k;
+    int l;
+    int m;
+    int n;
+    int o;
+    {
+        int p;
+    }
+    int q;
+    int r;
+    int s;
+    int t;
+    int u;
+    int v;
+    int w;
+    int x;
+    int y;
+    int z;
+    for (int p = 0; p < 20000; p++) {
+        if (p == 0) {
+            a = 1;
+            b = a << 1;
+            c = b << 1;
+            d = c << 1;
+            e = d >> 4;
+            f = e + 5 << 4;
+            g = f + a + c;
+            h = a * c * e;
+            i = a * c + e;
+            j = i * i - 24930;
+            k = p + 5;
+            l = 349;
+        }
+        else {
+            a = 1;
+            b = a << 1;
+            c = b << 1;
+            d = c << 1;
+            e = d >> 4;
+            f = e + 5 << 4;
+            g = f + a + c;
+            h = a * c * e;
+            i = a * c + e;
+            j = i * i - 24930;
+            k = p + 5;
+            l = 349;
+        }
+        if (p == 20000 - 1) return 1 << p;
+    }
+
+    return 0;
+}

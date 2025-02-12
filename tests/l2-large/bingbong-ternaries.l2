@@ -1,0 +1,5 @@
+//test return 6
+int main() {
+    int x = (true ? 24 : -1) / (false ? 8 : 4);
+    return x;
+}

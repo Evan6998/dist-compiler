@@ -1,0 +1,13 @@
+//test return 1
+
+int main() {
+  int x = 0;
+
+  1 + 1;
+
+  for (int i = 10; i < 10; 1 + 2) {
+     x++;
+  }
+
+  return 1;
+}

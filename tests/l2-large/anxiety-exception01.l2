@@ -1,0 +1,11 @@
+//test div-by-zero
+//shift quantity out of range should result in a runtime error
+
+int main() {
+    int x;
+    int k;
+
+    x = 2048;
+    k = 32;
+    return x >> k;
+}

@@ -1,0 +1,9 @@
+//test return 0
+
+int main(){
+    int y = 10 * 2;
+    if (y == 20) {
+        return 0;
+    }
+    return 1;
+}

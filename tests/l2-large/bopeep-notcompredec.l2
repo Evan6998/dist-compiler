@@ -1,0 +1,11 @@
+//test error
+// y declared twice after garbage
+
+int main () {
+    int y = 0;
+    int x = 1;
+    while (x != 0) {
+        x++;
+    }
+    bool y = true;
+}

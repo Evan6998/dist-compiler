@@ -1,0 +1,20 @@
+//test return 15611
+// For Loop
+// in place multi and add
+// has an expr as the return argument
+
+int main ()
+{
+  int b = 100;
+  int c = b;
+  int a;
+
+  for (a = 10; a < 10000; a *= a) {
+    c += c;
+  } // a = 10000, c = 400
+
+  int d = c * 10; // 4000
+  c += 100; // 500
+
+  return a + d + c + 1111; // 15611
+}

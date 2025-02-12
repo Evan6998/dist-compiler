@@ -1,0 +1,14 @@
+//test error
+
+// No return in all branches
+int main() {
+    int declared_1;
+    declared_1 = 0;
+    for(declared_1 < 10; declared_1++) {
+        if (declared_1 % 5 == 0) {
+            return 1;
+        } else {
+            return -1;
+        }
+    }
+}

@@ -1,0 +1,11 @@
+//test return 15
+// Test chained operations + non-SSA
+int main() {
+    int x;
+    int y;
+    x = 5;
+    y = (x + 2) * 2;
+    y += 1;
+    y = x > 10 ? x: y;
+    return y;
+}

@@ -1,0 +1,10 @@
+//test return 1
+//testing ternaries
+
+int main() {
+    int x = 0;
+    
+    x = true ? 1 : 2;
+
+    return x;
+}

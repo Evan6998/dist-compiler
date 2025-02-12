@@ -1,0 +1,18 @@
+//test return 18
+
+int main() {
+    int x = -15411;
+    int total = 0;
+
+    for (int jump = 4; jump >= 0; jump--) {
+        total += 1 << jump;
+        if (x >> total == -1) {
+            total ^= 1 << jump;
+        }
+    }
+
+    if (x == -1) {
+        total--;
+    }
+    return 31 - total;
+}

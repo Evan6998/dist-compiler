@@ -1,0 +1,17 @@
+//test return 0
+int main() {
+    bool a = true;
+    while (a) {
+        {
+            int b = 10;
+            bool c = false;
+            for (int g = 1; g < b; g *= 2) {
+                if (g == 7) {
+                    return 3;
+                }
+            }
+            a = c;
+        }
+    }
+    return 0;
+}

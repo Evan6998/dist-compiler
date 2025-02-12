@@ -1,0 +1,32 @@
+//test error
+// Tests to ensure that the static semantics are followed
+// Using operational reasoning could conclude this would always return
+int main() {
+    int result1 = 0;
+
+    // this would always return 
+    for (int i = 0; i < 1000; i++) {
+        if (result > 100) {
+            return result;
+        }
+        result += 1; 
+    }
+
+    int result2 = 0; 
+    {
+        int i = 1; 
+        while (i < 32) {
+            i *= 2; 
+            result2 += i;
+        }
+    }
+
+    // would always return
+    if (result < (1 << 30)) {
+        return result;
+    }
+
+    if (result > 1) {
+        return 1; 
+    }
+}

@@ -1,0 +1,7 @@
+//test error
+// test live-in variable in its declaration
+
+int main() { 
+    int x = x + 1;
+    return x;
+}

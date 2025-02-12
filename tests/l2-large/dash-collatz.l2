@@ -1,0 +1,11 @@
+//test return 9232
+
+int main() {
+    int v = 27;
+    int m = 0;
+    while (v != 1) {
+        v = v % 2 == 0 ? v/2 : 3*v+1;
+        m = v>m ? v : m;
+    }
+    return m;
+}

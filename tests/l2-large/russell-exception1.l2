@@ -1,0 +1,11 @@
+//test div-by-zero
+int main()
+{
+  int x = 0;
+  while (x < 10){
+    int z = 4 / x;
+    x++;
+  }
+  
+  return x;
+}

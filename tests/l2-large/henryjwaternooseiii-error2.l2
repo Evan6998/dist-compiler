@@ -1,0 +1,7 @@
+//test error
+//undeclared stuff
+
+int main() {
+    int x;
+    return x;
+}

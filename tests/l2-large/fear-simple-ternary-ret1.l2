@@ -1,0 +1,8 @@
+//test return 1
+
+int main() {
+    int x;
+    bool y = false;
+    x = y ? 12 : 1;
+    return x;
+}

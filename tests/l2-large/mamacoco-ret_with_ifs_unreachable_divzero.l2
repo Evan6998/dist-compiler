@@ -1,0 +1,15 @@
+//test return 15312
+
+int main() {
+    int j = 0;
+    if (j == 0) {
+        j += 10000;
+        if (j == 10000) {
+            j += 5000;
+            if (j == 15000) {
+                j += 312;
+            }
+        } else {1/0;}
+    } else {1/0;}
+    return j;
+}

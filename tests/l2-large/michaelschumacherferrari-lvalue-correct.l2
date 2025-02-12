@@ -1,0 +1,14 @@
+//test return 15411
+// unwrap lvalues in parens
+int main()
+{
+  int a;
+  a = 15410;
+
+  (a)++;
+  ((((a))))--;
+  (((((((a)))))))++;
+
+  return a;
+    
+}

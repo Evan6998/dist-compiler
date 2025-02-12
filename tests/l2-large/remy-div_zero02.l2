@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int main ()
+{
+  int a = 1;
+
+  {
+    a = 0;
+  }
+
+  return 100 / a; // Should raise SIGFPE here
+}

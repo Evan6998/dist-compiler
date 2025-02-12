@@ -1,0 +1,12 @@
+//test div-by-zero
+// division by zero
+
+int main() 
+{
+    {
+        int a = 0;
+        int b;
+        for(b = 0; b < 100; b += 1) { return (a % 0); }
+    }
+    return 0;
+}

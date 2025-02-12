@@ -1,0 +1,4 @@
+//test return 940
+int main () {
+    return 100 >> 2 << 3 & 400 | 500 ^ 600;
+}

@@ -1,0 +1,17 @@
+//test return 2
+//Test variable initialization in if statements
+
+int main() {
+    int hi1;
+    int hi2;
+    int hi3;
+
+    if (true) {
+        hi1 = 1;
+        hi2 = 2;
+    } else {
+        hi2 = 2;
+        hi3 = 3;
+    }
+    return hi2;
+}

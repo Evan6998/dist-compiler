@@ -1,0 +1,13 @@
+//test div-by-zero
+
+int main() {
+    bool x = true ? (true && true) : false;
+
+    if (x) {
+        if (true || false) {
+            int y = 0x1 >> 15122;
+        }
+    }
+
+    return 0;
+}

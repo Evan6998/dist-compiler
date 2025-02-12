@@ -1,0 +1,11 @@
+//test error
+// redeclare variable within scope
+
+int main () {
+    int x;
+    x = 6;
+    for (int i = 0; i < 5; i ++) {
+        int x = 10;
+    }
+    return x;
+}

@@ -1,0 +1,14 @@
+//test error
+//divby0
+int main()
+{
+    
+    int x = 0;
+    
+    {
+        int y = 0-1;
+        int z = y ^ y;
+        int j = x / z;
+    }
+    return j;
+}

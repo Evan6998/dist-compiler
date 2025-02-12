@@ -1,0 +1,9 @@
+//test return 33
+
+int main() {
+    int i = 0;
+    for (; i < 33;) {
+        i += 1;
+    }
+    return i;
+}

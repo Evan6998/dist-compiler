@@ -1,0 +1,10 @@
+//test return 9
+
+int main() {
+    int i;
+    for(i = 0; i < 5; i += 1) {
+        if (i == 3)
+            return 9;
+    }
+    return i == 3 ? 0 : 1;
+}

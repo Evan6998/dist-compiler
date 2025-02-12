@@ -1,0 +1,17 @@
+//test div-by-zero
+//mod by zero
+
+int main()
+{
+  int ret = 1;
+  int n = 100;
+  int m = 50;
+  for (int i = 0; i < n; i++){
+    for (int j = 0; j < m; j++) {
+        ret++;
+    }
+    ret%=3%0;
+  }
+
+  return ret;
+}

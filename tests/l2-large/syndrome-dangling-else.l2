@@ -1,0 +1,8 @@
+//test return 5
+
+int main()
+{
+  int x = 5;
+  if (x == 3) if (x == 5) x = 7; else x = 6;
+  return x;
+}

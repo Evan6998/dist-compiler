@@ -1,0 +1,10 @@
+//test return 25
+
+int main () {
+  int x = 25;
+  bool b = 5 * x > 200;
+  if ((5 < 2 && 3 >= 4) || (true && !b)) {
+    return x == 7 ? 1 / 0 : x;
+  }
+  return 0;
+}

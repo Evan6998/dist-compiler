@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int main() {
+    int x = 101;
+    int y;
+    if (x > 100) {
+       y = 0;
+    } else {
+       y = 1;
+    }
+    return x/y;
+ }

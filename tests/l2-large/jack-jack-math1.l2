@@ -1,0 +1,14 @@
+//test return 1
+//doing math
+int main()
+{
+    int x = 0;
+    int z;
+    if (true){
+        z = (x == 0) ? 1 : 2;
+    }
+    else{
+        z = (x == 0) ? 2 : 1;
+    }
+    return z;
+}

@@ -1,0 +1,17 @@
+//test error
+//imporperly typed ternary
+
+int main()
+{
+  bool x = false;
+  int y = 0;
+  {
+    if (!x) {
+        y = true ? 2 : false
+    }
+  }
+  {
+    y+=-3
+  }
+  return y++;
+}

@@ -1,0 +1,10 @@
+//test error
+
+int main() {
+    int a = 5;
+    int c = 4;
+    bool b = true;
+    bool d = false;
+    bool e = b || d;
+    return e;
+}

@@ -1,0 +1,19 @@
+//test div-by-zero
+int main() {
+    int x = 1; 
+    int y = 2; 
+    int z = 31; 
+
+    while (z >= 0) {
+        x *= y; 
+        z--; 
+    }
+
+    if (x > 0) {
+        return x; 
+    } else {
+        int a = 32; 
+        a / x;  // impure expression -> can't fold out
+        return x * (y /x);
+    }
+}

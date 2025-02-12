@@ -1,0 +1,7 @@
+//test error
+
+int main() {
+    int horse = true;
+    bool zebra = 5;
+    return horse * zebra;
+}

@@ -1,0 +1,9 @@
+//test return 1683
+
+int main() {
+    int res = 0;
+    for (int x = 0; x < 100; x+=3) {
+        res += x;
+    }
+    return res;
+}

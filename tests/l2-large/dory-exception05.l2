@@ -1,0 +1,13 @@
+//test div-by-zero
+// Test Shift quantity out of range
+int main() {
+    int a;
+    int b;
+    a = 10;
+    b = 0;
+    while (b<100) {
+        b ++;
+    }
+    a = a << b;
+    return a;
+}

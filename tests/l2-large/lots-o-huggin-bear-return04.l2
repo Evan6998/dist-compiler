@@ -1,0 +1,12 @@
+//test return 1
+int main() {
+    int x = 0;
+    int y = 1;
+    {
+        y += x;
+    }
+    {
+        x += y;
+    }
+    return x;
+}

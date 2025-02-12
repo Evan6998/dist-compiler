@@ -1,0 +1,16 @@
+//test return -15
+
+int main() {
+    int x;
+    int y = 0;
+    bool b = false;
+    if (b) {
+        x = 5;
+        y = 10;
+    } else {
+        x = -5;
+        y = -10;
+    }
+    x += y;
+    return x;
+}

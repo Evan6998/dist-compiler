@@ -1,0 +1,37 @@
+//test error
+
+int main()
+{
+  int bananas = 2;
+  int apples = 7;
+
+  if (apples == 2) {
+    return 2;
+  } else if (apples == 7) {
+    if (bananas == 2) {
+      bananas = 0;
+    } else {
+      bananas = 3;
+    }
+    while (1 == 0) {
+      bananas = 11111111;
+      while (1 == 2) {
+        bananas = 11111111;
+      }
+      while (1 == 3) {
+        bananas = 11111111;
+      }
+      while (1 == 4) {
+        bananas = 11111111;
+      }
+      while (1 == 5) {
+        bananas = 11111111;
+      }
+    }
+    break;
+  } else {
+    apples = 700;
+  }
+
+  return apples % bananas; 
+}

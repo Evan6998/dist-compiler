@@ -1,0 +1,15 @@
+//test return 55
+
+int main() {    
+  int a = 0;
+  int b = 1;
+  int n = 10;
+  int temp;
+  while (n > 1) {
+    temp = a + b;
+    a = b;
+    b = temp;
+    n--;
+  }
+  return b;
+}

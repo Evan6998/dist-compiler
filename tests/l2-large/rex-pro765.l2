@@ -1,0 +1,34 @@
+//test return 765
+
+int main ()
+{
+    for(int i = 0; i < 100000; i++) {
+        int j = 0;
+        for(; j < 10; j ++) {
+            i *= 2;
+        }
+    }
+
+    int a = 283;
+    int b;
+
+    if (a < 346) {
+        b = 765;
+    } else {
+        if (a < 346) {
+            if (a < 346) {
+                if (a > 346) {
+                    return a;
+                } else {
+                    b = 765;
+                }
+            } else {
+                b = 765;
+            }
+        } else {
+            return a;
+        }
+    }
+
+    return 765;
+}

@@ -1,0 +1,14 @@
+//test div-by-zero
+// Divide a by 2 until it is zero
+// Attempt to divide a by itself
+
+int main ()
+{
+  int a = 1024;
+
+  while( a != 0 ) {
+    a /= 2;
+  }
+
+  return a / a; // Should raise SIGFPE here
+}

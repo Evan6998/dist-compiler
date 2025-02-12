@@ -1,0 +1,23 @@
+//test div-by-zero
+int main () {
+    int x = 22;
+    for (; x >= 0; x-- ) 
+    {
+        {
+            {
+                {
+                    {
+                        {
+                            {
+                                int y = 15;
+                                y /= x;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+    return x;
+}

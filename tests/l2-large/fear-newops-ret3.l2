@@ -1,0 +1,16 @@
+//test return 3
+
+int main() {
+    int x1 = 1;
+    int x2 = 2;
+    int x3 = 3;
+
+    int y1 = (x2 << x3) ^ x3;
+    int y2 = y1 >> 2;
+    int y3 = x3 ^ (2 << 4);
+    y3 |= y2;
+    y3 = ~y3;
+    y3 --;
+    x2 ++;
+    return y3 & x2;
+}

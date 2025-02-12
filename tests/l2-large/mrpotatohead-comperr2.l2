@@ -1,0 +1,12 @@
+//test error
+// y used but never declared in scope
+
+int main()
+{
+	int x = 0;
+    if (1/x==5)
+	{
+		y = 3;
+	}
+	return x;
+}

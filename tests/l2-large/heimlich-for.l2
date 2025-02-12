@@ -1,0 +1,18 @@
+//test return 82800
+// nested fors
+
+int main() {
+  int ret = 0;
+  for (int i = 0; i < 10; i++)
+    for (int j = 0; j < 10; j++)
+      for (int k = 0; k < i; k++)
+        for (int m = 0; m < k; m++)
+          for (int n = 0; n < j; n++) {
+            int lim = m > k ? i : j;
+            int l = -n;
+            for (; l < lim; l++)
+              ret += 1;
+            ret += l;
+          }
+  return ret;
+}

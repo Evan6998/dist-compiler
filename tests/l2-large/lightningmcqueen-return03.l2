@@ -1,0 +1,9 @@
+//test return 112
+
+int main() {
+    int x = 16;
+    while (x < 100) {
+          x += (x >> 2);
+    }
+    return x;
+}

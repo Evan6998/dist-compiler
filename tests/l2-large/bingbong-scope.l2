@@ -1,0 +1,11 @@
+//test return 18
+
+int main() {
+    int x;
+    if (5 < 9) {
+        x = 18;
+    } else {
+        x = -8;
+    }
+    return x;
+}

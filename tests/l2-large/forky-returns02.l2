@@ -1,0 +1,48 @@
+//test return 513216
+// test twelve nested loops
+int main()  
+{
+    int a = 10;  
+    int b = 3;  
+    int c = 7;  
+    int d = 4;  
+    int e = 2;  
+    int f = 8;  
+    int g = 5;  
+    int h = 12;  
+    int i = 6;  
+    int j = 9;  
+    int k = 15;  
+    int l = 11;
+    
+    int result = 0;
+    
+    // 12 nested loops, each of which iterates 2 or 3 times (46656 iterations total)
+    for (int ia = 0; ia < a; ia += a / 2) {
+        for (int ib = 0; ib < b; ib += b / 2) {
+            for (int ic = 0; ic < c; ic += c / 2) {
+                for (int id = 0; id < d; id += d / 2) {
+                    for (int ie = 0; ie < e; ie += e / 2) {
+                        for (int i_f = 0; i_f < f; i_f += f / 2) {
+                            for (int ig = 0; ig < g; ig += g / 2) {
+                                for (int ih = 0; ih < h; ih += h / 2) {
+                                    for (int ii = 0; ii < i; ii += i / 2) {
+                                        for (int ij = 0; ij < j; ij += j / 2) {
+                                            for (int ik = 0; ik < k; ik += k / 2) {
+                                                for (int il = 0; il < l; il += l / 2) {
+                                                    result += ((a % b) + (c % d)) + ((e % f) * (g % h)) - ((i + j) % (k - l));
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    return result;
+}  

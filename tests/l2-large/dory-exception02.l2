@@ -1,0 +1,12 @@
+//test div-by-zero
+// Test modulo of expression evaluating to zero
+int main() {
+    int a;
+    int b;
+    a = 10;
+    b = a - 5;
+    while (b!=0) {
+        b --;
+    }
+    return 100 % b;
+}

@@ -1,0 +1,41 @@
+//test return 51
+
+int main() {
+    int x = 0; 
+    int y = 0;
+    int z = 0; 
+    int a = 0; 
+    int b = 0;
+
+    // Critical edge merging
+    if (x == y) {
+        x += 10; 
+        y += 2; 
+        z += 3; 
+        if (z - 1 == y) {
+            a++; 
+            b+=5; 
+        }
+    } 
+
+    // Should be 21
+    int crit_edge_sum = x + y + z + a + b;
+
+    // Loop copies
+    a = 0; 
+    int i;
+    for (i = 0; i < b; i++) {
+        if (x > y) {
+            x ++; 
+            y --; 
+        }
+
+        a += x * y;
+        b --;
+    }
+
+    // Should be 15
+    int copy_sum = x + y + z + a + b;
+
+    return x + y + z + a + b + crit_edge_sum + copy_sum;
+}

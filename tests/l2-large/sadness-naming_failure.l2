@@ -1,0 +1,16 @@
+//test error
+
+int main() { 
+
+    int for = 0;
+    int int = 3;
+
+    int true = 10;
+
+    for (int bool = for; bool >= int ? false : true; bool++) {
+        true += int;
+    }
+
+    return true;
+    
+}

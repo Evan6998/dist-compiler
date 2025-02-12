@@ -1,0 +1,13 @@
+//test error
+// test uninitialized variable in for-loop
+
+int main() { 
+    int a;
+    int b = 2;
+    for (int i = 0; i < a; i++){
+        if ((b % 5) == 1)
+            break;
+        b += 2;
+    }
+    return b;
+}

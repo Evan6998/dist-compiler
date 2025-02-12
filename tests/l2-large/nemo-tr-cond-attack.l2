@@ -1,0 +1,10 @@
+//test return 13
+
+int main(){
+    bool x = false;
+    bool y = true;
+    bool z = false;
+
+    return x ? 10 : y ? 13 : z ? 12 : 10;
+}
+

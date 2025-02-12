@@ -1,0 +1,30 @@
+//test return 878243
+// test nested loops with blocks, where the inner loop updates the outer loop variable
+int main()  
+{
+    int result = 0;
+    for (int i = 3; i < 20; i += 3) {
+        for (int j = 0; j < 10; j++) {
+            if (i != 0 && j != 0) {
+                int something;
+                {
+                    int helper = (i % j) + (i - j);
+                    something = helper * helper;
+                }
+                
+                while (something > 0) {
+                    result -= something;
+                    something--;
+                }
+            }
+            
+            // Decrement i twice in the inner loop, so each iteration of the outer loop
+            // only actually increments i by 1
+            if (j == 0 || j == 5) {
+                i -= 1;
+            }
+        }
+    }
+    
+    return (result > 0 ? result : -result);
+}

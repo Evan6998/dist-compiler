@@ -1,0 +1,23 @@
+//test error
+
+int main() {
+    int a;
+    if (true) {
+        if (false) {
+            a = 0;
+        } else {
+            if (false) {
+                if (true) {
+                    a = 10;
+                } else {
+                    // a undefined!
+                }
+            } else {
+                a = 1;
+            }
+        }
+    } else {
+        a = 1;
+    }
+    return a;
+}

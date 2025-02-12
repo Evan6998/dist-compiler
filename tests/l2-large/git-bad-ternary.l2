@@ -1,0 +1,4 @@
+//test error
+int main() {
+	return (true) ? ((2 == 3) ? 1: 2) : ((3 == 3) ? true: false);
+}

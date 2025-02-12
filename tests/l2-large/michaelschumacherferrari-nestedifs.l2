@@ -1,0 +1,27 @@
+//test return 2
+
+int main()
+{
+  bool x = true;
+  bool y = false;
+  bool z = true;
+  bool a = false;
+  int ret = 1;
+
+  if (x == y) {
+    y = !x;
+    ret++;
+  }
+  else {
+    if (y != z) {
+        x = !!x;
+        ret++;
+    }
+    else {
+        a = y ? z : x;
+        ret*=2;
+    }
+  }
+
+  return ret;
+}

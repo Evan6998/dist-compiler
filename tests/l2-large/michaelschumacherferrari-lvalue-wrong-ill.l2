@@ -1,0 +1,12 @@
+//test error
+// lvalue must collapse down to single identifier
+int main()
+{
+  int a;
+  a = 15410;
+
+  (((((a))++)))++;
+
+  return a;
+    
+}

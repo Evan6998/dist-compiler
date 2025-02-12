@@ -1,0 +1,7 @@
+//test return -1
+
+int main () {
+    int i = -1500;
+    i = i >> 31;
+    return i;
+}

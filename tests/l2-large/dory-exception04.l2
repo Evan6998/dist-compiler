@@ -1,0 +1,14 @@
+//test div-by-zero
+// Test modulo with complex arithmetic leading to overflow then zero
+int main() {
+    int x;
+    int y;
+    int z;
+    x = -2147483648;  // TMIN
+    y = (x / -1) + 2147483647;  // Overflow then 0
+    z = 42 % y;
+    while (z > 0){
+        z --;
+    }
+    return z;
+}

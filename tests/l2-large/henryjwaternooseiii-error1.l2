@@ -1,0 +1,14 @@
+//test error
+//if statement shenanigans
+
+int main (){
+    int x = 0;
+
+    if (true) {
+        int y = 1;
+    } else {
+        x += 1
+    }
+    x += y
+    return x
+}

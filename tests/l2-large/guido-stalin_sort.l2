@@ -1,0 +1,32 @@
+//test return 2
+
+int main() {
+    int a = 1;
+    int b = 4;
+    int c = 3;
+    int d = 2;
+    int e = 5;
+    int curr = a;
+    int next = b;
+    int gulagged = 0;
+    for (int i = 1; i < 5; i++) {
+        if (i == 1) {
+            next = b;
+        }
+        if (i == 2) {
+            next = c;
+        }
+        if (i == 3) {
+            next = d;
+        }
+        if (i == 4) {
+            next = e;
+        }
+        if (next < curr) {
+            gulagged++;
+        } else {
+            curr = next;
+        }
+    }
+    return gulagged;
+}

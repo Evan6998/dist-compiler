@@ -1,0 +1,30 @@
+//test return 15
+int main() { 
+    int x; 
+    int y;
+    int z;
+    int acc;
+    x = 10;
+    y = 15;
+    z = 20;
+    acc = 0;
+    while (x > 0) {
+        for (int temp = 0; temp < x; temp++) {
+            while (y > 0) {
+                for (int temp2 = 0; temp2 < y; temp2++) {
+                    while (z > 0) {
+                        for (int temp3 = 0; temp3 < z; temp3++) {
+                            acc += 2;
+                        }
+                        z--;
+                    }
+                    z = 20;
+                }
+                y--;
+            }
+            y = 15;
+        }
+        x--;
+    }
+    return y;
+}

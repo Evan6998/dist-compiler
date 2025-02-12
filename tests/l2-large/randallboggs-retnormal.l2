@@ -1,0 +1,10 @@
+//test return 50
+//Test singular return statement
+int main() {
+    int ret_val = 50;
+    if (5 == 4) {
+        return 0;
+    } else {
+        return ret_val;
+    }
+}

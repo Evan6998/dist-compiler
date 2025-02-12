@@ -1,0 +1,9 @@
+//test return 0
+// I hope you checked dangling elses :)
+int main () {
+    if (true)
+        if (true)
+            if (false)
+                return 1;
+    return 0;
+}

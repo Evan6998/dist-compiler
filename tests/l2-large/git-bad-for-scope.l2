@@ -1,0 +1,6 @@
+//test error
+int main() {
+    for (; false; e = 3)
+        int e;
+    return 0;
+}

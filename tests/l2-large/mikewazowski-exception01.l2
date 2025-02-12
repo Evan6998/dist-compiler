@@ -1,0 +1,8 @@
+//test div-by-zero
+
+int main() {
+    int operand = 1;
+    int operator = 6;
+    int result = operand << 33;
+    return result;
+}

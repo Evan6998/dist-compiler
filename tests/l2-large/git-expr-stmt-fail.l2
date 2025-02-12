@@ -1,0 +1,6 @@
+//test error
+int main() {
+	5 + 1;
+	true + 2;
+	return 1;
+}

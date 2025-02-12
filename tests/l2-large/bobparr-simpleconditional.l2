@@ -1,0 +1,16 @@
+//test return 546
+
+int main () {
+    int x;
+
+    x = 411;
+    if (x <= 300 && x / 0 != 0) {
+        return x;
+    }
+    else {
+        x += (15 << 3) + 15;
+        int y = 43;
+    }
+
+    return x;
+}

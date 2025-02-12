@@ -1,0 +1,6 @@
+//test error
+int main() {
+    int break = 6;
+    int continue = 9;
+    return break * continue + break + continue;
+}

@@ -1,0 +1,5 @@
+//test div-by-zero
+int main () {
+  // shouldn't const eval it
+  return 1<<32;
+}

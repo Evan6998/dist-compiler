@@ -1,0 +1,14 @@
+//test error
+// Well-formed block test mentioned in the lab2 document, variable initialization
+
+int main ()
+{
+  {
+    int x;
+    return 1;
+    { // Should fail to compile due to this block
+      int y;
+      x = y + 1; // Static analysis thinks y is not initialized here because of the earlier return
+    }
+  }
+}

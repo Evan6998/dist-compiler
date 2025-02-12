@@ -1,0 +1,14 @@
+//test return 10
+
+int main()
+{
+    int ret;
+    {
+        ret = 0;
+        int a;
+        a = 10;
+        int b;
+        for(b = 0; b < a; b+=1) { ret++; }
+    }
+    return ret;
+}

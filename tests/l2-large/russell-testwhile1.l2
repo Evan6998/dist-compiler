@@ -1,0 +1,12 @@
+//test return 20
+//testing while
+
+int main(){
+  int output = 0;
+  int i = 0;
+  while (i < 10){
+    output += 2;
+    i++;
+  }
+  return output;
+}

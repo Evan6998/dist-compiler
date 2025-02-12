@@ -1,0 +1,18 @@
+//test return 21
+// while loop + if condition
+int main() { 
+    int a;
+    int b;
+    int c;
+    bool check;
+    check = true;
+    a = 10;
+    while (check) {
+        a += 1;
+        if (a > 20) {
+            check = false;
+        }
+    }
+    b = a;
+    return b;
+    }

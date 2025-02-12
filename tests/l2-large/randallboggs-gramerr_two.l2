@@ -1,0 +1,13 @@
+//test error
+//We use an integer in a statement where a bool is req
+int main() {
+    bool continue;
+    continue = true;
+    int hello = 0;
+    while (continue) {
+        hello++;
+        hello <<= hello;
+        hello *= hello;
+    }
+    return continue;
+}

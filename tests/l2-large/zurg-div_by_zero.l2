@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int main () {
+    int a = 20;
+    int b = 15;
+    int c;
+    if (a != b) {
+        a += 1;
+    }
+    c = a / 0;
+    return c;
+}

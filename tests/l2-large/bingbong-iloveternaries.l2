@@ -1,0 +1,13 @@
+//test return 30
+
+int main() {
+    int b = (true ? false : true) ? 
+            (false ? 8 : 10) :
+            (true ? (true ? 18 : -1) : -8);
+    int x = -6;
+    while (b > 0) {
+        x += 2;
+        b--;
+    }
+    return x;
+}

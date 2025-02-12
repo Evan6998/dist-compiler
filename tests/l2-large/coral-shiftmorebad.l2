@@ -1,0 +1,6 @@
+//test div-by-zero
+
+int main() { 
+    int i = 1 << 500;
+    return i;
+}

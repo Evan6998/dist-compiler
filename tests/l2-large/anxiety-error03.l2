@@ -1,0 +1,14 @@
+//test error
+//not initialized variable (if-else) used
+
+int main() {
+    int x = 1;
+    int y;
+    int z;
+    if (x == 1) {
+        z = 1;
+    } else {
+        y = 0;
+    }
+    return y + z;
+}

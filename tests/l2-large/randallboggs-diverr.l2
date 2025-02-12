@@ -1,0 +1,13 @@
+//test div-by-zero
+//Cause SIGFPE exception through division by zero
+int main() {
+    int divby;
+    int og_num;
+    divby = 12;
+    og_num = 100000;
+    while (true) {
+        og_num /= divby;
+        divby--;
+    }
+    return og_num;
+}

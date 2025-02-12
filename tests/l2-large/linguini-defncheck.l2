@@ -1,0 +1,17 @@
+//test return 1
+int main() {
+    int x = 1;
+    int b;
+    int y = x + 1;
+    bool z = true;
+    if (z) {
+       b = x + (-x * 5) / -9;
+       int z1 = b + 1;
+    }
+
+    if (z) b = 9;
+
+    int l = z ? x : x;
+
+    return x;
+}

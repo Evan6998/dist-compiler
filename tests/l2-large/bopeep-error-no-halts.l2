@@ -1,0 +1,8 @@
+//test error
+int main() {
+    int y = 10;
+    while (x != y) {
+        x++;
+    }
+    return x
+}

@@ -1,0 +1,15 @@
+//test return 20
+// when do you elaborate for loops?
+int main()
+{
+	int i;
+	int x = 0;
+
+    int j;
+	for (i = 0; i < 10; x += j) {
+	    j = 2;
+	    i++;
+	}
+
+	return 20;
+}

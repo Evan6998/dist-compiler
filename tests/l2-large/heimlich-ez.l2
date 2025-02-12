@@ -1,0 +1,7 @@
+//test div-by-zero
+// ez test
+
+int main() {
+  int x = 100;
+  return x << x;
+}

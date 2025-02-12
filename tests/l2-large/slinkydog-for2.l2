@@ -1,0 +1,13 @@
+//test return 197
+
+
+
+int main(){
+    int result = 0;
+
+    for (int x = 100; x > 0; x/=2){
+        result+=x;
+    }
+
+    return result;
+}

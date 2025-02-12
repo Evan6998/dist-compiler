@@ -1,0 +1,10 @@
+//test return 0
+
+int main(){
+    bool b = 0 <= 1;
+    bool c = false;
+    b = b && c;
+    bool d = b || c;
+    if (d)  return 1;
+    else return 0;
+}

@@ -1,0 +1,6 @@
+//test return 0
+
+int main() {
+    int result = true ? 0 : (1/0);
+    return result;
+}
