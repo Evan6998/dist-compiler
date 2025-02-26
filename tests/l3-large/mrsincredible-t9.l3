@@ -1,0 +1,23 @@
+//test typecheck
+
+bool f1(int x) {
+    while (x < 0) {
+        x--;
+    }
+    return true;
+}
+
+bool f2(int x) {
+    return x < 0;
+}
+
+int main() {
+    if (f1(-1) && f2(-1)  == true ){
+        return 0;
+    }
+    return -1;
+}
+
+bool f3() {
+    return main() > 5;
+}

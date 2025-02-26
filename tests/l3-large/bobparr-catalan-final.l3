@@ -1,0 +1,28 @@
+//test abort
+
+int fact(int n) {
+    int result;
+    if (n <= 1) {
+        result = 1;
+    } else {
+        result = n * fact(n-1);
+    }
+    return result;
+}
+
+int comb(int n, int k) {
+    return fact(n) / (fact(k) * fact(n-k));
+}
+
+int main() {
+    // compute 7th catalan number in two different ways
+    int n = 7;
+    int catalan1 = comb(2*n, n) / (n+1);
+    int catalan2 = 1;
+    for (int i = 1; i <= n; i++) {
+        catalan2 *= 2 * (2*i - 1) / (i+1);
+    }
+    // surely one of them is correct?
+    assert(catalan1 == 429 || catalan2 == 429);
+    return 429;
+}

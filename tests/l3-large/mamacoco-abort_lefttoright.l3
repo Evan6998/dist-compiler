@@ -1,0 +1,15 @@
+//test abort
+
+int aborts() {
+    assert(false);
+    return 0;
+}
+
+int two_args(int m, int n) {
+    return 0;
+}
+
+int main() {
+    return two_args(aborts(), 1/0);
+}
+

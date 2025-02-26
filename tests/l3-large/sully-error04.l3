@@ -1,0 +1,16 @@
+//test error
+
+//Shadow
+
+
+int f(int a, int b){
+    return a + b;
+}
+
+int f(int a, int b){
+    return a - b;
+}
+
+int main(){
+    return 0;
+}

@@ -1,0 +1,12 @@
+//test error
+
+int main() {
+  return func1(false, -4);
+}
+
+int func1(bool x, int y) {
+  if (x)
+    return y;
+  
+  return -y;
+}

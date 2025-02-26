@@ -1,0 +1,10 @@
+//test return 69
+
+int blazeit(int yeet) {
+    return yeet << 6;
+}
+
+int main() {
+    int almost = blazeit(1);
+    return almost + 5;
+}

@@ -1,0 +1,11 @@
+//test typecheck
+
+void hey_there(){
+    if (true){
+        return;
+    }
+}
+
+int main(){
+    return 0;
+}

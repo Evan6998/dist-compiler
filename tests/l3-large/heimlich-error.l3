@@ -1,0 +1,9 @@
+//test error
+
+bool f(bool b) {
+    return b;
+}
+
+int main() {
+    return f(f(true) ? 0 : 0);
+}

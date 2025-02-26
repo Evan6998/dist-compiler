@@ -1,0 +1,66 @@
+//test abort
+
+typedef int my_int;
+
+my_int main() {
+    my_int a = 10;
+    my_int b = 20;
+    my_int c = 30;
+    my_int d = 40;
+    my_int e = 50;
+    my_int f = 60;
+    my_int g = 70;
+    my_int h = 80;
+    my_int i = 90;
+    my_int j = 100;
+    my_int k = 110;
+    my_int l = 120;
+    my_int m = 130;
+    my_int n = 140;
+    my_int o = 150;
+    my_int p = 160;
+    my_int q = 170;
+    my_int r = 180;
+    my_int s = 190;
+    my_int t = 200;
+    my_int u = 210;
+    my_int v = 220;
+    my_int w = 230;
+    my_int x = 240;
+    my_int y = 250;
+    my_int z = 260;
+    my_int aa = 270;
+    my_int ab = 280;
+    my_int ac = 290;
+    my_int ad = 300;
+    my_int ae = 310;
+    my_int af = 320;
+    my_int ag = 330;
+    my_int ah = 340;
+    my_int ai = 350;
+    my_int aj = 360;
+    my_int ak = 370;
+    my_int al = 380;
+    my_int am = 390;
+    my_int an = 400;
+    assert(a == 10);
+    assert(b == 20);
+    assert(c == 30);
+    assert(d == 40);
+    assert(e == 50);
+    assert(f == 60);
+    assert(g == 70);
+    assert(h == 80);
+    assert(i == 90);
+    assert(j == 100);
+    assert(k == 110);
+    assert(l == 120);
+    assert(m == 130);
+    assert(n == 140);
+    assert(o == 150);
+    assert(p == 160);
+    assert(q == 170);
+    assert(r == 180);
+    assert(s == 200);
+    return 0;
+}

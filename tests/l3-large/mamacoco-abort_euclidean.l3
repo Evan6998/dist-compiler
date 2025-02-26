@@ -1,0 +1,14 @@
+//test abort
+
+int gcd(int a, int b) {
+    if (b == 0) {
+        return a;
+    } else {
+        return gcd(b, a % b);
+    }
+}
+
+int main() {
+    assert(gcd(2, 4) == 1);
+    return 0;
+}

@@ -1,0 +1,10 @@
+//test return 1337
+// returns a nice number
+
+int main() {
+  int i = 10000000;
+  while (i < 0) {
+    i--;
+  }
+  return 1337;
+}

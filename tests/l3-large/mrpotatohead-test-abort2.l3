@@ -1,0 +1,7 @@
+//test abort
+//test to make sure that abort throws an error when e is false
+int main () {
+    int x = 6;
+    assert(x==5);
+    return x;
+}

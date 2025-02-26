@@ -1,0 +1,19 @@
+//test return 2
+
+int checker_one(int x);
+int checker_two(int y);
+
+int checker_one(int x) {
+    return checker_two(x-1);
+}
+
+int checker_two(int y) {
+    if (y <= 0) {
+        return y;
+    }
+    return (1 + checker_one(y-1));
+}
+
+int main (){
+    return checker_one(6);
+}

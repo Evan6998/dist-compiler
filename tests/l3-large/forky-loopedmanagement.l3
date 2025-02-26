@@ -1,0 +1,45 @@
+//test div-by-zero
+
+typedef int chorka; 
+typedef int feerp; 
+typedef int thats;
+typedef int bro;
+typedef int stop;
+typedef int literally;
+typedef int stinky;
+typedef int an;
+typedef int function;
+
+literally such(an insane, function amiright) {
+    if ((insane % 5) == 2) {
+        return 2;
+    }
+    int x = such(insane + (amiright % 5), amiright + 47);
+    return x;
+}
+
+
+thats not_funi(chorka feerpa, an chorkas);
+
+int funi(int a, int b) {
+    if (a == b) 
+        return not_funi(b, a); 
+    return 5;
+}
+
+thats not_funi(bro please, stop that) {
+    int j = funi(100, 1992);
+    while (false) {
+        not_funi(please,that);
+    }
+    for (stinky little = -1000; (54 % little) != 456; little++) {
+        little += such(0, 0);
+        little -= such(0,0);
+    }
+    return 7;
+}
+
+
+int main() {
+    return funi(0,0);
+}

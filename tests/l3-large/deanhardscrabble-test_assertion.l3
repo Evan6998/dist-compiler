@@ -1,0 +1,10 @@
+//test abort
+
+int main (){
+    int x = 12;
+    int y = 12;
+
+    assert((x*y-1) >= 150);
+    return 12;
+    return 0;
+}

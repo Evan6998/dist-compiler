@@ -1,0 +1,12 @@
+//test error
+
+int laila (int skrrt) {
+    int yeet = 0;
+    return yeet + skrrt;
+}
+
+int main() {
+    bool laila = true;
+    int result = laila(6);
+    return result;
+}

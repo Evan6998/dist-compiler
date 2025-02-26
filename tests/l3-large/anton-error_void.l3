@@ -1,0 +1,13 @@
+//test error
+
+typedef int example_type;
+
+void test_function (example_type x, example_type y) {
+  x - y;
+  return;
+}
+
+int main () {
+  void result = test_function(1, 0);
+  return -2;
+}

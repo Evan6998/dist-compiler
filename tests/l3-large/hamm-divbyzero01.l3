@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int shiftl(int x, int quantity);
+int shiftr(int x, int quantity);
+
+int main() {
+  int a = 1;
+  shiftl(1, 32);
+  return shiftl(a, 5);
+}
+
+int shiftl(int x, int quantity) {
+  assert(quantity >= 0);
+  return x << quantity;
+}

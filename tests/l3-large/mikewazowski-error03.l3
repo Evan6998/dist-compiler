@@ -1,0 +1,11 @@
+//test error
+
+typedef int anushka;
+typedef anushka sneha;
+typedef sneha anushka;
+
+int main () {
+    sneha clone1 = 21;
+    anushka clone2 = 20;
+    return clone1 ^ clone2;
+}

@@ -1,0 +1,53 @@
+//test return 160
+// Tests plenty of mutually recursive functions with typedefs
+
+typedef int money;
+typedef money intel;
+typedef intel age;
+typedef bool happy;
+typedef happy rich;
+typedef rich dead;
+
+int get_older(money m, intel i, age a, happy h, rich r, dead d);
+int donate(money m, intel i, age a, happy h, rich r, dead d);
+int gamble(money m, intel i, age a, happy h, rich r, dead d);
+
+int main() {
+    money m = 1000;
+    intel i = 1000;
+    age a = 20;
+    happy h = true;
+    rich r = false;
+    dead d = false;
+
+    return get_older(m, i, a, h, r, d) + 1;
+}
+
+int get_older(int m, int i, int a, bool h, bool r, bool d) {
+    m *= 2;
+    i *= 2;
+    a++;
+    if (a >= 100) {
+        d = true;
+        return 1;
+    }
+    if (h) {
+        return donate(m, i, a, h, r, d) + 1;
+    } else {
+        return gamble(m, i, a, h, r, d) + 1;
+    }
+}
+
+int donate(money m, intel i, age a, happy h, rich r, dead d) {
+    m >>= 2;
+    h = i > m || r;
+    r = false;
+    return get_older(m, i, a, h, r, d) + 1;
+}
+
+int gamble(money m, intel i, age a, happy h, rich r, dead d) {
+    m += i;
+    h = i > m || r;
+    r = true;
+    return get_older(m, i, a, h, r, d) + 1;
+}

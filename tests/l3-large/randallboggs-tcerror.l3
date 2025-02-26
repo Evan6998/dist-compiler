@@ -1,0 +1,15 @@
+//test error
+//Test typechecker error utilizing typedefs
+
+typedef int joaco_hola;
+typedef joaco_hola joaco_adios;
+typedef joaco_adios joaco_dia;
+
+joaco_dia main() {
+    joaco_hola num_one = 5;
+    joaco_adios num_two = 10;
+    if ((5 * 10) == 50) {
+        return true;
+    }
+    return false;
+}

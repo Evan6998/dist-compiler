@@ -1,0 +1,10 @@
+//test error
+
+void hello() {
+     return;
+}
+
+int main() {
+    void x = hello();
+    return 3;
+}

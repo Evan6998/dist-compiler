@@ -1,0 +1,14 @@
+//test return 8
+
+int f(int a, int b, int c){
+    int x = 2 * a;
+    return x + b + c;
+}
+
+int main(){
+    int s = 0;
+    for(int x = 0; x < 2; x ++){
+        s += f(1, 1, 1);
+    }
+    return s;
+}

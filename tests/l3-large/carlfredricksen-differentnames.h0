@@ -1,0 +1,5 @@
+typedef int number;
+typedef bool istrue;
+
+// undecidable 
+istrue loop_must_terminate(number loop_guard); 

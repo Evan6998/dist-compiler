@@ -1,0 +1,10 @@
+//test div-by-zero
+// Make sure shift test isn't the same abort as abort
+
+int main() {
+    int x = 20;
+    int y = -2;
+    int z = x << y;
+    assert(0 <= y && y < 32);
+    return z;
+}

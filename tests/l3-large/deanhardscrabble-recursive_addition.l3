@@ -1,0 +1,13 @@
+//test return 12
+
+typedef int trial_int;
+
+trial_int addition(int x) {
+    if(x == 0){
+        return 0;
+    }
+    return (1 + addition(x-1));
+}
+int main (){
+    return addition(12);
+}

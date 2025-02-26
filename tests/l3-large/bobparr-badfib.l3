@@ -1,0 +1,11 @@
+//test error
+
+int fib(n) {
+  if (n <= 1) return 1;
+  bool fib = true;
+  else fib(n - 1) + fib(n - 2);
+}
+
+int main() {
+  return fib (100);
+}

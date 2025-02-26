@@ -1,0 +1,5 @@
+//test error
+
+typedef int long;
+
+long main();

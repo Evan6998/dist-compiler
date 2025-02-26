@@ -1,0 +1,21 @@
+//test error
+
+int potamus(bool x) {
+    if (x) {
+        return 122;
+    } else {
+        return 411;
+    }
+}
+
+int potamus(bool x) {
+    if (x) {
+        return 411;
+    } else {
+        return 122;
+    }
+}
+
+int main() {
+    return potamus(true);
+}

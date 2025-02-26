@@ -1,0 +1,10 @@
+//test compile
+// comment
+int foo(int x, int y) {
+    return x + y + y;
+}
+
+int main() {
+    print_int(1);
+    return foo(5, 5);
+}

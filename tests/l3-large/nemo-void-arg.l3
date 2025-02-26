@@ -1,0 +1,12 @@
+//test error
+
+void fn(void hello){
+
+    return;
+    int x = 0;
+}
+
+int main(){
+    fn();
+    return 0;
+}

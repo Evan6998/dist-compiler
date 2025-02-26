@@ -1,0 +1,14 @@
+//test typecheck
+
+int complex_func(int var_one, int var_two, int var_three, int var_four,
+                int var_five, int var_six, int var_seven, int var_eight, 
+                int var_nine, int var_ten) {
+                    return (var_one + var_two + var_three + var_four + var_five +
+                            var_six + var_seven + var_eight + var_nine + var_ten);
+                }
+int main(){
+    return complex_func(
+        rand_int_one(), rand_int_two(), rand_int_three(), rand_int_four(), rand_int_five(),
+        rand_int_one(), rand_int_two(), rand_int_three(), rand_int_four(), rand_int_five()
+    );
+}

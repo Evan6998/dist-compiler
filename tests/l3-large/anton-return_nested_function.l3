@@ -1,0 +1,14 @@
+//test return 25
+
+int innerfunc(int constant, int value) {
+    return constant * value;
+}
+
+int outerfunc(int value) {
+    return innerfunc(2, value) + innerfunc(3, value);
+}
+
+int main()
+{
+    return outerfunc(5);
+}

@@ -1,0 +1,18 @@
+//test div-by-zero 
+
+int foo(){
+    return 5;
+}
+
+int bar(){
+    return 0;
+}
+
+int jack(int f){
+    return f;
+}
+
+int main(){
+    int hi = jack(5);
+    return bar()/(hi-foo());
+}

@@ -1,0 +1,63 @@
+//test return 255
+int fun(bool a, bool b, bool c, bool d, bool e, bool f, bool g, bool h) {
+
+     int res = 0;
+     res += a ? 1 : 0;
+     res <<= 1;
+     res += b ? 1 : 0;
+     res <<= 1;
+     res += c ? 1 : 0;
+     res <<= 1;
+     res += d ? 1 : 0;
+     res <<= 1;
+     res += e ? 1 : 0;
+     res <<= 1;
+     res += f ? 1 : 0;
+     res <<= 1;
+     res += g ? 1 : 0;
+     res <<= 1;
+     res += h ? 1 : 0;
+
+    
+    if (a && b && c && d && e && f && g && h) {
+        return 255;
+    }
+
+    res++;
+   
+    bool A;
+    bool B;
+    bool C;
+    bool D;
+    bool E;
+    bool F;
+    bool G;
+    bool H;
+
+
+    H = ((res % 2) == 1);
+    res >>= 1;
+    G = ((res % 2) == 1);
+    res >>= 1;
+    F = ((res % 2) == 1);
+    res >>= 1;
+    E = ((res % 2) == 1);
+    res >>= 1;
+    D = ((res % 2) == 1);
+    res >>= 1;
+    C = ((res % 2) == 1);
+    res >>= 1;
+    B = ((res % 2) == 1);
+    res >>= 1;
+    A = ((res % 2) == 1);
+
+    if (a && b && c && d && e && f && g && h) {
+        return -1;
+    }
+    
+    return fun(A, B, C, D, E, F, G, H);
+}
+
+int main() {
+    return fun(false, false, false, false, false, false, false, false);
+}

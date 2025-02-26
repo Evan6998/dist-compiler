@@ -1,0 +1,46 @@
+//test compile
+
+typedef int well; 
+typedef int my; 
+typedef int partner; 
+typedef int used; 
+typedef int this; 
+typedef int epic; 
+typedef int format; 
+typedef int in; 
+typedef int our; 
+typedef int other; 
+typedef int test; 
+typedef int cases; 
+typedef int so; 
+typedef int i; 
+typedef int will; 
+typedef int also; 
+typedef int use; 
+typedef int it;
+
+well isnt(this really, so freaking, epic lol);
+
+int isnt(int a, int b, int c) {
+    assert(a == b && b == c);
+    if (a == 0 && b == 0 && c == 0) {
+        return 0;
+    }
+    return isnt(a - 1, b - 1, c - 1);
+}
+
+int is();
+int is();
+int is();
+int is();
+int is();
+int is() {
+    return 5;
+}
+
+int main()
+{
+    int num = isnt(is(), is(), is());
+    return 0;
+}
+

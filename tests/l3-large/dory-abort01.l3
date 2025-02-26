@@ -1,0 +1,16 @@
+//test abort
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main (){
+    int a = 2;
+    int b = 3;
+    assert(a==b);
+    
+    return sum(0, 10);
+}

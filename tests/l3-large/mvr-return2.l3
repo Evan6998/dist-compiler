@@ -1,0 +1,12 @@
+//test return 100
+
+int loop(int i) {
+    for(i = 0; i < 10; i++){}
+    return i;
+}
+
+int main() {
+    int a  = 100;
+    int b  = loop(a);
+    return a;
+}

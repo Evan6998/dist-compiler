@@ -1,0 +1,52 @@
+//test return 44
+
+bool isEqualTo(int x, int y, int z) {
+    if ((((((((((y == z)))))))))) {
+        return true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true && true;
+    }
+    if (x == 0) {
+        return false || false || false || false || false || false || false || false || false || false || false || false || false;
+    }
+    
+    return isEqualTo(x-1, y+1, z);
+}
+
+bool eq(int x, int y) {
+    return isEqualTo(x, 0, y);
+}
+
+bool isLessThan(int x, int y) {
+    if (y < 0) {
+        y *= -1;
+    }
+    for (int i = 0; i < y; i++) {
+        if (i == x)
+            return true;
+    }
+    return false;
+}
+
+typedef int iwishmyfunctionscouldbeoptimizedandnotperformthesenastyovercomputations;
+
+bool leq(int x, int y) {
+    return eq(x,y) || isLessThan(x,y);
+}
+
+bool geq(int x, int y) {
+    return leq(y,x);
+}
+
+
+int main(){
+
+  int a = -1;
+  int b;
+
+  for (int i = 0; geq(i,a) || leq(i,-a); i += 0){
+    a = -a;
+    i = geq(i, 1) ? -(i+1) : -(i-1);
+    if (eq(i,5)) return 44;
+  }
+
+  return 0;
+}

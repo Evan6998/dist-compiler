@@ -1,0 +1,27 @@
+//test return 5
+
+typedef int florb;
+
+florb fib(florb n) {
+  assert(n >= 0);
+
+  if (n <= 1) {
+    return n;
+  }
+
+  florb prev2 = 0;
+  florb prev1 = 1;
+  florb curr = 0;
+  for (florb i = 2; i <= n; i++) {
+    curr = prev1 + prev2;
+    prev2 = prev1;
+    prev1 = curr;
+  }
+
+  return curr;
+}
+
+int main() {
+  florb x = fib(5);
+  return x;
+}

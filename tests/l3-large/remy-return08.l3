@@ -1,0 +1,20 @@
+//test return 1234567
+// Makes sure you can handle more than six arguments
+
+int stuff(int one, int two, int three, int four, int five, int six, int seven);
+
+int main ()
+{
+    return stuff(1, 2, 3, 4, 5, 6, 7);
+}
+
+int stuff(int one, int two, int three, int four, int five, int six, int seven) {
+  int result = one * 1000000;
+  result += two * 100000;
+  result += three * 10000;
+  result += four * 1000;
+  result += five * 100;
+  result += six * 10;
+  result += seven * 1;
+  return result;
+}

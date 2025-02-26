@@ -1,0 +1,10 @@
+//test div-by-zero
+
+typedef int my_int;
+
+my_int main() {
+    my_int a = 10;
+    my_int b = 0;
+    my_int c = a / b;
+    return c;
+}

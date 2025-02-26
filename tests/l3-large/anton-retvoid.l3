@@ -1,0 +1,10 @@
+//test error
+void fun()
+{
+    return;
+}
+
+void main()
+{
+    return fun();
+}

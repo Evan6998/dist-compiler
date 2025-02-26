@@ -1,0 +1,14 @@
+//test compile
+// Make sure main is implicitly declared, and that _c0_main is recursively called
+
+bool main_declared() {
+    return main() == 0;
+}
+
+int main() {
+    if (main_declared()) {
+        return 0;
+    } else {
+        return main();
+    }
+}

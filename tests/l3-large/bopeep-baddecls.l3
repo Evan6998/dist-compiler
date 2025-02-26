@@ -1,0 +1,14 @@
+//test error
+
+int x(int a, int b);
+int y(int a, int b);
+int y(int a, int b);
+int y(int a, int b);
+int y(int a, int b);
+int y(bool a, int b);
+int y(int a, int b);
+int x(int a, int b);
+
+int main () {
+    return 1;
+}

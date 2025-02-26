@@ -1,0 +1,14 @@
+//test return 105
+
+int fib(int n) {
+    if (n <= 1) return n;
+    return fib(n - 1) + fib(n - 2);
+
+}
+
+int main() {
+    int res = fib(5);
+
+    res += 100 * 1 + 100;
+    return res - 100;
+}

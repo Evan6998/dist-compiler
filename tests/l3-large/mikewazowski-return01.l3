@@ -1,0 +1,12 @@
+//test return 0
+
+int f(int y);
+
+int main() {
+    int x = f(0);
+    return x;
+}
+
+int f(int y) {
+    return y;
+}

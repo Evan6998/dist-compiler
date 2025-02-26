@@ -1,0 +1,17 @@
+//test compile
+
+// Function that calls main
+int call_main() {
+    return main(); 
+}
+
+int main() {
+    int count = 0;  
+    
+    if (count < 3) { 
+        count++;
+        call_main();
+    }
+    
+    return count;
+}

@@ -1,0 +1,11 @@
+//test typecheck
+int main() {
+    bstack s = stack_new();
+    push(s, true);
+    push(s, false);
+    push(s, true);
+    bool a = pop(s);
+    bool b = pop(s);
+    bool c = pop(s);
+    return a || b || c ? 15 : 14;
+}

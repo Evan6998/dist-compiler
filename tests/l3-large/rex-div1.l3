@@ -1,0 +1,12 @@
+//test div-by-zero 
+
+void div_by_zero() {
+    1 % 0;
+}
+
+int main() {
+    int i = 0;
+    for (div_by_zero(); i < 1; div_by_zero()) {}
+    return 0;
+}
+

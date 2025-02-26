@@ -1,0 +1,9 @@
+//test error
+
+int main() {
+    void x;
+    while(true) {
+        x++;
+    }
+    return 0;
+}

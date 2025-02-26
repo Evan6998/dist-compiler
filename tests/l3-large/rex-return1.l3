@@ -1,0 +1,10 @@
+//test return 45
+
+int main () {
+    fpt result = itof(0);
+    for(fpt i = itof(0); fless(i, itof(10)); i = fadd(i, itof(1))) {
+        result = fadd(result, i);
+    }
+
+    return ftoi(result);
+}

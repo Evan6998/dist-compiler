@@ -1,0 +1,7 @@
+//test return 5
+//test to make sure assert does not throw error when e is true
+int main () {
+    int x = 5;
+    assert(x==5);
+    return x;
+}

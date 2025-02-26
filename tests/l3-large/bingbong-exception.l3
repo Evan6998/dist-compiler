@@ -1,0 +1,8 @@
+//test div-by-zero
+int return_zero(int x) {
+    return x / 0;
+}
+
+int main() {
+    return return_zero(1000) / 10000;
+}

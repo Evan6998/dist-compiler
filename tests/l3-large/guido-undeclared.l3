@@ -1,0 +1,14 @@
+//test error 
+
+int x() {
+    return y();
+}
+
+int y() {
+    return x();
+}
+
+int main() {
+    x();
+    return 0;
+}

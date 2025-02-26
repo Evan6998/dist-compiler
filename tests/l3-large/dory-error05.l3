@@ -1,0 +1,19 @@
+//test error
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main ()
+{
+  assert(true);
+  int break = 5;
+  break += 1;
+  while (true) break;
+  break;
+  int z = sum(0, 10);
+  return 0;
+}

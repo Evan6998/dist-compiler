@@ -1,0 +1,47 @@
+//test return 1142601217
+
+// prime number calculator
+
+bool prime_sieve(int x) {
+    if (x <= 1) {
+        return false;
+    }
+    for (int i = 2; i < x; i++) {
+        if (x % i == 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+int main() {
+    int t0 = 1;
+    int t1 = 1;
+    int t2 = 1;
+    int t3 = 1;
+    int t4 = 1;
+    int t5 = 1;
+    int t6 = 1;
+    int t7 = 1;
+    int t8 = 1;
+    int t9 = 1;
+    int t10 = 1;
+    int t11 = 1;
+    int t12 = 1;
+    int t13 = 1;
+    int t14 = 1;
+    int t15 = 1;
+    int t16 = 1;
+
+    int s = 0;
+    for (int i = 0; i <= 162000; i++) {
+        if (prime_sieve(i)) {
+            s += i;
+        }
+    }
+
+    if (t0+t1+t2+t3+t4+t5+t6+t7+t8+t9+t10+t11+t12+t13+t14+t15+t16 == 17) {
+        return s;
+    }
+    return 0;
+}

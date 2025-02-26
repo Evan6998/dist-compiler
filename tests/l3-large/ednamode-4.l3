@@ -1,0 +1,13 @@
+//test typecheck
+
+typedef bool to;
+typedef bool or_not;
+
+bool b (to hamlet) {
+    return hamlet;
+}
+
+int main() {
+    to b = !(b(false) || false && b(true));
+    return b ? 100 : 200;
+}

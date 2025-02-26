@@ -1,0 +1,21 @@
+//test error
+
+int x (int b, int c, int d){
+    int e = b + c;
+    int f = e / d;
+    return f;
+}
+
+int y (int c, int d) {
+    return c + d;
+}
+
+int main () {
+    int x = x (1, 2, 3);
+
+    int y;
+
+    x = y(5);
+
+    return x;
+}

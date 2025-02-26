@@ -1,0 +1,18 @@
+//test return 1
+
+bool less_than (int x, int y) {
+    if (x == y)
+        return false; 
+
+    if (x == 0)
+        return true; 
+
+    if (y == 0)
+        return false;
+
+    return less_than(x-1, y-1);
+}
+
+int main() {
+    return less_than(7, 3) ? 1 / 0 : 1;
+}

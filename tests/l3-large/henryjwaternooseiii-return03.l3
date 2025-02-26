@@ -1,0 +1,16 @@
+//test return 5
+
+int fib(int n) {
+  assert(n >= 0);
+
+  if (n <= 1) {
+    return n;
+  }
+
+  return fib(n - 1) + fib(n - 2);
+}
+
+int main() {
+  int x = fib(5);
+  return x;
+}

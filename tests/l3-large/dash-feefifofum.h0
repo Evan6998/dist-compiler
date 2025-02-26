@@ -1,0 +1,8 @@
+typedef int bstack;
+
+bstack stack_new();
+
+bool pop(bstack s);
+
+void push(bstack s, bool i);
+

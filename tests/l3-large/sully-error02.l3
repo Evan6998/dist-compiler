@@ -1,0 +1,15 @@
+//test error
+
+int f(int a, int b){
+    return a + b;
+}
+
+int f(){
+    return 0;
+}
+
+int main(){
+    int a = f(1,2);
+    int b = f();
+    return a + b;
+}

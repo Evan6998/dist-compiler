@@ -1,0 +1,16 @@
+//test compile
+//File that uses multiple nested typedefs
+
+typedef int a;
+typedef a b;
+typedef b c;
+
+c main () {
+    a hola = 1;
+    b adios = 2;
+    int truth_nuke = 10000;
+    while(truth_nuke != 0) {
+        truth_nuke--;
+    }
+    return hola + adios + truth_nuke;
+}

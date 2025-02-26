@@ -1,0 +1,18 @@
+//test error
+// Test invalid multiple declarations and operations
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    assert(true);
+    int x, y;  // Multiple declarations not allowed
+    x = 10;
+    y = x * (5 + 2;  // Missing parenthesis
+    int z = sum(0, 10);
+    return y;
+}

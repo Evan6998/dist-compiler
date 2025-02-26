@@ -1,0 +1,9 @@
+//test error
+
+int foo (int a, bool b, int c, bool d) {
+    return a + b + c + d;
+}
+
+int main () {
+    return foo(1, true, 2, false);
+}

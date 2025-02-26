@@ -1,0 +1,10 @@
+//test error
+
+void V() {
+    return abort();
+}
+
+int main() {
+    void v1 = V();
+    return v1 + 2;
+}

@@ -1,0 +1,27 @@
+//test return 1
+
+typedef bool is_even; 
+typedef bool is_odd;
+typedef int number;
+
+// Must forward define at least one mutually recusrive function
+bool numberIsOdd (int t); 
+
+is_even numberIsEven(number targetNum) {
+	if (targetNum == 0) 
+		return true;
+	else 
+		return numberIsOdd(targetNum - 1); 
+}
+
+is_odd numberIsOdd (number targetNum) {
+	if (targetNum == 0) 
+		return true;
+	else 
+		return numberIsEven(targetNum - 1);
+}
+
+
+number main() {
+	return numberIsOdd(5) ? 1 : 0;
+}

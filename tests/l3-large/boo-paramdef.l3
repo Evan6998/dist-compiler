@@ -1,0 +1,14 @@
+//test error
+
+void foo(int x) {
+    int y = 3;
+}
+
+void foo2(int x) {
+    int y;
+    int z = y;
+}
+
+int main(){
+    return 0;
+}

@@ -1,0 +1,13 @@
+//test div-by-zero
+//Cause a div-by-zero error while asserting
+
+int main () {
+    bool adios;
+    bool hola;
+    int count = 0;
+    while (count < 10) {
+        count++;
+    }
+    assert((1/0) == 5);
+    return 4;
+}

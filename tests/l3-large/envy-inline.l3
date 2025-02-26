@@ -1,0 +1,20 @@
+//test return 225
+
+int f() {
+    return 3;
+}
+
+int g(int x, int y) {
+    return x * x + y * y;
+}
+
+int h(bool b) {
+    if (b)
+        return 5;
+    else
+        return 3;
+}
+
+int main() {
+    return f() * g(3, 4) * h(false);
+}

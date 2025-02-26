@@ -1,0 +1,16 @@
+//test error
+
+int main() {
+    bah();
+    bah();
+    bah();
+
+    return 0;
+}
+
+void bah();
+
+void bah() {
+    int x = 0;
+    x += 1;
+}

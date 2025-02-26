@@ -1,0 +1,12 @@
+//test typecheck
+
+typedef bool mytype;
+typedef mytype histype;
+
+histype hertype(int n) {
+  return hertype(n);
+}
+
+int main(){
+  return hertype(0) ? 1 : 0;
+}

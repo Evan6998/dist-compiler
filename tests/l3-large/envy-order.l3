@@ -1,0 +1,14 @@
+//test div-by-zero
+
+int fpe(int x) {
+    return -2147483648 / x;
+}
+
+int abrt(int x) {
+    assert(x == 0);
+    return x * x;
+}
+
+int main() {
+    return fpe(-1) + abrt(-1);
+}

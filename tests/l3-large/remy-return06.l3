@@ -1,0 +1,13 @@
+//test return 1
+// Chains many calls to one()
+
+int one();
+
+int main ()
+{
+  return one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one()/one();
+}
+
+int one() {
+  return 1;
+}

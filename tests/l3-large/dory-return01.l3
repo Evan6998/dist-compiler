@@ -1,0 +1,21 @@
+//test return 15
+// Test chained operations + non-SSA
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    int x;
+    int y;
+    x = 5;
+    y = (x + 2) * 2;
+    y += 1;
+    assert(true);
+    y = x > 10 ? x: y;
+    int q = sum(0, 10);
+    return y;
+}

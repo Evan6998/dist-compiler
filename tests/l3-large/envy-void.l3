@@ -1,0 +1,12 @@
+//test error
+
+void f() {}
+
+void g() {
+    return f();
+}
+
+int main() {
+    g();
+    return 0;
+}

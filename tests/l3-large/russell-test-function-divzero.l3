@@ -1,0 +1,14 @@
+//test div-by-zero
+
+int rec(int start) {
+  if (start == 0) {
+    return 0;
+  } else {
+    return rec(start / (start - 1));
+  }
+}
+
+int main() {
+  rec(10);
+  return 1;
+}

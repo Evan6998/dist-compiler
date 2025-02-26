@@ -1,0 +1,17 @@
+//test error
+// Test use before declaration
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    assert(true);
+    x = 5;
+    int x;
+    int y = sum(0, 10);
+    return x;
+}

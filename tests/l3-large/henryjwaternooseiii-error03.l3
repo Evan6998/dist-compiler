@@ -1,0 +1,8 @@
+//test error
+
+int fib(int n);
+
+int main() {
+  int x = fib(5);
+  return x;
+}

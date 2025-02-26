@@ -1,0 +1,16 @@
+//test div-by-zero
+//Test division by zero on external helper function
+
+int divNum (int a, int b) {
+    int total = 0;
+    for (int i = 0; i < 10; i++) {
+        total += (a/b);
+        a++;
+        b++;
+    }
+    return total;
+}
+
+int main () {
+    return divNum(0, 0);
+}

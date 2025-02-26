@@ -1,0 +1,3 @@
+int func1(int a, char b);
+
+int func1(bool x, int y);

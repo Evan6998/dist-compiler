@@ -1,0 +1,9 @@
+//test div-by-zero
+int helper(int depth){
+    if (depth==0) return 1;
+    return 1 << helper(depth-1) ;
+}
+
+int main() {
+    return helper(250);
+}

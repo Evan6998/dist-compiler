@@ -1,0 +1,13 @@
+//test div-by-zero
+
+int assert_false () {
+	assert(false); 
+	return 0; 
+} 
+
+int main () {
+	// Expressions are allowed without assigns
+	// and must still be evaluated from left to right
+	1/0 + assert_false();
+	return 0; 
+}

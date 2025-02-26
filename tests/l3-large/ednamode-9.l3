@@ -1,0 +1,24 @@
+//test return 0
+
+typedef int myint_t;
+
+int main() {
+    myint_t lfsr = 0xEF;
+
+
+    myint_t lsb = lfsr & 1;
+    lfsr >>= 1;             
+    if (lsb != 0) {       
+        lfsr ^= 0xB4;
+    }
+    while (lfsr != 0xB4)
+    {
+        lsb = lfsr & 1;
+        lfsr >>= 1;             
+        if (lsb != 0) {       
+            lfsr ^= 0xB4;
+        }
+    }
+
+    return 0;
+}

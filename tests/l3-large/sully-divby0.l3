@@ -1,0 +1,12 @@
+//test div-by-zero
+
+typedef int t1;
+typedef t1 t2;
+typedef t2 t3;
+
+int main(){
+    t1 x = 30;
+    t2 y = 50;
+    t3 z = 20;
+    return x + y + z / 0;
+}

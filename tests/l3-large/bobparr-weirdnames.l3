@@ -1,0 +1,16 @@
+//test typecheck
+
+typedef int fprime;
+typedef bool _f;
+
+_f f () {
+  if (false) return f();
+  else return true;
+  return true;
+}
+
+int main () {
+  assert(0 == 0);
+  if (f()) return 0;
+  else return 5;
+}

@@ -1,0 +1,21 @@
+//test typecheck
+
+int h(int x, int y);
+
+int f(int x, int y) {
+  int z = h(5, 6);
+  return z + x - y;
+}
+
+int g(int z, int j) {
+  return z / j;
+}
+
+int h(int x, int y) {
+  return x - y;
+}
+
+int main() {
+  int x = f(2, 3) + g(3, 5);
+  return x;
+}

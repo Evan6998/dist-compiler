@@ -1,0 +1,17 @@
+//test error
+
+bool f(int x, int y);
+
+bool f(int a, int b);
+
+int main() {
+    return 0;
+}
+
+bool f(int x, bool y) {
+    if y {
+        return x;
+    } else {
+        return 0;
+    }
+}

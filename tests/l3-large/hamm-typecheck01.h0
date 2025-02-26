@@ -1,0 +1,3 @@
+typedef int version;
+
+bool unused_function(int x, version v);

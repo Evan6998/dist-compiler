@@ -1,0 +1,10 @@
+//test abort
+
+bool f1(int x) {
+    return -1 < x;
+}
+
+int main() {
+    assert (f1(-1));
+    return -1;
+}

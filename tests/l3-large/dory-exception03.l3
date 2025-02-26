@@ -1,0 +1,26 @@
+//test div-by-zero
+// Test complex division chain leading to zero
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    int a;
+    int b;
+    int c;
+    int d;
+    a = 100;
+    b = a / 50;  // b = 2
+    c = b - 2;   // c = 0
+    assert(b!=c);
+    if (b>=0){
+        d = 1000 / (a / (b * c));  // Division by zero
+        return d;
+    } 
+    int z = sum(0, 10);
+    return 0;
+}

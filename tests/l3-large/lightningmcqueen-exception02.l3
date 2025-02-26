@@ -1,0 +1,16 @@
+//test div-by-zero
+
+int main()
+{
+  int a;
+  int b;
+  int c;
+  int d;
+
+  a = 1;
+  b = 2;
+  c = 3;
+  d = 4;
+
+  return d/(b/(c-a-a-a));
+}

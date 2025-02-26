@@ -1,0 +1,10 @@
+//test return 30
+
+typedef int my_int;
+
+my_int main() {
+    my_int a = 10;
+    my_int b = 20;
+    my_int c = a + b;
+    return c;
+}

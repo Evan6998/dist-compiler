@@ -1,0 +1,10 @@
+//test return 0
+
+void foo(int x) {
+    x += 1;
+}
+
+int main() {
+    foo(3);
+    return 0;
+}

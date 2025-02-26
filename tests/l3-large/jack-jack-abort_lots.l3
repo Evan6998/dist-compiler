@@ -1,0 +1,37 @@
+//test abort
+
+bool greater (int a, int b);
+bool lesser (int a, int b);
+bool always ();
+bool never ();
+
+int main () {
+    int x = 10;
+    int y = -200;
+
+    assert (greater (x, y));
+
+    assert (lesser (x, y));
+
+    assert (never());
+
+    assert (always());
+
+    return 0;
+}
+
+bool greater (int x, int y) {
+    return x > y;
+}
+
+bool lesser (int x, int y) {
+    return y < x;
+}
+
+bool always () {
+    return true;
+}
+
+bool never () {
+    return false;
+}

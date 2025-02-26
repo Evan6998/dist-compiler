@@ -1,0 +1,12 @@
+//test compile 
+
+int helper(int a, int b) {
+    return a % b;
+}
+
+int main() {
+    int a = 10;
+    int b = 0;
+    int c = helper(a, b);
+    return c;
+}

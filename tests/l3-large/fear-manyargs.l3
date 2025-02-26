@@ -1,0 +1,11 @@
+//test return -1296
+
+int f(int a, int b, int c, int d, int e, int f, int g, int h, bool i){
+    return i ? a+b+c+d+e+f+g+h : -a-b-c-d-e-f-g-h ;
+}
+
+int main() {
+    int x = f(1,2,3,4,5,6,7,8,true);
+    int y = f(8,7,6,5,4,3,2,1,false);
+    return x * y;
+}

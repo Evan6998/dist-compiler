@@ -1,0 +1,11 @@
+//test typecheck
+// Uses functions from the default header
+
+int main ()
+{
+    int big = fmul(1, 10000); // 10,000
+    int medium = fmul(5, 1000); // 5000
+    int small = fmul(4, 100); // 400
+    int tiny = fmul(1, 10); // 10
+    return big + medium + small + tiny + 1;
+}

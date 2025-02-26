@@ -1,0 +1,15 @@
+//test error
+// Attempts to use a function that is not defined
+
+int one();
+int zero();
+
+int main ()
+{
+  assert(one() == zero());
+  return 0;
+}
+
+int one() {
+  return 1;
+}

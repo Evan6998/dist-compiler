@@ -1,0 +1,17 @@
+//test return 5
+
+void foo(int x, int y){
+    if (x < 3){
+        int z = 6;
+        return;
+        1/0;
+    }
+    else{
+        int z = 7;
+    }
+}
+
+int main(){
+    foo(6, 7);
+    return 5;
+}

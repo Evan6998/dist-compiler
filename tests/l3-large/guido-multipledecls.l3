@@ -1,0 +1,14 @@
+//test error
+
+int f(int x, int y, int z);
+int f(int a, int b, int a);
+
+int f(int x, int y, int z) {
+  return 0;
+}
+
+int main() {
+  int f = f(0, 1, 2);
+
+  return f;
+}

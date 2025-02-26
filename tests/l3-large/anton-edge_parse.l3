@@ -1,0 +1,21 @@
+//test error
+
+// This will be an edge case test for the parser 
+
+void main () ;
+
+int fun2 (int a, int b, int c, int d, int e, int f, int g, int h, int i, int j, int k, int l, int m, int n, int o, int p, int q, int r, int s, int t, int u, int v, int w, int x, int y, int z)
+{
+    return 0;
+}
+
+int main()
+{
+    fun3 a = false;
+    int b = ((((0))));
+    ((((a)))) |= true;
+    assert {!(a)&&false};
+    fun2 (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25);
+    (fun2) (0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25);
+    return 0;
+}

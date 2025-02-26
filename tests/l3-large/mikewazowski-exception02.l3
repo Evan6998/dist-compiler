@@ -1,0 +1,10 @@
+//test abort 
+
+typedef int anushka;
+
+int main() {
+    anushka theoffice = 0;
+    anushka modernfamily = 1;
+    assert(theoffice > modernfamily);
+    return 0;
+}

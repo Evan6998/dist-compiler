@@ -1,0 +1,10 @@
+//test return 1337
+// idk what to say here.
+
+int a(int aa) {
+  return aa == 0 ? aa : 1 + a(aa - 1);
+}
+
+int main() {
+    return a(1337);
+}

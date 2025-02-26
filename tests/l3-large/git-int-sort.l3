@@ -1,0 +1,62 @@
+//test return 7
+// Tests function calls with more than six arguments
+
+int index_of_smallest(int int1, int int2, int int3, int int4, int int5, int int6, int int7, int int8);
+
+int main() {
+    int i1 = 4;
+    int i2 = -3;
+    int i3 = -8;
+    int i4 = 10;
+    int i5 = 14;
+    int i6 = 0;
+    int i7 = 18;
+    int i8 = -6;
+    int idx = 0;
+    for (int i = 0; i < 8; i++) {
+        idx = index_of_smallest(i1, i2, i3, i4, i5, i6, i7, i8);
+        if (idx == 1) i1 = 2147483647;
+        if (idx == 2) i2 = 2147483647;
+        if (idx == 3) i3 = 2147483647;
+        if (idx == 4) i4 = 2147483647;
+        if (idx == 5) i5 = 2147483647;
+        if (idx == 6) i6 = 2147483647;
+        if (idx == 7) i7 = 2147483647;
+        if (idx == 8) i8 = 2147483647;
+    }
+    return idx;
+}
+
+int index_of_smallest(int i1, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
+    int smallest = i1;
+    int index = 1;
+    if (i2 < smallest) {
+        smallest = i2;
+        index = 2;
+    }
+    if (i3 < smallest) {
+        smallest = i3;
+        index = 3;
+    }
+    if (i4 < smallest) {
+        smallest = i4;
+        index = 4;
+    }
+    if (i5 < smallest) {
+        smallest = i5;
+        index = 5;
+    }
+    if (i6 < smallest) {
+        smallest = i6;
+        index = 6;
+    }
+    if (i7 < smallest) {
+        smallest = i7;
+        index = 7;
+    }
+    if (i8 < smallest) {
+        smallest = i8;
+        index = 8;
+    }
+    return index;
+}

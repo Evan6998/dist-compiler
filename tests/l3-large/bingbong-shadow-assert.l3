@@ -1,0 +1,6 @@
+//test error
+int assert (bool x);
+
+int main () {
+    return 0;
+}

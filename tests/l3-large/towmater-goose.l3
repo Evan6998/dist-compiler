@@ -1,0 +1,13 @@
+//test abort
+
+int honk(int x) {
+    if (x == 0) {
+        assert(false);
+    } 
+
+    return honk(x - 1);
+}
+
+int main() {
+    return honk(122);
+}

@@ -1,0 +1,19 @@
+//test return 987
+// A classic :)
+typedef int F;
+
+F fibonacci(F n);
+
+int main()
+{
+    return fibonacci(16);
+}
+
+F fibonacci(F n)
+{
+    if ( n == 0 )
+        return 0;
+    if ( n == 1 )
+        return 1;
+    return fibonacci(n-1) + fibonacci(n-2);
+}

@@ -1,0 +1,19 @@
+//test typecheck
+
+typedef int example_type;
+typedef bool example_typ2;
+
+int function1(example_type param1, example_typ2 param2) {
+    if (param2) {
+        return param1 + 10;
+    } else {
+        return param1;
+    }
+}
+
+int main() 
+{
+    bool x = true;
+    int y = 10;
+    return function1(y, x);
+}

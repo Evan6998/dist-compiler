@@ -1,0 +1,13 @@
+//test return 1
+
+int mul(int a, int b) {
+    int res = 0;
+    res = a * b;
+    return res;
+}
+ 
+int main () {
+    int x = 1;
+    int y = 1;
+    return (mul(x, y));
+}

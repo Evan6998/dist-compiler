@@ -1,0 +1,16 @@
+//test div-by-zero
+
+int identity(int x) {
+    return x;
+}
+
+int main() {
+    int x = 23;
+    {
+        int y = 23;
+        x -= identity(y);
+    }
+    return 23 / x;
+}
+
+

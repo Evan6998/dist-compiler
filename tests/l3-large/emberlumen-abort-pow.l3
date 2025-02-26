@@ -1,0 +1,16 @@
+//test abort
+int pow(int base, int exp) {
+  int ret = base;
+  for (int i = 2; i <= exp; i++) {
+    ret = ret * base;
+  }
+  return ret;
+}
+
+int main () {
+  int a = 16;
+  int b = 2;
+  assert(pow(a, b) % a == 0);  // success
+  assert(pow(a, 0) % a == 1);  // fail assertion
+  return 0;
+}

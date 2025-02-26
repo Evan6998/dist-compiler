@@ -1,0 +1,11 @@
+//test div-by-zero
+
+void cringefail() {
+    1 >> 500;
+}
+
+int main() {
+    assert(1 > 0);
+    cringefail();
+    return 0;
+}

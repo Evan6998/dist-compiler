@@ -1,0 +1,13 @@
+//test typecheck
+
+number main () {
+	int guard;
+	guard = 0;
+	
+	// will all loops with this guard terminate?
+	while (!loop_must_terminate(guard)) {
+		guard += 1;
+	}
+
+	return 0; 
+}

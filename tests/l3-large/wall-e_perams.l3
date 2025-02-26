@@ -1,0 +1,21 @@
+//test return 10
+int h (int a, int b, int c, bool d, int e, int f, int g) {
+    return a + b + c + e + f + g;
+}
+
+int main () {
+    assert(true);
+    assert(false ? false : true);
+    assert(true ? true : false);
+    int a = 1;
+    bool b = true;
+    bool c = false;
+    int d = 2;
+    int e = 3;
+    int f = 4;
+    int g = 5;
+
+    
+    return h(-10, -11, 12, false, 13, d, f);
+
+}

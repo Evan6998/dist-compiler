@@ -1,0 +1,8 @@
+//test error
+
+typedef int int_t;
+
+int main() {
+    int_t int_t = 0;
+    return int_t;
+}

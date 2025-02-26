@@ -1,0 +1,9 @@
+//test return 29
+
+int f(){
+    return main();
+}
+
+int main(){
+    return 29;
+}

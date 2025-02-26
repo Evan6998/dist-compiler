@@ -1,0 +1,10 @@
+//test abort
+
+void boo() {
+  assert(false);
+}
+
+int main() {
+  boo();
+  return 0;
+}

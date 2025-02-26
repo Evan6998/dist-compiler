@@ -1,0 +1,23 @@
+//test typecheck
+
+typedef int tian;
+typedef tian di;
+typedef di xuan;
+typedef xuan huang;
+typedef huang yu;
+typedef yu zhou;
+typedef zhou hong;
+
+tian query(huang c) {
+
+  if (c <= 0) return 0;
+
+  return c + query(c - (c & (-c)));
+
+}
+
+int main() {
+
+  return query(100);
+
+}

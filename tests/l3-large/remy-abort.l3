@@ -1,0 +1,18 @@
+//test abort
+
+int one();
+int zero();
+
+int main ()
+{
+  assert(one() == zero());
+  return 0;
+}
+
+int one() {
+  return 1;
+}
+
+int zero() {
+  return 0;
+}

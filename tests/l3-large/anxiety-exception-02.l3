@@ -1,0 +1,11 @@
+//test abort 
+
+bool not (bool b, int depth){ 
+    if(depth==0) return b; 
+    return not(!b, depth-1);}
+
+int main() {
+    assert (not(true, 1001));
+    return 0;
+    
+}

@@ -1,0 +1,11 @@
+//test return 6
+typedef int typeaaa;
+
+int count(typeaaa aaa) {
+	return aaa + 1;
+}
+
+int main() {
+	typeaaa a = 3;
+	return count(1) + count(a);
+}

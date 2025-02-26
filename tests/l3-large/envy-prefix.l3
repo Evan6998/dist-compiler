@@ -1,0 +1,23 @@
+//test compile
+
+int main();
+
+int _c0_main() {
+    return main();
+}
+
+int __c0_main() {
+    return _c0_main();
+}
+
+int _c0_c0_main() {
+    return __c0_main();
+}
+
+int __c0__c0_main() {
+    return _c0_c0_main();
+}
+
+int main() {
+    return __c0__c0_main();
+}

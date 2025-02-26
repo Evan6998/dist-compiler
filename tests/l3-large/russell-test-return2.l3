@@ -1,0 +1,12 @@
+//test return 55
+
+int helper(int start) {
+  if (start == 0) {
+    return 0;
+  }
+  return start + helper(start - 1);
+}
+
+int main() {
+  return helper(10);
+}

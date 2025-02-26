@@ -1,0 +1,19 @@
+//test error
+// function name cannot be the same as an above typedef
+
+typedef int divTwo;
+
+int divTwo(int x);
+
+int main ()
+{
+    return divTwo(1024);
+}
+
+int divTwo(int y) {
+  if (x == 1) {
+    return x;
+  }
+  x /= 2;
+  return one(x);
+}

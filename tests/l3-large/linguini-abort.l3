@@ -1,0 +1,37 @@
+//test abort
+//
+// Aborts
+//
+//
+
+typedef int short;
+
+int check_once(int x, int y){
+
+    if(y > 100 && y < 145){
+        y -= 1;
+    }
+
+    assert(x != y);
+
+    return y;
+}
+
+int main(){
+
+    int x = 100;
+    short y = 100;
+
+    while(true){
+
+        y = check_once(x, y);
+        x--;
+        y--;
+
+    }
+
+    return 0;
+
+
+
+}

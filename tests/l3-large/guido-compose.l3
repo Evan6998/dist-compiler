@@ -1,0 +1,17 @@
+//test compile
+
+int x() {
+    return 0;
+}
+
+int y(int x) {
+    return x;
+}
+
+int main() {
+    int foo = x();
+    y(foo);
+    int z = y(x());
+    while (z == 0) {}
+    return z;
+}

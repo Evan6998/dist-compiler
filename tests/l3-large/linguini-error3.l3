@@ -1,0 +1,26 @@
+//test div-by-zero
+
+int reduce(int x){
+
+
+    if(x != 2025){
+
+        return reduce(x-1);
+
+    }else{
+
+        return x / 0;
+
+    }
+
+}
+
+int main(){
+
+    int x = 36363;
+
+    int z = reduce(x);
+
+    return 0;
+
+}

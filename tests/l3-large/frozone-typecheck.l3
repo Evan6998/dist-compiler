@@ -1,0 +1,21 @@
+//test typecheck
+
+typedef int hello;
+typedef int greetings;
+typedef int salutations;
+hello hi(hello yo, hello sup);
+
+ 
+int hi(salutations yo, int sup){
+    greetings howdy = 3;
+    return 3;
+
+}
+
+int main(){
+    {
+        int hi;
+    }
+    int yo = hi(3, 4);
+    return yo;
+}

@@ -1,0 +1,30 @@
+//test return 699315
+// Tests some iterative algorithms with side effects
+
+int int_max() {
+    return 2147483647;
+}
+
+int fast_sqrt(int x, int guess) {
+    if (x == 0 || x == 1) {
+        return x;
+    }
+    int next_guess = (guess + x / guess) / 2;
+    if (next_guess >= guess) {
+        return guess;
+    }
+    return fast_sqrt(x, next_guess);
+}
+
+int main() {
+    int almost_max = int_max() - 1;
+    int sqrt2 = fast_sqrt(almost_max, almost_max);
+    int sum = 0;
+    for (int i = 1; i <= sqrt2; i++) {
+        if (almost_max % i == 0) {
+            print_int(i);
+            sum += i;
+        }
+    }
+    return sum;
+}

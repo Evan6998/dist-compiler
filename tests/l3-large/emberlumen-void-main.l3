@@ -1,0 +1,12 @@
+//test error
+
+int helper(int a, int b);
+
+// Defn should work fine after decl
+int helper(int a, int b) {
+  return a + b;
+}
+
+void main () {  // Error: void main
+  return helper(1, 2, 3); 
+}

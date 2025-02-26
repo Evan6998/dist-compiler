@@ -1,0 +1,15 @@
+//test error
+
+int g(int x){
+    return x;
+}
+
+int g(bool x) {
+    return x;
+}
+
+int main() {
+   bool x = g(true);
+
+   return 1;
+}

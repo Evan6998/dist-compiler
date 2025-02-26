@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int operate(int x) {
+  int y = x + 7;
+  return y;
+}
+
+int main () {
+  int x = 7;
+  x = x >> 2;
+  return operate(x/0);
+}

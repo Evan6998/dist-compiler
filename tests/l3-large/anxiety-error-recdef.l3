@@ -1,0 +1,6 @@
+//test error 
+//recursive def inside function
+int f(int x) {return x}
+int main() {
+    int x = f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(f(x)))))))))))))))))
+}

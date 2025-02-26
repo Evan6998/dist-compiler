@@ -1,0 +1,10 @@
+//test return 4
+
+int square(int x) {
+    return x * x;
+}
+
+int main() {
+    int x = 2;
+    return square(x);
+}

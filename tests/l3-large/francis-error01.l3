@@ -1,0 +1,12 @@
+//test error
+
+bool foo() {
+  return (69%13 == 2);
+}
+
+int foo();
+
+int main(){
+  if(foo()) return -1;
+  else return 0;
+}

@@ -1,0 +1,12 @@
+//test return 18
+
+int mac (int a, int b, int c) {
+    return (a * b + c);
+}
+
+int main () {
+    int x = 10;
+    int y = 2;
+    int z = 4;
+    return (mac(z, y, x));
+}

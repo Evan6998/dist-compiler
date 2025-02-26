@@ -1,0 +1,19 @@
+//test typecheck
+
+typedef bool x;
+typedef x y;
+typedef y z;
+
+y return_true() {
+    assert(return_true());
+    return true;
+}
+
+z return_false() {
+    return false;
+}
+
+int main() {
+    return 74;
+}
+

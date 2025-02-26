@@ -1,0 +1,47 @@
+//test return 0
+
+typedef int my_int;
+
+typedef my_int my_int_2;
+
+typedef bool my_bool;
+
+typedef my_bool my_bool_2;
+
+my_int_2 func2(my_int a, int b);
+
+int func1(int a) {
+	if (a <= 0) {
+    return 0;
+	} else {
+		return func2(a, 1);
+	}
+}
+
+my_int_2 func2(my_int a, int b) {
+	a = a - b;
+	my_bool_2 c = a <= 0;
+	if (!(!c)) {
+		return 0;
+	} else {
+		return func1(a);
+	}
+}
+
+void func3() {
+	int a = 10;
+	int b = 20;
+	int c = b / a;
+	for (int i = 0; i < 2; i++) {
+		c <<= 2;
+	}
+	assert(c == 32);
+	return;
+}
+
+int main() {
+	my_int a = 10;
+	func1(a);
+	func3();
+	return 0;
+}

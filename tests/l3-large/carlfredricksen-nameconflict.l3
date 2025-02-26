@@ -1,0 +1,16 @@
+//test error
+// "Polling" based printing solution
+
+void spinloop() {
+	for (int i = 0; i < 100000; i++) {}
+}
+
+typedef int spinloop; 
+
+int main () {
+	while (true) {
+		spinloop();
+		printint(5); 
+	}
+	return 0; 
+}

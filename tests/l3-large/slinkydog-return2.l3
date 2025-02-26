@@ -1,0 +1,15 @@
+//test return 2
+
+typedef int integer;
+typedef int number;
+
+number plus (number x,integer y) {
+  return x + y;
+}
+
+integer main () {
+  number x = 1;
+  integer y = 1;
+
+  return plus(x,y);
+}

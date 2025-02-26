@@ -1,0 +1,17 @@
+//test return 0
+typedef int foo;
+typedef foo boo;
+typedef int goo;
+
+
+goo bar() {
+    return 10;
+}
+
+boo baz() {
+    return -10;
+}
+
+int main() {
+    return bar() + baz();
+}

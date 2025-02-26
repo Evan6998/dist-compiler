@@ -1,0 +1,17 @@
+//test error
+
+int main() {
+  return mut1(3);
+}
+
+int mut1(int x) {
+  if (x <= 0)
+    return 0;
+  return 5 + mut2(x-1);
+}
+
+int mut2(int x) {
+  if (x <= 0)
+    return 0;
+  return 5 + mut1(x-1);
+}

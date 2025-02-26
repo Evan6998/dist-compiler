@@ -1,0 +1,28 @@
+//test return 17
+
+void here_we_go(int num1, int num2) {
+    assert(num1 == num2);
+    bool b = true;
+    if (b) {
+        while (b) {
+            num1 += 1;
+            b = false;
+        }
+        assert(num1 != num2);
+        num1 -= 1;
+    }
+    assert(num1 == num2);
+    while (num1 == num2) {
+        num2 -= 1;
+    }
+    assert(num1 != num2);
+    num2 += 1;
+    assert(num1 == num2);
+}
+
+int main()
+{
+    here_we_go(1, 1);
+
+    return 17;
+}

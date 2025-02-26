@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int foo(int x, int y) {
+    assert(false);
+    return 0;
+}
+
+int main() {
+    int x = 5;
+    foo(x / 0, x);
+    return 0;
+}

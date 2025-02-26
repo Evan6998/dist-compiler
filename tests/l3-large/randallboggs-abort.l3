@@ -1,0 +1,20 @@
+//test abort
+//Testing a function that utilizes ASSERT
+
+int main () {
+    bool tern = (5 == 5) ? true : false;
+    assert(tern);
+    for (int i = 0; i < 100; i++) {
+        assert(i <= 99);
+    }
+    for (int i = 0; i < 200; i++) {
+        assert(i <= 199);
+    }
+    for (int i = 0; i < 300; i++) {
+        assert(i <= 299);
+    }
+    for (int i = 0; i < 400; i++) {
+        assert(i <= 398);
+    }
+    return 5;
+}

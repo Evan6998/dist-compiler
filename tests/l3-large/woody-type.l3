@@ -1,0 +1,12 @@
+//test error
+
+typedef bool i;
+
+typedef i j;
+
+typedef j k;
+
+int main () {
+    k foo = false;
+    return foo;
+}

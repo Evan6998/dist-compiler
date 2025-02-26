@@ -1,0 +1,9 @@
+//test error 
+typedef int Gamma;
+typedef Gamma Delta;
+
+int main() {
+  int Delta = 42;
+  return Delta;
+}
+

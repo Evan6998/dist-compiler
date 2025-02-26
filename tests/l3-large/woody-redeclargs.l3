@@ -1,0 +1,12 @@
+//test error
+
+int main () {
+    int temp = 23;
+    return bad_func(temp)
+}
+
+int bad_func(int x) {
+    int y = x + 7;
+    int x = y;
+    return x;
+}

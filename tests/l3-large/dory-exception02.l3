@@ -1,0 +1,23 @@
+//test div-by-zero
+// Test modulo of expression evaluating to zero
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+
+int main() {
+    int a;
+    int b;
+    a = 10;
+    b = a - 5;
+    assert(true);
+    while (b!=0) {
+        b --;
+    }
+    int z = sum(0, 10);
+    return 100 % b;
+}

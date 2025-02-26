@@ -1,0 +1,25 @@
+//test return 6
+
+typedef int a;
+typedef a b;
+typedef b c;
+typedef int d;
+typedef a i;
+typedef c j;
+typedef d k;
+
+j f(k y);
+
+a main() {
+    d x = 0;
+    x++;
+    c y = 2;
+    x = x + y;
+    assert(y == 2);
+    x += f(x);
+    return x;
+}
+
+b f(i z) {
+    return z;
+}

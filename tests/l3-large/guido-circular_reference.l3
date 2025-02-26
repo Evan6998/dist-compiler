@@ -1,0 +1,16 @@
+//test compile
+
+int y();
+
+int x() {
+    return y();
+}
+
+int y() {
+    return x();
+}
+
+int main() {
+    x();
+    return 0;
+}

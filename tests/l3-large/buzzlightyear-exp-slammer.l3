@@ -1,0 +1,25 @@
+//test return 5601
+
+int recurse(int c, int depth) {
+  if (depth >= 4) return c % 10000;
+
+  int tot = 0;
+  for (int i = 1; i <= 5; i++) {
+    tot = recurse(c * i, depth + 1) - recurse(tot, depth + 1);
+    tot %= 10000;
+  }
+
+  return tot % 10000;
+}
+
+int main() {
+
+  int ans = 1;
+  for (int i = 0; i < 10; i++) {
+    ans = recurse(ans, 0);
+    assert(ans != 0);
+  }
+
+  return ans;
+
+}

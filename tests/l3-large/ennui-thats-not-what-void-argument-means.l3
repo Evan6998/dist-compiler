@@ -1,0 +1,9 @@
+//test error
+
+int help() {
+	return 1;
+}
+
+int main() {
+	return help(print_int(1));
+}

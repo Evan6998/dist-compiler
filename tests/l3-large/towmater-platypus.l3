@@ -1,0 +1,11 @@
+//test error
+
+int platter(int x, bool y);
+
+int main() {
+    return platter(122, false);
+}
+
+int platter(int x) {
+    return x;
+}

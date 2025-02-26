@@ -1,0 +1,27 @@
+//test div-by-zero
+
+int f() {
+  return 1;
+}
+
+int g() {
+  return 0;
+}
+
+int h() {
+  return 1/0;
+}
+
+int test() {
+  bool is_true = false;
+  if (is_true) {
+    return h();
+  }
+  else
+    return f() / g(); 
+}
+
+int main() {
+  int i = test();
+  return 0;
+}

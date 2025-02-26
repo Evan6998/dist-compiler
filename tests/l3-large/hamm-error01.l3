@@ -1,0 +1,9 @@
+//test error
+
+typedef int test(int a, int b);
+
+int main() {
+  test(int a, int b) x = 4;
+  return x;
+}
+

@@ -1,0 +1,12 @@
+//test error
+
+typedef bool hello;
+
+int f(int hello) {
+  return hello * 2;
+
+}
+
+int main() {
+  return 0;
+}

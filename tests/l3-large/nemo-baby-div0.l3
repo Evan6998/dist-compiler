@@ -1,0 +1,18 @@
+//test div-by-zero
+typedef int A;
+typedef A B;
+typedef B C;  
+
+C recZero(C n) {
+    if (n <= 1) return n - 1;  
+    else return recZero(n - 1);
+}
+
+int main() {
+    int num = 42;
+    int den = recZero(5);  
+    int d = (recZero(1) + recZero(1)) - (recZero(1) * 2);
+    int result = num / d;  
+    return result;
+}
+

@@ -1,0 +1,24 @@
+//test return 2
+
+bool check (int x) {
+    return x == 0;
+}
+
+int other_func(int x, int y, int z) {
+    return (x + y + z) / z ;
+}
+
+int main() {
+    int x = 0;
+    int y = 1;
+    int z = 1;
+
+    int a;
+    a = other_func(x, y, z);
+    int b;
+    z = a;
+    if (check(x)) {
+        return z;
+    }
+    return 25;
+}

@@ -1,0 +1,15 @@
+//test return 1
+
+int meow (int a) {
+    if (a == 1) {
+        return main();
+    } else {
+        return 2;
+    }
+}
+
+int main() {
+    int x = 0;
+    meow(3);
+    return 1;
+}

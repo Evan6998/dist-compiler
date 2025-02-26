@@ -1,0 +1,21 @@
+//test return 100
+typedef int long;
+typedef long short;
+
+int sub_one(int x, long y, short z){
+    return x - 1;
+}
+
+int main(){
+
+    int z = 200;
+
+    for(int i = 0; i < 100; i++){
+
+        z = sub_one(z, 2, 3);
+    }
+
+    return z;
+
+
+}

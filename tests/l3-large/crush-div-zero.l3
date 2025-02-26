@@ -1,0 +1,10 @@
+//test div-by-zero 
+
+void insert_div_by_zero() {
+    1/0;
+}
+
+int main() {
+    insert_div_by_zero();
+    return 0;
+}

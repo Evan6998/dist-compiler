@@ -1,0 +1,5 @@
+//test error
+
+int not_main(int x) {
+    return x + main();
+}

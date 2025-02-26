@@ -1,0 +1,8 @@
+//test error
+
+int main () {
+    int a = 7;
+    int b = 10;
+    int c = 2;
+    return (haha(a, b, c));
+}

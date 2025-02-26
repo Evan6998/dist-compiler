@@ -1,0 +1,13 @@
+//test typecheck
+// Uses C library functions and should typecheck with them
+
+int SIGSEGV() {
+    return 11;
+}
+
+int main() {
+    int SIGSEGV = SIGSEGV();
+    pid_t pid = fork();
+    kill(pid, SIGSEGV);
+    return 0;
+}

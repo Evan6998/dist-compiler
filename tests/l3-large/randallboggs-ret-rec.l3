@@ -1,0 +1,24 @@
+//test return 0
+//Function that calculates prime factorization (doesn't return anything though)
+
+void primeFactorization(int n) {
+    if (n <= 1) {
+        return;
+    }
+    while (n % 2 == 0) {
+        n /= 2;
+    }
+    for (int i = 3; i * i <= n; i += 2) {
+        while (n % i == 0) {
+            n /= i;
+        }
+    }
+}
+
+int main() {
+    int num = 49;
+    primeFactorization(num); 
+
+    return 0;
+}
+

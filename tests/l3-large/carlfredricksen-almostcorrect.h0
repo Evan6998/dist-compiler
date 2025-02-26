@@ -1,0 +1,2 @@
+// false isn't allowed as an identifier
+int rand_fn(int x, bool false, int z); 

@@ -1,0 +1,40 @@
+//test abort 
+
+int inner_fn_1 (int x);
+int inner_fn_2 (int y);
+int outer_fn   (int a, int b); 
+
+
+int main () {
+	int x = 5;
+	x = outer_fn(inner_fn_1(x), inner_fn_2(x)); 
+
+	return x;
+}
+
+
+int inner_fn_1 (int x) {
+	if (x == 5) {
+		return 4;
+	}
+	// assert(false); 
+	x / 0;
+	return 5;
+}
+
+int inner_fn_2 (int x) {
+	if (x == 5) {
+		return 4; 
+	}
+	x <<= 33;
+	return x; 
+}
+
+int outer_fn (int x, int y) {
+	if (x == 4 && y == 4) {
+		assert(false); 
+	}
+
+	return 3; 
+}
+	

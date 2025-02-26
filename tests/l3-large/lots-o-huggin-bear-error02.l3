@@ -1,0 +1,9 @@
+//test error
+int identity(int x) {
+    return x;
+}
+
+int main() {
+    int x = identity(unknownIdentifier) + 1
+    return x;
+}

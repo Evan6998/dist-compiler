@@ -1,0 +1,8 @@
+//test compile
+
+int main(){
+fpt x =1;
+fpt y = 2;
+
+return fadd(x,y);
+}

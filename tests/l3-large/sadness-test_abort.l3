@@ -1,0 +1,15 @@
+//test abort
+
+typedef int hello1;
+typedef int hello2;
+typedef bool hello3;
+
+int main() {
+    hello1 x = 5;
+    hello2 y = 3;
+    hello3 z = x == y;
+
+    assert(z);
+
+    return x+y;
+}

@@ -1,0 +1,11 @@
+//test div-by-zero
+
+int div_zero() {
+  return 1/0;
+}
+
+int main() {
+  int n = 1369 % 21;
+  if(n % 2 == 0) return div_zero();
+  else return 0;
+}

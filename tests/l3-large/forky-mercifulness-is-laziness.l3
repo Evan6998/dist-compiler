@@ -1,0 +1,52 @@
+//test return 2000000
+
+void do_nothing() {}
+void take_something(int num) {assert(num != 0);}
+int return_something() {return 1;}
+
+int main() {
+    int num = 0;
+    for (int i = 0; i < 1000000; i += 1) {
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        num += return_something();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        take_something(num);
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        take_something(num);
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        take_something(num);
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        num += return_something();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        take_something(num);
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+        do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing(); do_nothing();
+    }
+
+    return num;
+}

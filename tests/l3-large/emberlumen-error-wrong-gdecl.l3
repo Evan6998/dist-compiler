@@ -1,0 +1,22 @@
+//test error
+
+int foo_int(int a);
+
+int foo_int(int a) {
+  int magic = 5;
+  return a + magic;
+}
+
+int foo_int(int a);
+
+bool foo_bool(bool a) {
+  return miracle && a;
+}
+
+int foo_int(int a);
+
+int main () {
+  int a = 10;
+  int foo_int(int a);  // No gdecl inside func
+  return foo_int(a);
+}

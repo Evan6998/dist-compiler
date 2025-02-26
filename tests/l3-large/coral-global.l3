@@ -1,0 +1,8 @@
+//test return 20
+
+typedef int something;
+
+int main() {
+    something x = 20;
+    return x;
+}

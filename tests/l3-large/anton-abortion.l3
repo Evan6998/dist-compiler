@@ -1,0 +1,12 @@
+//test abort
+
+bool foo(bool a, bool b)
+{
+    return a && b;
+}
+
+int main()
+{
+    assert (foo(true, false));
+    return 0;
+}

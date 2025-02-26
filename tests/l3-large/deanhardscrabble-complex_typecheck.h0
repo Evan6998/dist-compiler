@@ -1,0 +1,7 @@
+//test typecheck
+
+int rand_int_one();
+int rand_int_two();
+int rand_int_three();
+int rand_int_four();
+int rand_int_five();

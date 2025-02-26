@@ -1,0 +1,3 @@
+int BigTimeFunction(int threshold);
+
+typedef int x;

@@ -1,0 +1,17 @@
+//test div-by-zero
+
+int one();
+int zero();
+
+int main ()
+{
+  return one()/zero();
+}
+
+int one() {
+  return 1;
+}
+
+int zero() {
+  return 0;
+}

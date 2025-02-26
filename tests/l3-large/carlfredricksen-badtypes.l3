@@ -1,0 +1,22 @@
+//test error
+
+typedef int ints;
+typedef ints ints2;
+typedef ints2 ints3; 
+typedef ints3 ints4; // resolves to ints
+
+typedef bool bools;
+typedef bools bools2;
+typedef bools2 b; // resolves to bool
+typedef b ints5; 
+
+ints3 main() {
+	int x = 5;
+	ints4 y = x + 1;
+	ints2 z = y + x;
+
+	b a = true;
+	ints5 test = 1;	// this doesn't work
+	
+	return a + test; // neither does this
+}

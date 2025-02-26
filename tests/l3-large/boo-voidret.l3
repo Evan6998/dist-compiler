@@ -1,0 +1,17 @@
+//test error
+
+void foo(int x, int y){
+    if (x > 3){
+        int z = 6;
+        return;
+        int y = 5;
+    }
+    else{
+        int z = 7;
+    }
+}
+
+int main(){
+    foo(6, 7);
+    return 5;
+}

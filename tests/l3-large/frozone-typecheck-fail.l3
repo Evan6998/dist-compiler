@@ -1,0 +1,14 @@
+//test error
+
+int hi(int bye);
+
+
+int main(){
+    int hi;
+    hi = hi(3);
+    return hi;
+}
+
+int hi(int bye){
+    return 1234567890;
+}

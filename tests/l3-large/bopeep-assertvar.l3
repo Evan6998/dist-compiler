@@ -1,0 +1,7 @@
+//test abort
+
+int main () {
+    bool y = false && true && true && true;
+    assert(y);
+    return 0;
+}

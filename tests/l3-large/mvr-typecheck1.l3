@@ -1,0 +1,8 @@
+//test typecheck
+
+typedef int int_t;
+
+int main() {
+    int_t x = sum(100);
+    return x;
+}

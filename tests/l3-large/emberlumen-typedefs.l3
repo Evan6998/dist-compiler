@@ -1,0 +1,20 @@
+//test return 0
+
+typedef int type1;
+typedef type1 type2;
+typedef type2 type3;
+typedef bool type4;
+typedef type4 type5;
+
+int main () {
+  type1 a = 5;
+  type2 b = 3;
+  type3 c = 2;
+  type4 cond = false;
+  type5 cond2 = true;
+  if (false || cond2 && cond) {
+    return -1;
+  } else {
+    return a - b - c;
+  }
+}

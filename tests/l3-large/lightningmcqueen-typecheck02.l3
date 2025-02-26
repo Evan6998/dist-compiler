@@ -1,0 +1,6 @@
+//test typecheck
+//definition in h0 file
+
+int main() {
+    return return_value(!true);
+}

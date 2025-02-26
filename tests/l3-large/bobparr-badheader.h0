@@ -1,0 +1,7 @@
+typedef int f;
+
+typedef int j;
+
+typedef bool _j;
+
+_j j2(f one, j two, f three);

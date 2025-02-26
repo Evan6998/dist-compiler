@@ -1,0 +1,22 @@
+//test return 8
+
+int f(int x, int y, int z){
+    if (x < y + z) return x + y + z;
+    return z;
+}
+
+int g(int x, int y, bool z, bool w){
+    if (z && w) return x - y;
+    if (z) {
+        int a = x + y;
+        if (w) return a;
+        return 2 * a;
+    }
+    return x;
+}
+
+int main(){
+    int a = f(5, 1, 2);
+    int res = g(a, 2, true, false);
+    return res;
+}

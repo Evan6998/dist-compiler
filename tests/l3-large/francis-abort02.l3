@@ -1,0 +1,18 @@
+//test abort
+
+int gcd(int a, int b) {
+  while (b != 0) {
+    int t = b;
+    b = a % b;
+    a = t;
+  }
+  return a;
+}
+
+int main() {
+  assert(gcd(69, 96) == 3);
+  assert(gcd(96, 69) == 3);
+  assert(gcd(1369, 6913) == 1);
+  assert(gcd(6913, 1369) == 5);
+  return 0;
+}

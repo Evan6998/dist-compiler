@@ -1,0 +1,11 @@
+//test div-by-zero
+
+void eventually_error(int m) {
+    m / 0;
+    eventually_error(m - 1);
+}
+
+int main() {
+    eventually_error(5);
+    return 0;
+}

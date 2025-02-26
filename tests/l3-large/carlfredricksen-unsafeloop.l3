@@ -1,0 +1,20 @@
+//test abort
+
+// Uses contracts to protect the safety of a shift operation
+// Hint: they're not satisified by the loop guard
+
+int main () {
+	int target_num = 0xFFFFFFFF;
+	int target_idx = 0;
+
+	assert(target_idx >= 0 && target_idx < 32);
+	for (; target_idx <= 32; target_idx++) 
+		// invariant 0 >= target_idx && target_idx < 32 (for safety of shift)
+	{
+		assert(target_idx >= 0 && target_idx < 32);
+		target_num <<= target_idx;
+	}
+
+	assert(target_idx >= 0 && target_idx < 32);
+	return target_num; 
+}

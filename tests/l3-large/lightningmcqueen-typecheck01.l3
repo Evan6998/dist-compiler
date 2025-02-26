@@ -1,0 +1,7 @@
+//test typecheck
+
+typedef int float;
+
+float main() {
+  return 0;
+}

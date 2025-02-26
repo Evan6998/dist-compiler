@@ -1,0 +1,18 @@
+//test error
+// Test invalid operation ordering
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    assert(true);
+    int x;
+    int y;
+    x = 5 + * 3;
+    int z = sum(0, 10);
+    return x;
+}

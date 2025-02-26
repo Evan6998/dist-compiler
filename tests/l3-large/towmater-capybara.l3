@@ -1,0 +1,19 @@
+//test div-by-zero
+
+bool is_good_class(int course_code) {
+    return (course_code != 15210 && course_code != 210);
+}
+
+int capycapycapybara(int x) {
+    x << 15122;
+    return 122;
+}
+
+void capybarabarabara(int x) {
+    assert(is_good_class(210));
+}
+
+int main() {
+    capybarabarabara(capycapycapybara(122));
+    return 0;
+}

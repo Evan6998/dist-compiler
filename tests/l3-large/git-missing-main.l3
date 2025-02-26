@@ -1,0 +1,13 @@
+//test error
+
+int not_main() {
+    return 1;
+}
+
+bool also_not_main() {
+    return main() == 0;
+}
+
+int main();
+
+typedef int main_type;

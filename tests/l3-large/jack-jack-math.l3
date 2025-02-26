@@ -1,0 +1,20 @@
+//test return 13
+
+int foo(){
+    return 6;
+}
+
+int bar(){
+    return 7;
+}
+
+int lotta(int a,int b,int c,int d,int e,int f,int g,int h,int i){
+    return 0;
+}
+
+int main(){
+    int g = foo();
+    int top = bar();
+    int many = lotta(1,2,3,4,5,6,7,8,9);
+    return g+top+many;
+}

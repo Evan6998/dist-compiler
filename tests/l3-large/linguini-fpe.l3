@@ -1,0 +1,18 @@
+//test div-by-zero
+
+int fault() {
+    return 1/0;
+}
+
+int abr(int x) {
+    assert(false);
+    return x;
+}
+
+int add( int x, int y ) {
+    return x + y;
+}
+
+int main() {
+    return add(fault(), abr(1));
+}

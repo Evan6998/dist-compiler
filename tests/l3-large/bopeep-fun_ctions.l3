@@ -1,0 +1,20 @@
+//test return 16 
+
+int a () {
+    return 2;
+}
+
+int b (int x) {
+    return x * 2;
+}
+
+int c (int x, int y) {
+    return x * y * 2;
+}
+
+int main () {
+    int x = a();
+    int y = a();
+    int new_x = b(x);
+    return c(new_x, y);
+}

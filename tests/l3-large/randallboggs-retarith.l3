@@ -1,0 +1,17 @@
+//test return 5
+// Simple program to test function declaration and calling
+
+bool aGtb (int a, int b) {
+    if (a > b) {
+        return true;
+    } else {
+        return false;
+    }
+}
+
+int main () {
+    if (aGtb(5, 0)) {
+        return 5;
+    }
+    return 0;
+}

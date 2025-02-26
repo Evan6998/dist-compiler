@@ -1,0 +1,17 @@
+//test div-by-zero
+
+int return_3(int a, int b, int c, int d, int e, int f, int g, 
+int h, int i, int j, int k, int l, int m, int n, int o, int p,
+int q, int r, int s, int t, int u, int v, int w, int x, int y,
+int z, int a1, int a2, int a3, int a4, int a5, int a6, int a7,
+int a8, int a9, int b1, int b2, int b3, int b4, int b5, int b6,
+int _, int __, int ___, int ____, int _____) {
+    return 3;
+}
+
+
+int main() {
+    return return_3(1,2,3,4,5,6,7,8,9,8,7,6,
+    5,4,3,2,1,2,3,4,5,6,7,8,9,8,7,6,5,4,3,2,1,
+    2,3,4,5,6,7,8,9,8,7,6,5,15/0);
+}

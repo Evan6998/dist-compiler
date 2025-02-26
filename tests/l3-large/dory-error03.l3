@@ -1,0 +1,22 @@
+//test error
+// Test complex nested expression with missing parentheses
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+
+int main() {
+   assert(true);
+   int a;
+   int b;
+   int c;
+   a = 5;
+   b = 3;
+   c = a * b + 2 * / 4 - 1;  // Syntax error in expression
+   int z = sum(0, 10);
+   return c;
+}

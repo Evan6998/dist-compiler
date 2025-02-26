@@ -1,0 +1,9 @@
+//test return 3
+
+typedef int vertex;
+typedef vertex svertex;
+typedef svertex hehe;
+
+hehe main () {
+    return 3;
+}

@@ -1,0 +1,10 @@
+//test compile
+
+int main(){
+    fpt x = fadd( 1, 2 );
+    fpt y = fsub( 2, 3 );
+
+    print_fpt(x);
+
+    return x + y;
+}

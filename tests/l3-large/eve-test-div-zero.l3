@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int div_zero (int a) {
+    return (a / 0);
+} 
+
+int main () {
+    return (div_zero(2));
+}

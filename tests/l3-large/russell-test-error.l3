@@ -1,0 +1,11 @@
+//test error
+
+int g(int x){
+    return x;
+}
+
+int main() {
+   int x = 70-1;
+   f(x);
+   return x;
+}

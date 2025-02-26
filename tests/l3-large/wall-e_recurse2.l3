@@ -1,0 +1,17 @@
+//test return 4096
+int pow (int b, int e) {
+    assert(e >= 0);
+    if (e == 0) {
+        return 1;
+    }
+    return b * pow(b, e - 1);
+}
+
+
+int main () {
+    int x = pow(2, 10);
+    int overflow = pow(2, 33);
+    assert(x == 1024);
+    return pow(2, 12);
+
+}

@@ -1,0 +1,10 @@
+//test typecheck
+
+bool identity(bool x) {
+    return x;
+}
+
+int main() {
+    assert(identity(false));
+    return 1;
+}

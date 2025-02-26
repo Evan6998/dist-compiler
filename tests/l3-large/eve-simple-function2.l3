@@ -1,0 +1,11 @@
+//test return 146 
+ 
+int sub (int a, int b) {
+    return (a - b);
+}
+ 
+int main () {
+    int y = 5;
+    int z = 151;
+    return (sub (z, y));
+}

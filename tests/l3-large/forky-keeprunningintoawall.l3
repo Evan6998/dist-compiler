@@ -1,0 +1,25 @@
+//test abort
+
+typedef bool valid;
+typedef bool
+thistestcaseisonethatevaluatestofiveifyourassertionsarentworkingproperlybutsometimesifyoureluckytheassertionwillfail;
+
+thistestcaseisonethatevaluatestofiveifyourassertionsarentworkingproperlybutsometimesifyoureluckytheassertionwillfail assertion(valid nonsense) {
+    assert(nonsense);
+    return nonsense && nonsense && nonsense;
+    assert(7 == (6 % 2));
+    assert(7 == 7);
+    assert(7 == 7);
+    assert(7 == 7);
+    assert(6 == 6);
+    assert(123213 != -5);
+}
+
+
+int main() {
+    for (int i = 0; i < 102938; i+= 61) {
+        assert((i < (i+1)) && assertion((i < (i+2)) && ((i % 4447) != 17)));
+    }
+
+    return 5;
+}

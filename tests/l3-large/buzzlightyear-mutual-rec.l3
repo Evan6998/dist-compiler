@@ -1,0 +1,27 @@
+//test return 50298
+
+int r2(int x);
+
+int r1(int x) {
+
+  if (x == 0) return 0;
+  return x + r2(x / 2) + r2(x / 3) + r2(x / 4) + r1(x / 5);
+
+}
+
+int r1(int x);
+
+int r2(int x) {
+
+  if (x == 0) return 0;
+  return x - r1(x / 6) - r1(x / 7) - r1(x / 8) - r2(x / 9);
+
+}
+
+int main() {
+
+  int ans = r1(15411) + r2(98043);
+
+  return ans;
+
+}

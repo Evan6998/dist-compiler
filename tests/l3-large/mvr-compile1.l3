@@ -1,0 +1,7 @@
+//test compile
+
+int main() {
+    fpt x = fadd(fdiv(fmul(10,2), 2), 10);
+    fpt y = fsub(x, 20);
+    return y;
+}

@@ -1,0 +1,12 @@
+//test abort 
+
+int main () {
+   int a;
+   int b;
+   int c; 
+   a = 5;
+   b = 6;
+   c = a + b;
+   assert (c == 10); 
+   return 0;
+}

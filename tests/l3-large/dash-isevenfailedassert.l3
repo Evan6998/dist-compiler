@@ -1,0 +1,28 @@
+//test abort
+
+typedef bool res;
+
+typedef int nat;
+
+res isEven(nat p);
+
+res isOdd(nat x) {
+    assert(x >= 0);
+    if(x == 0) return true;
+    return isEven(x-1);
+}
+
+res isEven(nat x) {
+    assert(x >= 0);
+    if(x == 0) return false;
+    return isOdd(x-1);
+}
+
+int main() {
+    res x = isEven(5001);
+    res y = isOdd(5001);
+    assert(x != y);
+    nat p = -50;
+    res z = isEven(p);
+    return 1;
+}

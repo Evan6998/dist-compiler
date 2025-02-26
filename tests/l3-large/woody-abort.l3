@@ -1,0 +1,10 @@
+//test abort
+
+int main () {
+    if (true) {
+        assert(false);
+    } else {
+        assert(false);
+    }
+    return 0;
+}

@@ -1,0 +1,17 @@
+//test div-by-zero
+int candy();
+
+bool love(int a) {
+    return a <3;
+}
+
+int main() {
+    int x = 1;
+    int i = 2;
+    while(x > 0) {
+        x *= i;
+        if (love(x)) 1/0; 
+        assert(love(x));
+    }
+    return 0;
+}

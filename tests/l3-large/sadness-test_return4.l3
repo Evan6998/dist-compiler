@@ -1,0 +1,17 @@
+//test return 4
+
+int one() {
+    return 1; 
+}
+
+int two() {
+    return one() + one();
+}
+
+int four() {
+    return two() + two(); 
+}
+
+int main () {
+    return four();
+}

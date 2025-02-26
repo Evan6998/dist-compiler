@@ -1,0 +1,19 @@
+//test return 15634206
+
+int gen_value(int i) {
+  return (i * 123 + 456) % 1000000;
+}
+
+int query_rec(int cmin, int cmax, int minb, int maxb, int MOD) {
+  if (cmin == cmax) {
+    return gen_value(cmin) % MOD;
+  }
+  int mid = (cmin + cmax) / 2;
+  return (query_rec(cmin, mid, minb, maxb, MOD) + query_rec(mid + 1, cmax, minb, maxb, MOD)) % MOD;
+}
+
+int main() {
+  // what is the sum, mod 998244353, of gen_value(i) for 123 <= i <= 456?
+  int ans = query_rec(0, 500, 123, 456, 998244353);
+  return ans;
+}

@@ -1,0 +1,12 @@
+//test return 12
+
+typedef int a;
+typedef a b;
+
+b foo(a x, b y){
+    return x + y;
+}
+
+a main(){
+    return foo(5, 7);
+}

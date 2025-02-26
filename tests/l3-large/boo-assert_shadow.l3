@@ -1,0 +1,11 @@
+//test abort
+
+int f(int x){
+    return x*x;
+}
+
+int main(){
+    bool f = false;
+    assert(f);
+    return 0;
+}

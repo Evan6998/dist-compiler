@@ -1,0 +1,14 @@
+//test error
+
+bool check_int(int i) {
+    if (i < 0) {
+        return 0;
+    }
+    while (i > 0) {
+        i--;
+    }
+}
+
+int main() {
+    return check_int(100);
+}

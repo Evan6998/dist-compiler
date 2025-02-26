@@ -1,0 +1,17 @@
+//test return 122
+
+int build_dam(int locking_in);
+
+int main() {
+    int z = 0;
+
+    while (z < 122) {
+        z = build_dam(z);
+    }
+
+    return z;
+}
+
+int build_dam(int x) {
+    return x + 1;
+}

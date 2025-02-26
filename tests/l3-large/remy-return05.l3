@@ -1,0 +1,13 @@
+//test return 1
+// Test function declaration is enough for a function to be called
+
+int stub();
+
+int main ()
+{
+  return stub();
+}
+
+int stub() {
+  return 1;
+}

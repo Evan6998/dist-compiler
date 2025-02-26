@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int f(int a, int b, int c){
+    int x = 3;
+    int y = a + b - c;
+    return x / y;
+}
+
+int main(){
+    int res = f(1, 2, 3);
+    return 7 | res;
+}

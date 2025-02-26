@@ -1,0 +1,17 @@
+//test typecheck
+//Awesome program that's formatted correctly and raises no particular error!
+
+int powerFunct (int base, int exp);
+
+int powerFunct (int base, int exp) {
+    if (exp == 0) {
+        return 1;
+    } else {
+        return base * powerFunct(base, exp - 1);
+    }
+}
+
+int main () {
+    int retVal = powerFunct(50, 100);
+    return retVal;
+}

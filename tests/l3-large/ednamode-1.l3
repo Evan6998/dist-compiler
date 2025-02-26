@@ -1,0 +1,17 @@
+//test div-by-zero
+
+int loopy() {
+    while(true) {}
+    return 0;
+}
+
+int funcy(int x, int z) {
+    if (true) {
+        return 0;
+    }
+    return 1;
+}
+
+int main() {
+    return funcy(1/0, loopy());
+}

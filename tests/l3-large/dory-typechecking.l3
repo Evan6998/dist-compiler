@@ -1,0 +1,15 @@
+//test typecheck 
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+typedef int new_type; 
+
+int main() {
+    new_type x = 1; 
+    return sum(0, 10); 
+}

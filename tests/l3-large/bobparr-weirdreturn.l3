@@ -1,0 +1,16 @@
+//test return -2113328998
+
+int f() {
+  int ret = 0x209289a;
+  for (int i = 0; i < 100000; i++) {
+    int retp = ret << 1;
+    ret ^= retp;
+    ret = ~ret;
+  }
+  return ret;
+}
+
+int main() {
+  int f = f();
+  return f;
+}

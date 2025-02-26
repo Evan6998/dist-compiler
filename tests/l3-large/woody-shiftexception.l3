@@ -1,0 +1,10 @@
+//test div-by-zero
+
+int shift(int x) {
+  return 4 << (x * 2);
+}
+
+int main () {
+  int x = 19;
+  return shift(x);
+}

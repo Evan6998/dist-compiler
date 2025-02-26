@@ -1,0 +1,9 @@
+//test error
+
+void void_func() {
+    return 2;
+}
+
+int main () {
+    return void_func();
+}

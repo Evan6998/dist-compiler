@@ -1,0 +1,9 @@
+//test return 100
+//A test of using 15411-l3.h0
+
+int main(){
+    int x= 100;
+    print_int(x);   //external function
+    return x;
+}
+

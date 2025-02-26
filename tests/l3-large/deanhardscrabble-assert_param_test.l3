@@ -1,0 +1,7 @@
+//test div-by-zero
+
+int main (){
+    int x = 12;
+    assert((x/(x-12)) >= 24);
+    return 0;
+}

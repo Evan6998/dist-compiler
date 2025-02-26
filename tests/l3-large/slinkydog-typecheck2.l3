@@ -1,0 +1,9 @@
+//test typecheck
+//simple product function
+
+int main() {
+    int product1 = product(1,2);
+    assert(product1 == 2);
+
+    return 0;
+}

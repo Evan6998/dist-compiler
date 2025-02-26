@@ -1,0 +1,13 @@
+//test error
+
+int foo_int(int a) {
+  return a + 10;
+}
+
+bool foo_bool(bool a) {
+  return false && a;
+}
+
+int main () {
+  return foo_int(10) + foo_bool(true); // Typecheck error here
+}

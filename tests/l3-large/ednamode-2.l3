@@ -1,0 +1,14 @@
+//test abort
+
+typedef bool maybe; 
+
+maybe bad_bool(maybe not_bad) {
+    for (int i = 0; i < 10; i++)
+        not_bad = !not_bad;
+    return not_bad;
+}
+
+int main () {
+    assert(bad_bool(false));
+    return 543212345;
+}

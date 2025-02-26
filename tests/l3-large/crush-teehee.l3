@@ -1,0 +1,19 @@
+//test return 74
+
+typedef bool x;
+typedef x y;
+typedef y z;
+
+y return_true() {
+    return true;
+}
+
+z return_false() {
+    return false;
+}
+
+int main() {
+    assert(return_true() != return_false());
+    return 74;
+}
+

@@ -1,0 +1,11 @@
+//test div-by-zero
+
+int zeroth_fib() {
+  return 0;
+}
+
+int main() {
+  int numer = 5;
+  int denom = zeroth_fib();
+  return numer / denom;
+}

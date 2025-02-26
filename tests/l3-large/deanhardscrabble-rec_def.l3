@@ -1,0 +1,11 @@
+//test error
+
+
+typedef int type_1;
+typedef type_1 type_2;
+typedef type_2 type_3;
+typedef type_3 type_1;
+
+int main (){
+    return 0;
+}

@@ -1,0 +1,61 @@
+//test return 1098065
+
+fpt max(fpt x, fpt y) {
+    if (fless(x, y))
+        return y;
+    else
+        return x;
+}
+
+int dragon(fpt x) {
+    assert(x == 0 || fless(0, x) && fless(x, itof(1)));
+
+    fpt HALF = fdiv(itof(1), itof(2));
+    fpt delta = max(fmul(HALF, fsub(x + 1, x)), 1);
+    int res = 0;
+
+    while (true) {
+        x = fmul(x, itof(10));
+        delta = fmul(delta, itof(10));
+        int digit = ftoi(x);
+        res = 10 * res + digit;
+        x = fsub(x, itof(digit));
+
+        if (fless(HALF, x) && fless(itof(1), fadd(x, delta))) {
+            for (int pow = 1; true; pow *= 10) {
+                int d = res % (10 * pow) / pow;
+                if (d < 9)
+                    return res + pow;
+            }
+        }
+
+        if (fless(x, delta))
+            return res;
+    }
+
+    assert(false);
+    return -1;
+}
+
+fpt frac(int x, int y) {
+    return fdiv(itof(x), itof(y));
+}
+
+int main() {
+    int f1 = dragon(frac(1, 2));
+    assert(f1 == 5); // 0.5
+
+    int f2 = dragon(frac(1, 6));
+    assert(f2 == 16666667); // 0.16666667
+
+    int f3 = dragon(frac(1, 13));
+    assert(f3 == 7692308); // 0.07692308
+
+    int f4 = dragon(0x3f13c468);
+    assert(f4 == 5772157); // 0.5772157
+
+    int f5 = dragon(0x39069c21);
+    assert(f5 == 12837398); // 0.00012837398
+
+    return f1 ^ f2 ^ f3 ^ f4 ^ f5;
+}

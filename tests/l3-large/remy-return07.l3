@@ -1,0 +1,17 @@
+//test return 1
+// basic self recursion
+
+int divTwo(int x);
+
+int main ()
+{
+    return divTwo(1024);
+}
+
+int divTwo(int y) { // Don't fail on having diff param names
+  if (y == 1) {
+    return y;
+  }
+  y /= 2;
+  return divTwo(y);
+}

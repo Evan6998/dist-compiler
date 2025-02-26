@@ -1,0 +1,8 @@
+//test return 55
+int foo (int first, int second, int third, int fourth, int fifth, int sixth, int seventh, int eighth, int ninth, int tenth) {
+    return first + second + third + fourth + fifth + sixth + seventh + eighth + ninth + tenth;
+}
+
+int main () {
+    return foo (1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
+}

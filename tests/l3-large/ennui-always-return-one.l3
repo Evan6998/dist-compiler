@@ -1,0 +1,19 @@
+//test div-by-zero
+
+int always_return_one(int x, int y) {
+    // always returns 1.
+    x / y;
+    return 1;
+}
+
+int rec(int z) {
+    if (z == 0) return 1;
+    if (z == -1) return 2;
+    // always returns 1.
+    return rec(z - always_return_one(z, z-1)) + rec(z - always_return_one(z, z-1));
+}
+
+int main() {
+    // always returns 1.
+    return rec(12);
+}

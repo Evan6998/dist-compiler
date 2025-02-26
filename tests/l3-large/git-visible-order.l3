@@ -1,0 +1,12 @@
+//test error
+// Ordering matters, make sure this test case fails
+
+int main() {
+    int x = f(0);
+}
+
+ptr f(int x) {
+    return 1 << x;
+}
+
+typedef int ptr;

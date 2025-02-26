@@ -1,0 +1,14 @@
+//test return 1337
+// computes a very interesting thing
+
+int lolilol(int i) {
+    while (i > 0) {
+        int a = 10 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1 / 1;
+        i--;
+    }
+    return i;
+}
+
+int main() {
+    return -lolilol(-1337);
+}

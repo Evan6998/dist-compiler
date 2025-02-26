@@ -1,0 +1,29 @@
+//test return 0
+
+int fact_skip (int n, bool skip);
+int fact_skip_helper (int n, int skip, int acc);
+
+int fact_skip (int n, bool skip) {
+    return fact_skip_helper(n, skip ? 1 : 0, 1);
+}
+
+int fact_skip_helper (int n, int skip, int acc) {
+    assert(n >= 0);
+    if (n == 0) return acc;
+    if (skip > 0) return fact_skip_helper(n - 1, skip - 1, acc * n);
+    return fact_skip_helper(n - 1, skip, acc * n);
+}
+
+
+
+int main () {
+    int x = fact_skip(6, true);
+    assert(x == 720);
+    int y = fact_skip(12, false);
+    assert(y == 479001600);
+    for (int i = 1; i < 10; i++) {
+        assert(fact_skip(i, true) == fact_skip(i, false));
+    }
+    return 0;
+
+}

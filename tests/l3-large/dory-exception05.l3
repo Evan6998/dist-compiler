@@ -1,0 +1,24 @@
+//test div-by-zero
+// Test Shift quantity out of range
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() {
+    int a;
+    int b;
+    a = 10;
+    b = 0;
+    while (b<100) {
+        b ++;
+    }
+    assert(true);
+    a = a << b;
+    int q = sum(0, 10);
+
+    return a;
+}

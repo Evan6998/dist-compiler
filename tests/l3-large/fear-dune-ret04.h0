@@ -1,0 +1,6 @@
+// dune books ranked:
+// Dune - God Emperor - Heretics - Children - Messiah - Chapterhouse
+
+typedef int spice;
+
+spice paul_atr(int gurney, int leto);

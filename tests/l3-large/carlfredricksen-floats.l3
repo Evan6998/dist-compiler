@@ -1,0 +1,13 @@
+//test compile
+
+int main() {
+	fpt zero = ftoi(0); 
+	int two  = ftoi(2);
+	fpt ftoi = ftoi(5); // returns 5.0, ftoi() can't be called anymore
+	
+	while (fless(zero, ftoi)) {
+		ftoi = fdiv(ftoi, two);  
+	}
+	
+	return 0;
+}

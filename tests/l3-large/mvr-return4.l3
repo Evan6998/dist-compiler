@@ -1,0 +1,12 @@
+//test return 10
+
+int lshifts(int a, int b, int c, int d) {
+    a >>= b;
+    c >>=d;
+    a <<=c;
+    return a;
+}
+
+int main() {
+    return (lshifts(4,1,4,1) + 2);
+}

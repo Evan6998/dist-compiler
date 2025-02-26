@@ -1,0 +1,9 @@
+//test error 
+//no recursive funcs
+
+int main() {
+    int oops() {
+        return 1;
+    }
+    return 1;
+}

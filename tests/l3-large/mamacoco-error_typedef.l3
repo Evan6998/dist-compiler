@@ -1,0 +1,11 @@
+//test error
+
+typedef int my_int;
+
+bool test (int my_int) {
+    return true;
+}
+
+int main() {
+    return 0;
+}

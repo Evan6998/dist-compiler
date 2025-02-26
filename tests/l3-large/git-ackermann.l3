@@ -1,0 +1,17 @@
+//test return 16381
+// Tests many recursive calls with many stack frames
+
+int ackermann(int m, int n) {
+    if (m == 0) {
+        return n + 1;
+    } else if (m > 0 && n == 0) {
+        return ackermann(m - 1, 1);
+    } else if (m > 0 && n > 0) {
+        return ackermann(m - 1, ackermann(m, n - 1));
+    }
+    return -1;
+}
+
+int main() {
+    return ackermann(3, 11);
+}

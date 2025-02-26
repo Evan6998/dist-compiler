@@ -1,0 +1,24 @@
+//test div-by-zero
+
+int func0 () {
+    return 25;
+}
+
+bool func1 (int i) {
+    if (i == 7) return true;
+    return false;
+}
+
+int main() {
+    for (int i = 0; i < 10; i++) {
+        if (i > 5) {
+            if (func1(i)) {
+                return i / 0;
+            }
+        }
+        else {
+            func0();
+        }
+    }
+    return 25;
+}

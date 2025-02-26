@@ -1,0 +1,19 @@
+//test compile 
+
+int hello (int a);
+
+typedef int cat;
+
+int main () {
+    cat x = 10;
+
+    int y = hello(x);
+
+    return y;
+}
+
+int hello (int b);
+
+int hello (int b){
+    return 2 * b;
+}

@@ -1,0 +1,19 @@
+//test error
+// Should fail parsing, due to void
+
+int one();
+int zero();
+
+int main ()
+{
+  void zero = zero(); // Can't use void outside of ret typ
+  return one()/one();
+}
+
+int one() {
+  return 1;
+}
+
+int zero() {
+  return 0;
+}

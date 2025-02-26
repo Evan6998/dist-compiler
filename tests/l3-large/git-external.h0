@@ -1,0 +1,5 @@
+typedef int pid_t;
+
+pid_t fork();
+
+int kill(pid_t pid, int signum);

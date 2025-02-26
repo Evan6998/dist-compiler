@@ -1,0 +1,14 @@
+//test return 1337
+// ho ho ho
+
+int hohoho(int i) {
+    assert(i == 0 ? false : true);
+    return i;
+}
+
+int main() {
+    while (true) {
+      return hohoho(1337);
+    }
+    return 0;
+}

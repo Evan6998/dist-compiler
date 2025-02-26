@@ -1,0 +1,22 @@
+//test return 0
+/* Simple function call to sum up numbers */
+
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main () {
+  int n;
+  int x;
+  int y;
+  assert(true);
+  n = 10000;
+  x = sum(1,n);
+  y = n*(n+1)/2;
+  int q = sum(0, 10);
+  return x-y;
+}

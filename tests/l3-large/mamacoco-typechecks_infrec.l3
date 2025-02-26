@@ -1,0 +1,9 @@
+//test typecheck
+
+int dont_run_me(int n) {
+    return dont_run_me(n + 1);
+}
+
+int main() {
+    return dont_run_me(3);
+}

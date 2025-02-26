@@ -1,0 +1,9 @@
+//test error
+
+int foo (int i, int j, int k);
+
+int foo (int i, int i, int i);
+
+int main () {
+    return 0;
+}

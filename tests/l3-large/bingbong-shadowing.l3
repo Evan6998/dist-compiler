@@ -1,0 +1,18 @@
+//test return 0
+
+typedef int my_int;
+
+int f(int x, bool y);
+
+
+typedef bool my_bool;
+
+int f(my_int y, my_bool z);
+
+typedef my_int my_my_int;
+
+my_my_int f(my_int x, bool z);
+
+int main() {
+  return 0;
+}

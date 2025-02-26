@@ -1,0 +1,31 @@
+//test return 98
+typedef int I;
+typedef I J;
+typedef J K;
+typedef K L;
+typedef L M;
+typedef M N;
+typedef N O;  
+
+O unknown1(O x);
+O unknown2(O x);
+
+O unknown1(O x) {
+  if (x <= 0) return 1;
+  int temp = unknown2(x - 1);
+  return temp + unknown1(x - 2);
+}
+
+O unknown2(O x) {
+  if (x <= 0) return 2;
+  return unknown1(x - 1) * 3;
+}
+
+int main() {
+  O result = 0;
+  for (O i = 0; i < 5; i = i + 1) {
+    result = result + unknown1(i) + unknown2(i);
+  }
+  return result;
+}
+

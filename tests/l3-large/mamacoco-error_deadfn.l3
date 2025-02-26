@@ -1,0 +1,8 @@
+//test error
+
+int f(bool b);
+
+int main() {
+    return 0;
+    assert(3 == f(true));
+}

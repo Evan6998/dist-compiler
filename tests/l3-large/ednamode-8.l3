@@ -1,0 +1,12 @@
+//test abort
+
+bool recurse(int n) {
+    assert(n >= 0);
+    // OH NO NO BASE CASE :(
+
+    return recurse(n-1);
+}
+
+int main() {
+    return recurse(100) ? 10 : 12;
+}

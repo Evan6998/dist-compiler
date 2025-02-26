@@ -1,0 +1,21 @@
+//test typecheck
+
+bool outdated(version v) {
+  if (v < 15)
+    return true;
+  else
+    return false;
+}
+
+version latest_version() {
+  for (version i = 0; i < 50; i++) {
+    if (!outdated(i))
+      return i;
+  }
+  assert(false);
+  return 50;
+}
+
+int main () {
+  return latest_version();
+}

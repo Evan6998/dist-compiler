@@ -1,0 +1,11 @@
+//test error
+// Error bc of the illegal header file
+
+int rand_fn (int x, bool y, int z) {
+	return (y) ? x : z; 
+}
+
+
+int main () {
+	return rand_fn (5+1, false==false, 60 + 8);
+}

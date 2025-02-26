@@ -1,0 +1,12 @@
+//test error
+
+int f() {
+  return 0;
+}
+
+int main() {
+  int f;
+  f = f();
+
+  return f;
+}

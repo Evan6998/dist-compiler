@@ -1,0 +1,12 @@
+//test abort
+
+fpt point(int x) {
+    return fdiv(itof(x), itof(10));
+}
+
+int main() {
+    fpt x = fadd(fadd(point(3), point(2)), point(2));
+    fpt y = fadd(point(3), fadd(point(2), point(2)));
+    assert(x == y);
+    return x;
+}

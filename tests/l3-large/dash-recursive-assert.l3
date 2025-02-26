@@ -1,0 +1,47 @@
+//test abort
+
+int foo (int x);
+
+int bar (int x) {
+    if (x % 2 == 1) {
+        int y = x - 1;
+        return foo(y); 
+    } else {
+        return foo(x-1);
+    }
+}
+
+int foo (int x) {
+    if (x < 0) {
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x < 0);
+        assert(x > 0);
+        return 0;
+    } 
+    return bar(x);
+}
+
+int main() {
+    return foo(1000);
+}

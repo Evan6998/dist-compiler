@@ -1,0 +1,7 @@
+//test typecheck
+
+int main() {
+    int res = headerfunction(1,2,3);
+
+    return res;
+}

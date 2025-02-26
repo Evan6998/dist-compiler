@@ -1,0 +1,12 @@
+//test return 1
+//test not overflow
+
+
+bool isEven(int x) {
+    if(x==100000) return true;
+    return !isEven(x+1);
+}
+
+int main() {
+    return isEven(0)?1:0;
+}

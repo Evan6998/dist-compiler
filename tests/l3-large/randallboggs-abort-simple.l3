@@ -1,0 +1,15 @@
+//test abort
+//Function that aborts when n is negative (or zero)
+
+int quartekFunct (int n) {
+    assert(n > 0);
+    int square = n * n;
+    int cube = n * n * n;
+    int quartek = n * n * n * n;
+    return quartek;
+}
+
+int main () {
+    int fres = quartekFunct(-8);
+    return fres;
+}

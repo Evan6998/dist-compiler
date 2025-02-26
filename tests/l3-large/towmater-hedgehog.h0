@@ -1,0 +1,1 @@
+int num_spines(int hedgehog_id);

@@ -1,0 +1,27 @@
+//test return 0
+
+bool even_huh(int n);
+
+bool odd_huh(int n) {
+    if (n == 0) {
+        return false;
+    } else {
+        return !even_huh(n - 1);
+    }
+}
+
+bool even_huh(int n) {
+    if (n == 0) {
+        return true;
+    } else {
+        return !odd_huh(n - 1);
+    }
+}
+
+int main() {
+    if (even_huh(10)) {
+        return 0;
+    } else {
+        return 1;
+    }
+}

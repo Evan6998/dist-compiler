@@ -1,0 +1,26 @@
+//test return 0
+//credit https://en.wikipedia.org/wiki/Hofstadter_sequence
+
+int hofstaderFemale(int n);
+int hofstaderMale(int n);
+
+int hofstaderFemale(int n) {
+  if (n < 0) return -1;
+  else
+    return (n == 0) ? 1 : n - hofstaderMale(hofstaderFemale(n - 1));
+}
+
+int hofstaderMale(int n) {
+  if (n < 0) return -1;
+  else 
+    return (n == 0) ? 0 : n - hofstaderFemale(hofstaderMale(n - 1));
+}
+
+int main() {
+  int i;
+  for (i = 0; i < 20; i++)
+    print_int(hofstaderFemale(i));
+  for (i = 0; i < 20; i++)
+    print_int(hofstaderMale(i));
+  return 0;
+}

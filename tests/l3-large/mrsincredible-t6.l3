@@ -1,0 +1,17 @@
+//test compile
+
+int other_func(int x, int y, int z) {
+    return x + y + z / z * z * x;
+}
+
+int main() {
+    int x = 0;
+    int y = 0;
+    int z = 0;
+
+    int a;
+    return 0;
+    a = other_func(x, y, z);
+    int b;
+    z = a;
+}

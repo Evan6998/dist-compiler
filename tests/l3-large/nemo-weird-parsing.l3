@@ -1,0 +1,16 @@
+//test error
+
+typedef void my_void;
+
+my_void fn(){
+
+    return;
+    int x = 0;
+}
+
+int main(){
+    fn();
+    return 0;
+}
+
+

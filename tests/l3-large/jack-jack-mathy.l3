@@ -1,0 +1,13 @@
+//test return 0
+
+typedef int dog;
+
+int jee(int a,int b,int c,int d,int e,int f){
+    return a+b+c+d+e+f;
+}
+
+int main(){
+    dog cat = 0;
+    int monday = jee(1,1,1,1,1,1);
+    return cat;
+}

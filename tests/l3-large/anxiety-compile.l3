@@ -1,0 +1,16 @@
+//test compile
+// stack overflow
+void isOdd(int x);
+
+void isEven(int x) {
+     isOdd(x+1);
+}
+
+void isOdd (int x){
+     isEven(x+1);
+}
+
+int main() {
+    isEven(0);
+    return 0xDEADBEEF;
+}

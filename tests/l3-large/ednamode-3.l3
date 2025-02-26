@@ -1,0 +1,16 @@
+//test error
+
+
+typedef bool to;
+typedef bool or_not;
+
+// int f = f();
+
+bool b() {
+    return false;
+}
+
+int main () {
+    to b;
+    or_not to = b();
+}

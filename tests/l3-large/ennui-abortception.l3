@@ -1,0 +1,18 @@
+//test abort
+
+int quit() {
+	return 0;
+}
+
+bool exit(int a) {
+	 assert (
+	 false
+	 );
+	 return false;
+}
+
+int abort() { assert(exit(quit())); return 1; }
+
+int main() {
+	return abort();
+}

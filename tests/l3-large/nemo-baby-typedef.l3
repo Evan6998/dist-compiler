@@ -1,0 +1,24 @@
+//test return 27 
+typedef int A;
+typedef A B;
+typedef B C;
+typedef C D;
+typedef D E;  
+
+E f(E x);
+E g(E x);
+
+E f(E x) {
+  if (x <= 0) return 1;
+  return g(x - 1) + f(x - 2);
+}
+
+E g(E x) {
+  if (x <= 0) return 2;
+  return f(x - 1) * 2;
+}
+
+int main() {
+  return f(5);
+}
+

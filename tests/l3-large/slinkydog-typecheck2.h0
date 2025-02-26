@@ -1,0 +1,3 @@
+
+// Computes product of integers in interval [start, end]
+int product(int start,int end);

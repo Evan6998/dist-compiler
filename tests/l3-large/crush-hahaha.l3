@@ -1,0 +1,18 @@
+//test compile 
+
+void joker (int who);
+
+void batman(int b) {
+    print_int(b);
+    joker(b);
+}
+
+void joker(int j) {
+    print_int(j);
+    batman(j);
+}
+
+int main() {
+    batman(2009);
+    return 0;
+}

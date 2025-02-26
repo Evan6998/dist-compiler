@@ -1,0 +1,35 @@
+//test return 1064
+int baby(int total){
+  while (total < 1000) {
+    total = total * 2 + 1;
+    {
+      int mod = total % 7;
+      assert(mod >= 0);
+      total = total - mod;
+    }
+  }
+  return total;
+
+}
+
+int main() {
+  int i = 0;
+  int j = 0;
+  int k = 0;
+  int total = 0;
+  for (i = 0; i < 3; i = i + 1) {
+    for (j = 0; j < 3; j = j + 1) {
+      int inner = 0;
+      for (k = 0; k < 3; k = k + 1) {
+        inner = inner + (i * j + k);
+        {
+          int check = i + j + k;
+          assert(check >= i); 
+          inner = inner + check;
+        }
+      }
+      total = total + inner;
+    }
+  }
+  return baby(total);
+}

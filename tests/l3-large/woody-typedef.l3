@@ -1,0 +1,13 @@
+//test error
+
+t foo(t x) {
+    return x;
+}
+
+typedef int t;
+
+int main () {
+    t x = 0;
+    x = foo(x);
+    return 1;
+}

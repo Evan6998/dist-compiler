@@ -1,0 +1,8 @@
+//test error
+
+
+// Cannot compile because of lack of the definition of main()
+
+int f() {
+    return 42;
+}

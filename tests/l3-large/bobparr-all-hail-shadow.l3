@@ -1,0 +1,25 @@
+//test return 42
+
+int f(int f) {
+    return -f;
+}
+
+bool x(bool f, int x) {
+    if (x >= 0) {
+        return f;
+    }
+    return !f;
+}
+
+int main() {
+    int f = f(42);
+    if (x(false, f)) {
+        int x = -f;
+        return x;
+    }
+    else if (x(true, f)) {
+        int x = f;
+        return x;
+    }
+    return 0;
+}

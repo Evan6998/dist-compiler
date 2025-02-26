@@ -1,0 +1,12 @@
+//test compile
+
+typedef bool lame;
+typedef int lratio;
+
+int main() {
+    lame x = true;
+    assert(x);
+    lratio y = 1000;
+    int z = y * 2;
+    return z;
+}

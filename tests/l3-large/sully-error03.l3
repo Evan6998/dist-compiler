@@ -1,0 +1,9 @@
+//test error
+
+int f(int a, int b);
+
+int f();
+
+int main(){
+    return 42;
+}

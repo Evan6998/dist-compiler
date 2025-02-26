@@ -1,0 +1,11 @@
+//test return 0
+// when are you elaborating lshift?
+
+int helper(int depth){
+    if(depth==0) return 1;
+    return (helper(depth-1)) >> 1;
+}
+
+int main() {
+    return helper(200);
+}

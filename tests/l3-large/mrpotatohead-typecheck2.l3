@@ -1,0 +1,10 @@
+//test typecheck
+typedef int myint;
+
+myint square(myint x) {
+    return x * x;
+}
+
+int main() {
+    return square(3);
+}

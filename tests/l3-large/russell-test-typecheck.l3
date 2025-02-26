@@ -1,0 +1,9 @@
+//test typecheck
+
+int main() {
+    assert(BigTimeFunction(100) == 777);
+    assert(BigTimeFunction(300) == 888);
+    assert(BigTimeFunction(1000) == 999);
+
+    return  BigTimeFunction(100000);
+}

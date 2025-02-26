@@ -1,0 +1,66 @@
+//test return 103847561;
+
+typedef int a;
+typedef a b; 
+typedef b c;
+typedef c d; 
+typedef d e; 
+typedef e f;
+typedef f g;
+
+int anxiety(
+    int a1, bool a2, d a3, e a4, int a5, int a6, b a7, d a8, int a9, e a10,
+    a a11, int a12, int a13, d a14, g a15, a a16, int a17, e a18, int a19, int a20,
+    int a21, int a22, int a23, e a24, int a25, int a26, int a27, int a28, int a29, b a30,
+    a a31, b a32, e a33, d a34, g a35, int a36, int a37, g a38, int a39, int a40,
+    f a41, c a42, f a43, int a44, int a45, int a46, int a47, bool a48, int a49, int a50,
+    d a51, int a52, a a53, e a54, b a55, int a56, int a57, a a58, int a59, c a60,
+    int a61, int a62, d a63, f a64, c a65, b a66, int a67, int a68, d a69, f a70,
+    e a71, d a72, c a73, a a74, f a75, int a76, int a77, int a78, int a79, d a80,
+    int a81, bool a82, e a83, int a84, e a85, int a86, int a87, int a88, int a89, d a90,
+    a a91, int a92, b a93, int a94, d a95, int a96, int a97, int a98, int a99, c a100
+);
+
+int anxiety(
+    a a1, bool a2, d a3, e a4, int a5, int a6, b a7, d a8, int a9, e a10,
+    a a11, int a12, int a13, d a14, g a15, a a16, int a17, e a18, int a19, int a20,
+    int a21, int a22, int a23, e a24, int a25, int a26, int a27, int a28, int a29, b a30,
+    a a31, c a32, e a33, e a34, g a35, int a36, int a37, g a38, int a39, int a40,
+    f a41, c a42, f a43, int a44, int a45, int a46, int a47, bool a48, int a49, int a50,
+    d a51, int a52, a a53, e a54, b a55, int a56, int a57, a a58, int a59, c a60,
+    int a61, int a62, d a63, f a64, c a65, b a66, int a67, d a68, d a69, f a70,
+    e a71, d a72, c a73, a a74, f a75, int a76, int a77, int a78, int a79, d a80,
+    int a81, bool a82, e a83, int a84, e a85, int a86, int a87, int a88, int a89, d a90,
+    a a91, int a92, f a93, int a94, d a95, int a96, int a97, int a98, int a99, c a100
+);
+
+int anxiety(
+    int a1, bool a2, d a3, e a4, int a5, int a6, b a7, d a8, int a9, e a10,
+
+    a a11, int a12, int a13, d a14, g a15, a a16, int a17, e a18, int a19, int a20,
+
+    int a21, int a22, int a23, e a24, int a25, int a26, int a27, int a28, int a29, b a30,
+
+    a a31, b a32, e a33, d a34, g a35, int a36, int a37, g a38, int a39, int a40,
+
+    f a41, c a42, f a43, int a44, int a45, int a46, int a47, bool a48, int a49, int a50,
+
+    d a51, int a52, a a53, e a54, b a55, int a56, int a57, a a58, int a59, c a60,
+    int a61, int a62, d a63, f a64, c a65, b a66, int a67, int a68, d a69, f a70,
+    e a71, d a72, c a73, a a74, f a75, int a76, int a77, int a78, int a79, d a80,
+    int a81, bool a82, e a83, int a84, e a85, int a86, int a87, int a88, int a89, d a90,
+    a a91, int a92, b a93, int a94, d a95, int a96, int a97, int a98, int a99, c a100
+){ return a100;}
+
+int main() {
+    return anxiety(103847561,  true,  0, 1, 103847561,  103847561,  1234556, 0, 103847561,  1,
+    1543213,  103847561,  103847561,  0, 0,  1543213,  103847561,  1, 103847561,  103847561, 
+    103847561,  103847561,  103847561,  1, 103847561,  103847561,  103847561,  103847561,  103847561,  1234556,
+    1543213,  1234556, 1, 0, 0,  103847561,  103847561,  0,  103847561,  103847561, 
+    0,  56431, 0,  103847561,  103847561,  103847561,  103847561,  false,  103847561,  103847561, 
+    0, 103847561,  1543213,  1, 1234556,87 , 103847561,  103847561,  1543213,  103847561,  56431,
+    103847561,  103847561,  0, 0,  56431, 1234556, 103847561,  103847561,  0, 1,
+    1, 0, 56431, 1543213,  0,  103847561,  103847561,  103847561,  103847561,  0,
+    false,  0,  1, 103847561,  1, 103847561,  103847561,  103847561,  103847561,  0,
+    1543213,  103847561,  1234556, 103847561,  0, 103847561,  103847561,  103847561,  103847561);
+}

@@ -1,0 +1,21 @@
+//test div-by-zero
+
+int foo()
+{
+    return 0;
+}
+
+int bar()
+{
+    return 1;
+}
+
+int foobar()
+{
+    return bar()/foo();
+}
+
+int main()
+{
+    return foobar();
+}

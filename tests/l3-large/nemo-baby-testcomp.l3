@@ -1,0 +1,25 @@
+//test compile
+typedef int A;
+typedef A B;
+typedef B C;
+typedef C D;
+typedef D E;
+typedef E F;  
+
+F rec1(F x);
+F rec2(F x);
+
+F rec1(F x) {
+  if (x < 2) return x;
+  return rec2(x - 1) + rec1(x - 2);
+}
+
+F rec2(F x) {
+  if (x < 2) return x;
+  return rec1(x - 1) * 2;
+}
+
+int main() {
+  return rec1(7);
+}
+

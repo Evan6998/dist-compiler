@@ -1,0 +1,12 @@
+//test abort
+
+int fact(int x) {
+    assert(x >= 0);
+    if (x == 0) { return 1; }
+    return x * fact(x-1);
+}
+
+int main() {
+    fact(-1);
+    return fact(5);
+}

@@ -1,0 +1,15 @@
+//test return 6;
+
+typedef int year;
+typedef year age;
+
+age add(int a, int b, int c);
+
+int main() {
+  int x = 3;
+  return add(1, 2, x);
+}
+
+int add(int a, age b, year c) {
+	return a + b + c;
+}

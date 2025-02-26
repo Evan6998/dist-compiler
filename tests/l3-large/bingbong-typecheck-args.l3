@@ -1,0 +1,10 @@
+//test typecheck 
+
+int foo (int a, bool b, int c, int d, int e, int f, int g, bool h, int i, int j) {
+    return a + c + d + e + f + g + i + j;
+}
+
+int main () {
+    int x = foo(1, true, 3, 4, 5, 6, 7, false, 9, 10);
+    return 0;
+}

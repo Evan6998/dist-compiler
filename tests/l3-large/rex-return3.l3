@@ -1,0 +1,23 @@
+//test return 0;
+
+bool is_odd(int n);
+
+bool is_even(int n) {
+    if (n == 0) return true;
+    assert(n >= 0);
+    return is_odd(n-1);
+}
+
+bool is_odd(int n) {
+    if (n == 1) return true;
+    assert(n >= 1);
+    return is_even(n-1);
+}
+
+int main() {
+    if (is_even(42)) {
+        return 0;
+    } else {
+        return 1;
+    }
+}

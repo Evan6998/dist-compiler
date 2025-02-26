@@ -1,0 +1,12 @@
+//test error
+
+void foo() {
+    return;
+}
+
+int main() {
+    if (foo() == foo()) {
+        return 100;
+    }
+    return 0x100;
+}

@@ -1,0 +1,13 @@
+//test typecheck 
+
+bool is_even(nat n) {
+    return (n % 2 == 0);
+}
+
+int main() {
+    for(nat i = 0; i <= 10; i += 2) {
+        assert(is_even(i));
+    }
+
+    return 0;
+}

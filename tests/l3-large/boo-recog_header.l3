@@ -1,0 +1,7 @@
+//test typecheck
+
+int main() {
+    int res = foo(1, 2);
+    foo2(res);
+    return res;
+}

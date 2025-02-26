@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int helper(int a, int b, int c) {
+	for (int i = 0; c < 5; c++) {}
+	b = 0;
+	return a / b; 
+}
+
+int main() {
+	return helper(1, 2, 3);
+}
+
