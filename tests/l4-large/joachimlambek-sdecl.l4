@@ -1,0 +1,10 @@
+//test typecheck
+
+struct s;
+
+int main() {
+    struct s* x = alloc(struct s);
+    return x->x;
+}
+
+struct s;

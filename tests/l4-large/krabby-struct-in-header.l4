@@ -1,0 +1,9 @@
+//test typecheck
+
+typedef struct point pt;
+
+int main() {
+    pt* p = alloc(pt);
+    p->x = 5;
+    return (*p).x;
+}
