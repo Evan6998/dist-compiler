@@ -1,0 +1,7 @@
+//test return 7
+int main() {
+    int* p = alloc(int);
+    *p = 5;
+    *p += 2;
+    return *p;
+}

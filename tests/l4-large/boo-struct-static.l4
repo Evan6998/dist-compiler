@@ -1,0 +1,18 @@
+//test error
+
+struct a {
+    int x;
+    int y;
+    int z;
+};
+
+struct defed {
+    int x;
+    int y;
+    struct a a;
+}
+
+int main() {
+    struct undef* x = alloc(struct undef); // not defined
+    return 0;
+}

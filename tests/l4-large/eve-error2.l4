@@ -1,0 +1,11 @@
+//test error
+
+struct A {
+   int c;
+   int d;
+};
+
+int main() {
+    struct A* whoa = alloc(struct A);
+    return(where_at(whoa->c));
+}

@@ -1,0 +1,14 @@
+//test return 1
+
+struct linked_list {
+    int val;
+    struct linked_list* next;
+};
+
+int main() {
+    struct linked_list* l;
+    l = alloc(struct linked_list);
+    l->val = 1;
+    l->next = NULL;
+    return (*l).val;
+}

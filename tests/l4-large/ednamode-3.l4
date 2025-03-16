@@ -1,0 +1,11 @@
+//test memerror
+
+bool* get_null() {
+    return NULL;
+}
+
+int main() {
+    bool* b = NULL;
+    *get_null();
+    return 0;
+}

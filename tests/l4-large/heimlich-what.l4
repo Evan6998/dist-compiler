@@ -1,0 +1,33 @@
+//test return 112022
+
+// Group heimlich from compilers fall 2038
+// 1) What
+
+int next_collatz(int n) {
+    if (n % 2 == 0) {
+        return n / 2;
+    } else {
+        return 3 * n + 1;
+    }
+}
+
+int main() {
+    int x = 0;
+    
+    int a = 4196;
+    int b = 27;
+
+    for (int n = 1; n <= a*b; n++) {
+        int value = n;
+        int i = 0;
+
+        while (value != 1) {
+            value = next_collatz(value);
+            i++;
+        }
+        
+        if (i > b) x += 1;
+    }
+
+    return x;
+}

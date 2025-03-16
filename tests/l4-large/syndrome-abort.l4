@@ -1,0 +1,14 @@
+//test abort
+
+struct int_pair {
+  int a;
+  int b;
+};
+
+int main() {
+  struct int_pair* p = alloc(struct int_pair);
+  int c = p->a;
+  int d = (*p).b;
+  assert(c == 10);
+  return 0;
+}

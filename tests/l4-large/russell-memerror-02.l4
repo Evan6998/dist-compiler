@@ -1,0 +1,16 @@
+//test memerror
+struct not_safe{
+	int* x;
+};
+
+typedef struct not_safe* Ns;
+
+int main(){
+	Ns notSafe =alloc(struct not_safe);
+
+    if (1 == 1) {
+        return *(notSafe->x);
+    }
+
+	return 1;
+}

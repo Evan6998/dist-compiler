@@ -1,0 +1,15 @@
+//test return 1
+
+struct remy {
+    int res0;
+    int res1;
+};
+
+int main()
+{
+    struct remy* myremy;
+    myremy = alloc(struct remy);
+    myremy->res0 = 0;
+    myremy->res1 = 1;
+    return myremy->res1;
+}

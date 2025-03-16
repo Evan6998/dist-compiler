@@ -1,0 +1,15 @@
+//test compile
+// struct with pointer
+
+struct remy {
+    int age;
+    bool is_student;
+};
+
+int main() {
+    struct remy *r = alloc(struct remy);
+    r->age = 25;
+    r->is_student = true;
+
+    return r->age;
+}

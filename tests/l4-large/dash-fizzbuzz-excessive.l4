@@ -1,0 +1,57 @@
+//test return 733334
+
+struct wee {
+    int d0;
+    int d1;
+    int d2;
+    int d3;
+    int d4;
+    int d5;
+    int d6;
+    int d7;
+    bool d8;
+    bool d9;
+    bool d10;
+    bool d11;
+    bool d12;
+    int* d13;
+    int* d14;
+    bool* d15;
+};
+
+typedef struct wee weee;
+
+int idx(weee[] b, int i) {
+    if (*(b[i].d15)) assert(false);
+    *(b[i].d15) = true;
+    return i;
+}
+
+void fizzbuzz(weee[] b, int n)
+{
+    for (int i = 0; i < n; i++) {
+        b[i].d15 = alloc(bool);
+        if (i % 3 == 0 && i % 5 == 0) 
+            b[idx(b,i)].d6 = 3;
+        else if (i % 5 == 0)
+            b[idx(b,i)].d6 = 2;
+        else if (i % 3 == 0)
+            b[idx(b,i)].d6 = 1;
+        else b[idx(b,i)].d6 = 0;
+    }
+}
+
+void sum(weee* res, weee[] b, int n){
+    for(int i = 0; i < n; i++){
+        res->d7 += b[i].d6;
+    }
+}
+
+int main() {
+    int n = 1000000;
+    weee[] b = alloc_array(weee, n);
+    fizzbuzz(b, n);
+    weee *res = alloc(weee);
+    sum(res, b, n);
+    return res->d7;
+}

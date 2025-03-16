@@ -1,0 +1,11 @@
+//test error
+// ambiguous grammar
+
+int* f() {
+    return alloc(int);
+}
+
+int main () {
+    *f()++;
+    return 0;
+}

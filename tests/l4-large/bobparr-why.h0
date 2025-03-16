@@ -1,0 +1,3 @@
+struct what {
+    struct how* a;
+};

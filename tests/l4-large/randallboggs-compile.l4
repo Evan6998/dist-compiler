@@ -1,0 +1,32 @@
+//test compile
+//Normal program that works (not much to say I hope you're having a great day :)
+
+struct house {
+    bool forsale;
+    int price;
+    int area;
+};
+
+bool isHouseForSale(struct house *inphouse) {
+    return inphouse->forsale;
+}
+
+int housePrice(struct house *inphouse) {
+    return inphouse->price;
+}
+
+int houseArea(struct house *inphouse) {
+    return inphouse->area;
+}
+
+int main() {
+    struct house *houseOne = alloc(struct house);
+    struct house *houseTwo = alloc(struct house);
+    houseOne->price = 50;
+    houseTwo->price = 100;
+    if (housePrice(houseTwo) < housePrice(houseOne)) {
+        return housePrice(houseTwo);
+    } else {
+        return housePrice(houseOne);
+    }
+}

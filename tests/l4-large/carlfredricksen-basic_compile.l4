@@ -1,0 +1,26 @@
+//test compile
+
+struct a {
+    int x;
+    bool y;
+    int* ptr;
+};
+
+typedef struct a a_t;
+
+int main() {
+    a_t*[] arr = alloc_array(a_t*, 10);
+    int* sum = alloc(int);
+    for(int i = 0; i < 10; i++) {
+        arr[i] = alloc(a_t);
+        arr[i]->x = i + 100;
+        if(i%2 == 0) {
+            arr[i]->y = false;
+        } else {
+            arr[i]->y = true;
+        }
+        arr[i]->ptr = NULL;
+        *sum += arr[i]->x;
+    }
+    return *sum;
+}

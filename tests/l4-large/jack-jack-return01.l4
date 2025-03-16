@@ -1,0 +1,15 @@
+//test return 5
+
+int main()
+{
+    int* x;
+    int* y;
+
+    x = alloc(int);
+    y = alloc(int);
+
+    *x = 1;
+    *y = 4;
+
+    return *x + *y; 
+}

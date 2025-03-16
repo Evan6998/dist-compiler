@@ -1,0 +1,10 @@
+//test abort
+
+int main() {
+    int len = 42;
+    int[] A = alloc_array(int, len);
+    for (int i = 0; i < len; i++) {
+        assert(A[i] == 1);
+    }
+    return 0;
+}

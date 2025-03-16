@@ -1,0 +1,14 @@
+//test memerror
+
+struct remy {
+    int loves;
+    int[] you;
+};
+
+int main()
+{
+    struct remy* myremy;
+    myremy = alloc(struct remy);
+    myremy->you = alloc_array(int, 5);
+    return myremy->you[10]; // out-of-bounds
+}

@@ -1,0 +1,16 @@
+//test return 256
+
+int pow(int base, int n) {
+    int [] powers = alloc_array(int, n+1);
+    powers[0] = 1;
+
+    for (int i = 1; i <= n; i++) {
+        powers[i] = powers[i-1] * base;
+    }
+
+    return powers[n];
+} 
+
+int main() {
+    return pow(2, 8);
+}

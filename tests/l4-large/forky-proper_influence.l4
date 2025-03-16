@@ -1,0 +1,41 @@
+//test typecheck
+
+struct a; 
+typedef struct a b; 
+typedef struct a c;
+
+
+typedef int int1;
+typedef int1 int2;
+typedef int1 int3;
+typedef int2 int4;
+typedef int3 int5;
+typedef int5 int6;
+typedef int6 int7;
+
+struct a* function1();
+b* function2();
+
+c* function3(struct hypothetical* w, int x1, b* x2) {
+    alloc(int4);
+    
+    return function3(
+        w,
+        x1 + *(alloc(int)),
+        function3(
+            w,
+            x1 + *(true ? NULL : alloc(int)), 
+            function3(
+                w, 
+                x1 +  **********(true ? NULL : alloc(int4*********)), 
+                function2())));
+}
+
+b* function2() {
+    struct hypothetical **k = NULL;
+    return function3(*k, *******************************alloc(int6******************************), function2());
+}
+
+int main () {
+    return 1;
+}

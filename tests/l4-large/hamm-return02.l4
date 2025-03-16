@@ -1,0 +1,16 @@
+//test return 30
+
+struct Animal {
+  int age;
+};
+
+typedef struct Animal Person;
+
+int main() {
+    Person *person1;
+    person1 = alloc(Person);
+
+    person1->age = 30;
+
+    return person1->age;
+}

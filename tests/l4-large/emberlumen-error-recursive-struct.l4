@@ -1,0 +1,15 @@
+//test error
+
+struct mys;
+
+typedef struct mys lololol;
+
+struct mys {
+  int a;
+  lololol s;  // Recursive definition is not allowed!
+};
+
+int main () {
+  struct mys t;   // Also not allowed on stack
+  return t.s.a;
+}

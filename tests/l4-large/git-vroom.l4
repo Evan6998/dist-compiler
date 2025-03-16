@@ -1,0 +1,14 @@
+//test memerror
+
+void vroom(int* this) {
+    *this;
+}
+
+int main() {
+    int* wo = NULL;
+    int* hen = NULL;
+    int* xihuan = NULL;
+    int* che = NULL;
+    vroom(wo == hen ? xihuan : che);
+    return 0;
+}

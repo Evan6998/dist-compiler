@@ -1,0 +1,25 @@
+//test memerror
+
+struct s {
+  struct s * s;
+};
+
+typedef struct s s;
+
+int foreverloop(int unused);
+
+int main() {
+  return foreverloop(3910);
+}
+
+int foreverloop(int unused) {
+  while (true) {
+    unused--;
+    s* s2 = alloc(s);
+    s[] die = alloc_array(s, unused);
+    if (unused == 3911) return 1;
+  }
+  return -1;
+}
+
+

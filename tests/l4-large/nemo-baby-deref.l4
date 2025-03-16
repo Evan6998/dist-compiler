@@ -1,0 +1,10 @@
+//test memerror
+
+int main(){
+  int*[]****[]*[]*[]*[]*[]  arr = alloc_array(int*[]****[]*[]*[]*[]*, 10);
+  *arr[0] = alloc_array(int*[]****[]*[]*[]*, 1);
+  int* s1 = alloc(int);
+  *(s1) = 90210;
+
+  return *s1;
+}

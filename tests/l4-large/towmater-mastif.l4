@@ -1,0 +1,10 @@
+//test return 0
+
+int main() {
+    struct s* x;
+    x = NULL;
+    return 0;
+}
+
+int main();
+int main();

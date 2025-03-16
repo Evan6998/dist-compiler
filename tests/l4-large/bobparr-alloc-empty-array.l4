@@ -1,0 +1,8 @@
+//test error
+
+typedef struct A A;
+
+int main() {
+    A[] a = alloc_array(A, 0); // technically this uses size info
+    return 0;
+}

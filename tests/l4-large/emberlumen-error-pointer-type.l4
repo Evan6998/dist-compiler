@@ -1,0 +1,32 @@
+//test error
+
+struct mys;
+
+typecheck struct mys* mysp;
+
+struct mys {
+  int a;
+  struct mys* p1;
+  mysp mys;
+};
+
+int int_helper(int* p) {
+  if (p == NULL) {
+    return 0;
+  } else {
+    return *p;
+  }
+}
+
+int main () {
+  mysp ppp = alloc(struct mys);
+  struct mys* ppp2 = alloc(struct mys);
+  assert(ppp != ppp2);  // should work
+
+  assert(int_helper(NULL) == 0);  // should work
+
+  ppp = NULL;
+  assert(int_helper(ppp) == 0);  // Wrong type!!!
+
+  return ppp.a;  // Wrong type!
+}

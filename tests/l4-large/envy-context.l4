@@ -1,0 +1,7 @@
+//test typecheck
+
+int main() {
+    foo * bar;
+    bar = alloc(int);
+    return 0;
+}

@@ -1,0 +1,29 @@
+//test div-by-zero
+
+struct w*[] makeArray(int n);
+
+struct w** retw() {
+  assert(false);
+  return NULL;
+}
+
+int main() {
+  struct w*[] something = makeArray(1001029);
+  something[1/0] = *(retw());
+  return -1;
+}
+
+struct w {
+  int thing;
+};
+
+typedef struct w w;
+
+
+struct w*[] makeArray(int n) {
+  w*[] ret = alloc_array(w*, n);
+  for (int i = 0; i < n; i++) {
+    ret[i] = alloc(w);
+  }
+  return ret;
+}

@@ -1,0 +1,12 @@
+//test abort
+
+struct sadness {
+    int sad;
+    int ness;
+};
+
+int main() {
+    struct sadness* sadness = alloc(struct sadness);
+    assert(((sadness->sad) | (sadness->ness)) != 0);
+    return 123;
+}

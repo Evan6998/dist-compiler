@@ -1,0 +1,13 @@
+//test typecheck
+
+struct circ {
+   int x_center;
+   int y_center;
+   int radius;
+};
+
+int main() {
+    struct circ* circle = alloc(struct circ);
+    circle->radius = 10;
+    return (circle->radius * circle->radius * 3);
+}

@@ -1,0 +1,25 @@
+//test abort
+
+struct a {
+    int x;
+    int y;
+};
+
+struct b {
+    struct a* A;
+    struct a* B;
+};
+
+int main() {
+    struct b * z = alloc(struct b);
+    z->A = alloc(struct a);
+    z->B = alloc(struct a);
+    z->A->x += 1;
+    z->A->y += 1;
+    z->B->x -= 1;
+    z->B->y -= 1;
+    // If the default values are correct it should be 0
+    assert (z->A->x + z->A->y + z->B->x + z->B->y != 0); 
+
+    return 0;
+}

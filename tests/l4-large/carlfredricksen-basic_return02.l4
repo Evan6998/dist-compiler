@@ -1,0 +1,13 @@
+//test return 0
+
+// basic test case - checks for default values as well
+
+int main() {
+    int[] f;
+    f = alloc_array(int, 10);
+    int sum = 0;
+    for(int i = 0; i < 10; i++) {
+        sum += f[i];
+    }
+    return sum;
+}

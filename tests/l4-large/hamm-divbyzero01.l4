@@ -1,0 +1,8 @@
+//test div-by-zero
+
+int main () {
+  int[] x;
+  x = alloc_array(int, 2);
+  x[0] = 1;
+  return x[0] == 1 ? x[0] / x[1] : -1;
+}

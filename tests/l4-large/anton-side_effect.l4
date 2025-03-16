@@ -1,0 +1,22 @@
+//test return 5
+
+void f(int *x)
+{
+    *x += 1;
+}
+
+int main()
+{
+    int*[] x;
+    x = alloc_array(int*, 10);
+    for(int i = 0;i<10;i++)
+    {
+        x[i] = alloc(int);
+        *x[i] = i;
+    }
+    for(int i = 0;i<5;i++)
+    {
+        f(x[i]);
+    }
+    return *x[4];
+}

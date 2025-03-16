@@ -1,0 +1,7 @@
+//test typecheck
+
+int main () {
+    int* ptr = alloc(int);
+    (*ptr) += 3;
+    return *ptr;
+}

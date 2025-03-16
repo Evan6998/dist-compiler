@@ -1,0 +1,22 @@
+//test error
+
+struct structname;
+typedef int type1;
+typedef struct structname type2;
+
+int main() {
+    //a * b;
+    int x;
+    x.type1 * 2;
+    x.type1.type1 * 3;
+    type1 * y;
+    struct structname * y;
+    type1** y;
+    type1[] y;
+    type1[]* y;
+    type1*[] y;
+    struct structname[]* y;
+    struct structname*[] y;
+    struct structname*[]* y;
+    return 0;
+}

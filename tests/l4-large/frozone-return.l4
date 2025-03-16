@@ -1,0 +1,18 @@
+//test return 21
+
+struct name1 {
+    int x;
+};
+
+struct name2 {
+    struct name1* y;
+};
+
+int main() {
+    struct name1* a = alloc(struct name1);
+    a->x = 21;
+    struct name2* b = alloc(struct name2);
+    b->y = a;
+    
+    return (b->y)->x;
+}

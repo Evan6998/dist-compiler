@@ -1,0 +1,12 @@
+//test return 8
+struct Box {
+    int* value;
+};
+
+int main() {
+    int* num = alloc(int);
+    *num = 8;
+    struct Box* b = alloc(struct Box);
+    b->value = num;
+    return *(b->value);
+}

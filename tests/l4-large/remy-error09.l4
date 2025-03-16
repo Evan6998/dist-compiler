@@ -1,0 +1,12 @@
+//test error
+
+struct remy {
+    int age;
+    int remy;
+    int age; // declared twice
+};
+
+int main() {
+
+    return 0;
+}

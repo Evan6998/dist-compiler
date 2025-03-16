@@ -1,0 +1,29 @@
+//test abort
+
+struct node {
+  int val;
+  struct node *next;
+};
+
+int main() {
+  struct node *head = alloc(struct node);
+  struct node *curr = head;
+  for (int i = 0; i < 10; i++) {
+    curr->val = i;
+    struct node *tmp = alloc(struct node);
+    if((i * 17) % 13 < 5)
+      curr->next = tmp;
+    curr = tmp;
+  }
+  curr->val = -1;
+  curr = head;
+
+  // sum the values
+  int sum = 0;
+  for (int i = 0; i < 10; i++) {
+    assert(curr != NULL);
+    sum += curr->val;
+    curr = curr->next;
+  }
+  return sum;
+}

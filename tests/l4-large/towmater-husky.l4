@@ -1,0 +1,6 @@
+//test error
+
+int main() {
+    int[] y = NULL;
+    return 0;
+}

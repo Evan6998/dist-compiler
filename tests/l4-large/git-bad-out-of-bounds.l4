@@ -1,0 +1,9 @@
+//test memerror
+
+int main() {
+    bool[] cool = alloc_array(bool, 268435456);
+    for (int i = 0; true; i++) {
+        cool[i + 2] = cool[i + 1] != cool[i];
+    }
+    return 0;
+}

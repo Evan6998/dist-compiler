@@ -1,0 +1,21 @@
+//test typecheck
+struct Coord {
+    int x;
+    int y;
+};
+
+int main() {
+    struct Coord* p = alloc(struct Coord);
+    p->x = 620;
+    p->y = 49;
+    
+    struct Coord[] ps = alloc_array(struct Coord, 3);
+    ps[0].x = 64;  
+    ps[0].y = 92;
+    ps[1].x = 62;  
+    ps[1].y = 94;
+    ps[2].x = 46;  
+    ps[2].y = 29;
+    
+    return p->x + ps[2].y;
+}

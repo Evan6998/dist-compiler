@@ -1,0 +1,7 @@
+//test div-by-zero
+
+int main() {
+    int [] A = alloc_array(int, 20);
+    int temp = A[1 << 33];
+    return 0;
+}

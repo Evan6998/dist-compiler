@@ -1,0 +1,10 @@
+//test memerror
+
+void f(int x, int y) {
+}
+
+int main() {
+    int* null_ptr = NULL;
+    f(*null_ptr, 1/0);
+    return -1;
+}

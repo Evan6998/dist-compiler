@@ -1,0 +1,23 @@
+//test memerror
+
+int main() {
+    int N = 100;
+    int[][] pascal = alloc_array(int[], N+1);
+    for (int j = 0; j <= N; j++){
+        pascal[j] = alloc_array(int, j+1);
+    }
+
+    int numNegative = 0;
+
+    for (int i = 0; i <= N; i++){
+        pascal[i][0] = 1;
+        for (int j = 1; j <= i; j++){
+            pascal[i][j] = pascal[i-1][j] + pascal[i-1][j-1]; // can't access pascal[i-1][i]
+            if (pascal[i][j] < 0) {
+                numNegative++;
+            } 
+        }
+    }
+
+    return numNegative;
+}

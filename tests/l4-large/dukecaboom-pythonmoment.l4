@@ -1,0 +1,7 @@
+//test memerror
+
+int main() {
+    int[] python_list = alloc_array(int, 5);
+    int i = -1;
+    return python_list[i];
+}

@@ -1,0 +1,9 @@
+//test return 100
+
+int main() {
+    int* a;
+    a = alloc(int);
+    *a = 50;
+    *a += 50;
+    return *a;
+}

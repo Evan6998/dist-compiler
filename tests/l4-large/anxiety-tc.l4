@@ -1,0 +1,11 @@
+//test typecheck
+
+struct foo {
+    int foo;
+};
+
+int main() {
+    struct foo *f = alloc(struct foo);
+    f->foo = 1;
+    return f->foo;
+}

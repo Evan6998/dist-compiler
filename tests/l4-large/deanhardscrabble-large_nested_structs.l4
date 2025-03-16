@@ -1,0 +1,4007 @@
+//test error
+
+struct rand;
+struct rec_1 {
+    int y;};
+struct rec_2  {
+    struct rec_1 x;
+    int y;
+};
+struct rec_3  {
+    struct rec_2 x;
+    int y;
+};
+struct rec_4  {
+    struct rec_3 x;
+    int y;
+};
+struct rec_5  {
+    struct rec_4 x;
+    int y;
+};
+struct rec_6  {
+    struct rec_5 x;
+    int y;
+};
+struct rec_7  {
+    struct rec_6 x;
+    int y;
+};
+struct rec_8  {
+    struct rec_7 x;
+    int y;
+};
+struct rec_9  {
+    struct rec_8 x;
+    int y;
+};
+struct rec_10  {
+    struct rec_9 x;
+    int y;
+};
+struct rec_11  {
+    struct rec_10 x;
+    int y;
+};
+struct rec_12  {
+    struct rec_11 x;
+    int y;
+};
+struct rec_13  {
+    struct rec_12 x;
+    int y;
+};
+struct rec_14  {
+    struct rec_13 x;
+    int y;
+};
+struct rec_15  {
+    struct rec_14 x;
+    int y;
+};
+struct rec_16  {
+    struct rec_15 x;
+    int y;
+};
+struct rec_17  {
+    struct rec_16 x;
+    int y;
+};
+struct rec_18  {
+    struct rec_17 x;
+    int y;
+};
+struct rec_19  {
+    struct rec_18 x;
+    int y;
+};
+struct rec_20  {
+    struct rec_19 x;
+    int y;
+};
+struct rec_21  {
+    struct rec_20 x;
+    int y;
+};
+struct rec_22  {
+    struct rec_21 x;
+    int y;
+};
+struct rec_23  {
+    struct rec_22 x;
+    int y;
+};
+struct rec_24  {
+    struct rec_23 x;
+    int y;
+};
+struct rec_25  {
+    struct rec_24 x;
+    int y;
+};
+struct rec_26  {
+    struct rec_25 x;
+    int y;
+};
+struct rec_27  {
+    struct rec_26 x;
+    int y;
+};
+struct rec_28  {
+    struct rec_27 x;
+    int y;
+};
+struct rec_29  {
+    struct rec_28 x;
+    int y;
+};
+struct rec_30  {
+    struct rec_29 x;
+    int y;
+};
+struct rec_31  {
+    struct rec_30 x;
+    int y;
+};
+struct rec_32  {
+    struct rec_31 x;
+    int y;
+};
+struct rec_33  {
+    struct rec_32 x;
+    int y;
+};
+struct rec_34  {
+    struct rec_33 x;
+    int y;
+};
+struct rec_35  {
+    struct rec_34 x;
+    int y;
+};
+struct rec_36  {
+    struct rec_35 x;
+    int y;
+};
+struct rec_37  {
+    struct rec_36 x;
+    int y;
+};
+struct rec_38  {
+    struct rec_37 x;
+    int y;
+};
+struct rec_39  {
+    struct rec_38 x;
+    int y;
+};
+struct rec_40  {
+    struct rec_39 x;
+    int y;
+};
+struct rec_41  {
+    struct rec_40 x;
+    int y;
+};
+struct rec_42  {
+    struct rec_41 x;
+    int y;
+};
+struct rec_43  {
+    struct rec_42 x;
+    int y;
+};
+struct rec_44  {
+    struct rec_43 x;
+    int y;
+};
+struct rec_45  {
+    struct rec_44 x;
+    int y;
+};
+struct rec_46  {
+    struct rec_45 x;
+    int y;
+};
+struct rec_47  {
+    struct rec_46 x;
+    int y;
+};
+struct rec_48  {
+    struct rec_47 x;
+    int y;
+};
+struct rec_49  {
+    struct rec_48 x;
+    int y;
+};
+struct rec_50  {
+    struct rec_49 x;
+    int y;
+};
+struct rec_51  {
+    struct rec_50 x;
+    int y;
+};
+struct rec_52  {
+    struct rec_51 x;
+    int y;
+};
+struct rec_53  {
+    struct rec_52 x;
+    int y;
+};
+struct rec_54  {
+    struct rec_53 x;
+    int y;
+};
+struct rec_55  {
+    struct rec_54 x;
+    int y;
+};
+struct rec_56  {
+    struct rec_55 x;
+    int y;
+};
+struct rec_57  {
+    struct rec_56 x;
+    int y;
+};
+struct rec_58  {
+    struct rec_57 x;
+    int y;
+};
+struct rec_59  {
+    struct rec_58 x;
+    int y;
+};
+struct rec_60  {
+    struct rec_59 x;
+    int y;
+};
+struct rec_61  {
+    struct rec_60 x;
+    int y;
+};
+struct rec_62  {
+    struct rec_61 x;
+    int y;
+};
+struct rec_63  {
+    struct rec_62 x;
+    int y;
+};
+struct rec_64  {
+    struct rec_63 x;
+    int y;
+};
+struct rec_65  {
+    struct rec_64 x;
+    int y;
+};
+struct rec_66  {
+    struct rec_65 x;
+    int y;
+};
+struct rec_67  {
+    struct rec_66 x;
+    int y;
+};
+struct rec_68  {
+    struct rec_67 x;
+    int y;
+};
+struct rec_69  {
+    struct rec_68 x;
+    int y;
+};
+struct rec_70  {
+    struct rec_69 x;
+    int y;
+};
+struct rec_71  {
+    struct rec_70 x;
+    int y;
+};
+struct rec_72  {
+    struct rec_71 x;
+    int y;
+};
+struct rec_73  {
+    struct rec_72 x;
+    int y;
+};
+struct rec_74  {
+    struct rec_73 x;
+    int y;
+};
+struct rec_75  {
+    struct rec_74 x;
+    int y;
+};
+struct rec_76  {
+    struct rec_75 x;
+    int y;
+};
+struct rec_77  {
+    struct rec_76 x;
+    int y;
+};
+struct rec_78  {
+    struct rec_77 x;
+    int y;
+};
+struct rec_79  {
+    struct rec_78 x;
+    int y;
+};
+struct rec_80  {
+    struct rec_79 x;
+    int y;
+};
+struct rec_81  {
+    struct rec_80 x;
+    int y;
+};
+struct rec_82  {
+    struct rec_81 x;
+    int y;
+};
+struct rec_83  {
+    struct rec_82 x;
+    int y;
+};
+struct rec_84  {
+    struct rec_83 x;
+    int y;
+};
+struct rec_85  {
+    struct rec_84 x;
+    int y;
+};
+struct rec_86  {
+    struct rec_85 x;
+    int y;
+};
+struct rec_87  {
+    struct rec_86 x;
+    int y;
+};
+struct rec_88  {
+    struct rec_87 x;
+    int y;
+};
+struct rec_89  {
+    struct rec_88 x;
+    int y;
+};
+struct rec_90  {
+    struct rec_89 x;
+    int y;
+};
+struct rec_91  {
+    struct rec_90 x;
+    int y;
+};
+struct rec_92  {
+    struct rec_91 x;
+    int y;
+};
+struct rec_93  {
+    struct rec_92 x;
+    int y;
+};
+struct rec_94  {
+    struct rec_93 x;
+    int y;
+};
+struct rec_95  {
+    struct rec_94 x;
+    int y;
+};
+struct rec_96  {
+    struct rec_95 x;
+    int y;
+};
+struct rec_97  {
+    struct rec_96 x;
+    int y;
+};
+struct rec_98  {
+    struct rec_97 x;
+    int y;
+};
+struct rec_99  {
+    struct rec_98 x;
+    int y;
+};
+struct rec_100  {
+    struct rec_99 x;
+    int y;
+};
+struct rec_101  {
+    struct rec_100 x;
+    int y;
+};
+struct rec_102  {
+    struct rec_101 x;
+    int y;
+};
+struct rec_103  {
+    struct rec_102 x;
+    int y;
+};
+struct rec_104  {
+    struct rec_103 x;
+    int y;
+};
+struct rec_105  {
+    struct rec_104 x;
+    int y;
+};
+struct rec_106  {
+    struct rec_105 x;
+    int y;
+};
+struct rec_107  {
+    struct rec_106 x;
+    int y;
+};
+struct rec_108  {
+    struct rec_107 x;
+    int y;
+};
+struct rec_109  {
+    struct rec_108 x;
+    int y;
+};
+struct rec_110  {
+    struct rec_109 x;
+    int y;
+};
+struct rec_111  {
+    struct rec_110 x;
+    int y;
+};
+struct rec_112  {
+    struct rec_111 x;
+    int y;
+};
+struct rec_113  {
+    struct rec_112 x;
+    int y;
+};
+struct rec_114  {
+    struct rec_113 x;
+    int y;
+};
+struct rec_115  {
+    struct rec_114 x;
+    int y;
+};
+struct rec_116  {
+    struct rec_115 x;
+    int y;
+};
+struct rec_117  {
+    struct rec_116 x;
+    int y;
+};
+struct rec_118  {
+    struct rec_117 x;
+    int y;
+};
+struct rec_119  {
+    struct rec_118 x;
+    int y;
+};
+struct rec_120  {
+    struct rec_119 x;
+    int y;
+};
+struct rec_121  {
+    struct rec_120 x;
+    int y;
+};
+struct rec_122  {
+    struct rec_121 x;
+    int y;
+};
+struct rec_123  {
+    struct rec_122 x;
+    int y;
+};
+struct rec_124  {
+    struct rec_123 x;
+    int y;
+};
+struct rec_125  {
+    struct rec_124 x;
+    int y;
+};
+struct rec_126  {
+    struct rec_125 x;
+    int y;
+};
+struct rec_127  {
+    struct rec_126 x;
+    int y;
+};
+struct rec_128  {
+    struct rec_127 x;
+    int y;
+};
+struct rec_129  {
+    struct rec_128 x;
+    int y;
+};
+struct rec_130  {
+    struct rec_129 x;
+    int y;
+};
+struct rec_131  {
+    struct rec_130 x;
+    int y;
+};
+struct rec_132  {
+    struct rec_131 x;
+    int y;
+};
+struct rec_133  {
+    struct rec_132 x;
+    int y;
+};
+struct rec_134  {
+    struct rec_133 x;
+    int y;
+};
+struct rec_135  {
+    struct rec_134 x;
+    int y;
+};
+struct rec_136  {
+    struct rec_135 x;
+    int y;
+};
+struct rec_137  {
+    struct rec_136 x;
+    int y;
+};
+struct rec_138  {
+    struct rec_137 x;
+    int y;
+};
+struct rec_139  {
+    struct rec_138 x;
+    int y;
+};
+struct rec_140  {
+    struct rec_139 x;
+    int y;
+};
+struct rec_141  {
+    struct rec_140 x;
+    int y;
+};
+struct rec_142  {
+    struct rec_141 x;
+    int y;
+};
+struct rec_143  {
+    struct rec_142 x;
+    int y;
+};
+struct rec_144  {
+    struct rec_143 x;
+    int y;
+};
+struct rec_145  {
+    struct rec_144 x;
+    int y;
+};
+struct rec_146  {
+    struct rec_145 x;
+    int y;
+};
+struct rec_147  {
+    struct rec_146 x;
+    int y;
+};
+struct rec_148  {
+    struct rec_147 x;
+    int y;
+};
+struct rec_149  {
+    struct rec_148 x;
+    int y;
+};
+struct rec_150  {
+    struct rec_149 x;
+    int y;
+};
+struct rec_151  {
+    struct rec_150 x;
+    int y;
+};
+struct rec_152  {
+    struct rec_151 x;
+    int y;
+};
+struct rec_153  {
+    struct rec_152 x;
+    int y;
+};
+struct rec_154  {
+    struct rec_153 x;
+    int y;
+};
+struct rec_155  {
+    struct rec_154 x;
+    int y;
+};
+struct rec_156  {
+    struct rec_155 x;
+    int y;
+};
+struct rec_157  {
+    struct rec_156 x;
+    int y;
+};
+struct rec_158  {
+    struct rec_157 x;
+    int y;
+};
+struct rec_159  {
+    struct rec_158 x;
+    int y;
+};
+struct rec_160  {
+    struct rec_159 x;
+    int y;
+};
+struct rec_161  {
+    struct rec_160 x;
+    int y;
+};
+struct rec_162  {
+    struct rec_161 x;
+    int y;
+};
+struct rec_163  {
+    struct rec_162 x;
+    int y;
+};
+struct rec_164  {
+    struct rec_163 x;
+    int y;
+};
+struct rec_165  {
+    struct rec_164 x;
+    int y;
+};
+struct rec_166  {
+    struct rec_165 x;
+    int y;
+};
+struct rec_167  {
+    struct rec_166 x;
+    int y;
+};
+struct rec_168  {
+    struct rec_167 x;
+    int y;
+};
+struct rec_169  {
+    struct rec_168 x;
+    int y;
+};
+struct rec_170  {
+    struct rec_169 x;
+    int y;
+};
+struct rec_171  {
+    struct rec_170 x;
+    int y;
+};
+struct rec_172  {
+    struct rec_171 x;
+    int y;
+};
+struct rec_173  {
+    struct rec_172 x;
+    int y;
+};
+struct rec_174  {
+    struct rec_173 x;
+    int y;
+};
+struct rec_175  {
+    struct rec_174 x;
+    int y;
+};
+struct rec_176  {
+    struct rec_175 x;
+    int y;
+};
+struct rec_177  {
+    struct rec_176 x;
+    int y;
+};
+struct rec_178  {
+    struct rec_177 x;
+    int y;
+};
+struct rec_179  {
+    struct rec_178 x;
+    int y;
+};
+struct rec_180  {
+    struct rec_179 x;
+    int y;
+};
+struct rec_181  {
+    struct rec_180 x;
+    int y;
+};
+struct rec_182  {
+    struct rec_181 x;
+    int y;
+};
+struct rec_183  {
+    struct rec_182 x;
+    int y;
+};
+struct rec_184  {
+    struct rec_183 x;
+    int y;
+};
+struct rec_185  {
+    struct rec_184 x;
+    int y;
+};
+struct rec_186  {
+    struct rec_185 x;
+    int y;
+};
+struct rec_187  {
+    struct rec_186 x;
+    int y;
+};
+struct rec_188  {
+    struct rec_187 x;
+    int y;
+};
+struct rec_189  {
+    struct rec_188 x;
+    int y;
+};
+struct rec_190  {
+    struct rec_189 x;
+    int y;
+};
+struct rec_191  {
+    struct rec_190 x;
+    int y;
+};
+struct rec_192  {
+    struct rec_191 x;
+    int y;
+};
+struct rec_193  {
+    struct rec_192 x;
+    int y;
+};
+struct rec_194  {
+    struct rec_193 x;
+    int y;
+};
+struct rec_195  {
+    struct rec_194 x;
+    int y;
+};
+struct rec_196  {
+    struct rec_195 x;
+    int y;
+};
+struct rec_197  {
+    struct rec_196 x;
+    int y;
+};
+struct rec_198  {
+    struct rec_197 x;
+    int y;
+};
+struct rec_199  {
+    struct rec_198 x;
+    int y;
+};
+struct rec_200  {
+    struct rec_199 x;
+    int y;
+};
+struct rec_201  {
+    struct rec_200 x;
+    int y;
+};
+struct rec_202  {
+    struct rec_201 x;
+    int y;
+};
+struct rec_203  {
+    struct rec_202 x;
+    int y;
+};
+struct rec_204  {
+    struct rec_203 x;
+    int y;
+};
+struct rec_205  {
+    struct rec_204 x;
+    int y;
+};
+struct rec_206  {
+    struct rec_205 x;
+    int y;
+};
+struct rec_207  {
+    struct rec_206 x;
+    int y;
+};
+struct rec_208  {
+    struct rec_207 x;
+    int y;
+};
+struct rec_209  {
+    struct rec_208 x;
+    int y;
+};
+struct rec_210  {
+    struct rec_209 x;
+    int y;
+};
+struct rec_211  {
+    struct rec_210 x;
+    int y;
+};
+struct rec_212  {
+    struct rec_211 x;
+    int y;
+};
+struct rec_213  {
+    struct rec_212 x;
+    int y;
+};
+struct rec_214  {
+    struct rec_213 x;
+    int y;
+};
+struct rec_215  {
+    struct rec_214 x;
+    int y;
+};
+struct rec_216  {
+    struct rec_215 x;
+    int y;
+};
+struct rec_217  {
+    struct rec_216 x;
+    int y;
+};
+struct rec_218  {
+    struct rec_217 x;
+    int y;
+};
+struct rec_219  {
+    struct rec_218 x;
+    int y;
+};
+struct rec_220  {
+    struct rec_219 x;
+    int y;
+};
+struct rec_221  {
+    struct rec_220 x;
+    int y;
+};
+struct rec_222  {
+    struct rec_221 x;
+    int y;
+};
+struct rec_223  {
+    struct rec_222 x;
+    int y;
+};
+struct rec_224  {
+    struct rec_223 x;
+    int y;
+};
+struct rec_225  {
+    struct rec_224 x;
+    int y;
+};
+struct rec_226  {
+    struct rec_225 x;
+    int y;
+};
+struct rec_227  {
+    struct rec_226 x;
+    int y;
+};
+struct rec_228  {
+    struct rec_227 x;
+    int y;
+};
+struct rec_229  {
+    struct rec_228 x;
+    int y;
+};
+struct rec_230  {
+    struct rec_229 x;
+    int y;
+};
+struct rec_231  {
+    struct rec_230 x;
+    int y;
+};
+struct rec_232  {
+    struct rec_231 x;
+    int y;
+};
+struct rec_233  {
+    struct rec_232 x;
+    int y;
+};
+struct rec_234  {
+    struct rec_233 x;
+    int y;
+};
+struct rec_235  {
+    struct rec_234 x;
+    int y;
+};
+struct rec_236  {
+    struct rec_235 x;
+    int y;
+};
+struct rec_237  {
+    struct rec_236 x;
+    int y;
+};
+struct rec_238  {
+    struct rec_237 x;
+    int y;
+};
+struct rec_239  {
+    struct rec_238 x;
+    int y;
+};
+struct rec_240  {
+    struct rec_239 x;
+    int y;
+};
+struct rec_241  {
+    struct rec_240 x;
+    int y;
+};
+struct rec_242  {
+    struct rec_241 x;
+    int y;
+};
+struct rec_243  {
+    struct rec_242 x;
+    int y;
+};
+struct rec_244  {
+    struct rec_243 x;
+    int y;
+};
+struct rec_245  {
+    struct rec_244 x;
+    int y;
+};
+struct rec_246  {
+    struct rec_245 x;
+    int y;
+};
+struct rec_247  {
+    struct rec_246 x;
+    int y;
+};
+struct rec_248  {
+    struct rec_247 x;
+    int y;
+};
+struct rec_249  {
+    struct rec_248 x;
+    int y;
+};
+struct rec_250  {
+    struct rec_249 x;
+    int y;
+};
+struct rec_251  {
+    struct rec_250 x;
+    int y;
+};
+struct rec_252  {
+    struct rec_251 x;
+    int y;
+};
+struct rec_253  {
+    struct rec_252 x;
+    int y;
+};
+struct rec_254  {
+    struct rec_253 x;
+    int y;
+};
+struct rec_255  {
+    struct rec_254 x;
+    int y;
+};
+struct rec_256  {
+    struct rec_255 x;
+    int y;
+};
+struct rec_257  {
+    struct rec_256 x;
+    int y;
+};
+struct rec_258  {
+    struct rec_257 x;
+    int y;
+};
+struct rec_259  {
+    struct rec_258 x;
+    int y;
+};
+struct rec_260  {
+    struct rec_259 x;
+    int y;
+};
+struct rec_261  {
+    struct rec_260 x;
+    int y;
+};
+struct rec_262  {
+    struct rec_261 x;
+    int y;
+};
+struct rec_263  {
+    struct rec_262 x;
+    int y;
+};
+struct rec_264  {
+    struct rec_263 x;
+    int y;
+};
+struct rec_265  {
+    struct rec_264 x;
+    int y;
+};
+struct rec_266  {
+    struct rec_265 x;
+    int y;
+};
+struct rec_267  {
+    struct rec_266 x;
+    int y;
+};
+struct rec_268  {
+    struct rec_267 x;
+    int y;
+};
+struct rec_269  {
+    struct rec_268 x;
+    int y;
+};
+struct rec_270  {
+    struct rec_269 x;
+    int y;
+};
+struct rec_271  {
+    struct rec_270 x;
+    int y;
+};
+struct rec_272  {
+    struct rec_271 x;
+    int y;
+};
+struct rec_273  {
+    struct rec_272 x;
+    int y;
+};
+struct rec_274  {
+    struct rec_273 x;
+    int y;
+};
+struct rec_275  {
+    struct rec_274 x;
+    int y;
+};
+struct rec_276  {
+    struct rec_275 x;
+    int y;
+};
+struct rec_277  {
+    struct rec_276 x;
+    int y;
+};
+struct rec_278  {
+    struct rec_277 x;
+    int y;
+};
+struct rec_279  {
+    struct rec_278 x;
+    int y;
+};
+struct rec_280  {
+    struct rec_279 x;
+    int y;
+};
+struct rec_281  {
+    struct rec_280 x;
+    int y;
+};
+struct rec_282  {
+    struct rec_281 x;
+    int y;
+};
+struct rec_283  {
+    struct rec_282 x;
+    int y;
+};
+struct rec_284  {
+    struct rec_283 x;
+    int y;
+};
+struct rec_285  {
+    struct rec_284 x;
+    int y;
+};
+struct rec_286  {
+    struct rec_285 x;
+    int y;
+};
+struct rec_287  {
+    struct rec_286 x;
+    int y;
+};
+struct rec_288  {
+    struct rec_287 x;
+    int y;
+};
+struct rec_289  {
+    struct rec_288 x;
+    int y;
+};
+struct rec_290  {
+    struct rec_289 x;
+    int y;
+};
+struct rec_291  {
+    struct rec_290 x;
+    int y;
+};
+struct rec_292  {
+    struct rec_291 x;
+    int y;
+};
+struct rec_293  {
+    struct rec_292 x;
+    int y;
+};
+struct rec_294  {
+    struct rec_293 x;
+    int y;
+};
+struct rec_295  {
+    struct rec_294 x;
+    int y;
+};
+struct rec_296  {
+    struct rec_295 x;
+    int y;
+};
+struct rec_297  {
+    struct rec_296 x;
+    int y;
+};
+struct rec_298  {
+    struct rec_297 x;
+    int y;
+};
+struct rec_299  {
+    struct rec_298 x;
+    int y;
+};
+struct rec_300  {
+    struct rec_299 x;
+    int y;
+};
+struct rec_301  {
+    struct rec_300 x;
+    int y;
+};
+struct rec_302  {
+    struct rec_301 x;
+    int y;
+};
+struct rec_303  {
+    struct rec_302 x;
+    int y;
+};
+struct rec_304  {
+    struct rec_303 x;
+    int y;
+};
+struct rec_305  {
+    struct rec_304 x;
+    int y;
+};
+struct rec_306  {
+    struct rec_305 x;
+    int y;
+};
+struct rec_307  {
+    struct rec_306 x;
+    int y;
+};
+struct rec_308  {
+    struct rec_307 x;
+    int y;
+};
+struct rec_309  {
+    struct rec_308 x;
+    int y;
+};
+struct rec_310  {
+    struct rec_309 x;
+    int y;
+};
+struct rec_311  {
+    struct rec_310 x;
+    int y;
+};
+struct rec_312  {
+    struct rec_311 x;
+    int y;
+};
+struct rec_313  {
+    struct rec_312 x;
+    int y;
+};
+struct rec_314  {
+    struct rec_313 x;
+    int y;
+};
+struct rec_315  {
+    struct rec_314 x;
+    int y;
+};
+struct rec_316  {
+    struct rec_315 x;
+    int y;
+};
+struct rec_317  {
+    struct rec_316 x;
+    int y;
+};
+struct rec_318  {
+    struct rec_317 x;
+    int y;
+};
+struct rec_319  {
+    struct rec_318 x;
+    int y;
+};
+struct rec_320  {
+    struct rec_319 x;
+    int y;
+};
+struct rec_321  {
+    struct rec_320 x;
+    int y;
+};
+struct rec_322  {
+    struct rec_321 x;
+    int y;
+};
+struct rec_323  {
+    struct rec_322 x;
+    int y;
+};
+struct rec_324  {
+    struct rec_323 x;
+    int y;
+};
+struct rec_325  {
+    struct rec_324 x;
+    int y;
+};
+struct rec_326  {
+    struct rec_325 x;
+    int y;
+};
+struct rec_327  {
+    struct rec_326 x;
+    int y;
+};
+struct rec_328  {
+    struct rec_327 x;
+    int y;
+};
+struct rec_329  {
+    struct rec_328 x;
+    int y;
+};
+struct rec_330  {
+    struct rec_329 x;
+    int y;
+};
+struct rec_331  {
+    struct rec_330 x;
+    int y;
+};
+struct rec_332  {
+    struct rec_331 x;
+    int y;
+};
+struct rec_333  {
+    struct rec_332 x;
+    int y;
+};
+struct rec_334  {
+    struct rec_333 x;
+    int y;
+};
+struct rec_335  {
+    struct rec_334 x;
+    int y;
+};
+struct rec_336  {
+    struct rec_335 x;
+    int y;
+};
+struct rec_337  {
+    struct rec_336 x;
+    int y;
+};
+struct rec_338  {
+    struct rec_337 x;
+    int y;
+};
+struct rec_339  {
+    struct rec_338 x;
+    int y;
+};
+struct rec_340  {
+    struct rec_339 x;
+    int y;
+};
+struct rec_341  {
+    struct rec_340 x;
+    int y;
+};
+struct rec_342  {
+    struct rec_341 x;
+    int y;
+};
+struct rec_343  {
+    struct rec_342 x;
+    int y;
+};
+struct rec_344  {
+    struct rec_343 x;
+    int y;
+};
+struct rec_345  {
+    struct rec_344 x;
+    int y;
+};
+struct rec_346  {
+    struct rec_345 x;
+    int y;
+};
+struct rec_347  {
+    struct rec_346 x;
+    int y;
+};
+struct rec_348  {
+    struct rec_347 x;
+    int y;
+};
+struct rec_349  {
+    struct rec_348 x;
+    int y;
+};
+struct rec_350  {
+    struct rec_349 x;
+    int y;
+};
+struct rec_351  {
+    struct rec_350 x;
+    int y;
+};
+struct rec_352  {
+    struct rec_351 x;
+    int y;
+};
+struct rec_353  {
+    struct rec_352 x;
+    int y;
+};
+struct rec_354  {
+    struct rec_353 x;
+    int y;
+};
+struct rec_355  {
+    struct rec_354 x;
+    int y;
+};
+struct rec_356  {
+    struct rec_355 x;
+    int y;
+};
+struct rec_357  {
+    struct rec_356 x;
+    int y;
+};
+struct rec_358  {
+    struct rec_357 x;
+    int y;
+};
+struct rec_359  {
+    struct rec_358 x;
+    int y;
+};
+struct rec_360  {
+    struct rec_359 x;
+    int y;
+};
+struct rec_361  {
+    struct rec_360 x;
+    int y;
+};
+struct rec_362  {
+    struct rec_361 x;
+    int y;
+};
+struct rec_363  {
+    struct rec_362 x;
+    int y;
+};
+struct rec_364  {
+    struct rec_363 x;
+    int y;
+};
+struct rec_365  {
+    struct rec_364 x;
+    int y;
+};
+struct rec_366  {
+    struct rec_365 x;
+    int y;
+};
+struct rec_367  {
+    struct rec_366 x;
+    int y;
+};
+struct rec_368  {
+    struct rec_367 x;
+    int y;
+};
+struct rec_369  {
+    struct rec_368 x;
+    int y;
+};
+struct rec_370  {
+    struct rec_369 x;
+    int y;
+};
+struct rec_371  {
+    struct rec_370 x;
+    int y;
+};
+struct rec_372  {
+    struct rec_371 x;
+    int y;
+};
+struct rec_373  {
+    struct rec_372 x;
+    int y;
+};
+struct rec_374  {
+    struct rec_373 x;
+    int y;
+};
+struct rec_375  {
+    struct rec_374 x;
+    int y;
+};
+struct rec_376  {
+    struct rec_375 x;
+    int y;
+};
+struct rec_377  {
+    struct rec_376 x;
+    int y;
+};
+struct rec_378  {
+    struct rec_377 x;
+    int y;
+};
+struct rec_379  {
+    struct rec_378 x;
+    int y;
+};
+struct rec_380  {
+    struct rec_379 x;
+    int y;
+};
+struct rec_381  {
+    struct rec_380 x;
+    int y;
+};
+struct rec_382  {
+    struct rec_381 x;
+    int y;
+};
+struct rec_383  {
+    struct rec_382 x;
+    int y;
+};
+struct rec_384  {
+    struct rec_383 x;
+    int y;
+};
+struct rec_385  {
+    struct rec_384 x;
+    int y;
+};
+struct rec_386  {
+    struct rec_385 x;
+    int y;
+};
+struct rec_387  {
+    struct rec_386 x;
+    int y;
+};
+struct rec_388  {
+    struct rec_387 x;
+    int y;
+};
+struct rec_389  {
+    struct rec_388 x;
+    int y;
+};
+struct rec_390  {
+    struct rec_389 x;
+    int y;
+};
+struct rec_391  {
+    struct rec_390 x;
+    int y;
+};
+struct rec_392  {
+    struct rec_391 x;
+    int y;
+};
+struct rec_393  {
+    struct rec_392 x;
+    int y;
+};
+struct rec_394  {
+    struct rec_393 x;
+    int y;
+};
+struct rec_395  {
+    struct rec_394 x;
+    int y;
+};
+struct rec_396  {
+    struct rec_395 x;
+    int y;
+};
+struct rec_397  {
+    struct rec_396 x;
+    int y;
+};
+struct rec_398  {
+    struct rec_397 x;
+    int y;
+};
+struct rec_399  {
+    struct rec_398 x;
+    int y;
+};
+struct rec_400  {
+    struct rec_399 x;
+    int y;
+};
+struct rec_401  {
+    struct rec_400 x;
+    int y;
+};
+struct rec_402  {
+    struct rec_401 x;
+    int y;
+};
+struct rec_403  {
+    struct rec_402 x;
+    int y;
+};
+struct rec_404  {
+    struct rec_403 x;
+    int y;
+};
+struct rec_405  {
+    struct rec_404 x;
+    int y;
+};
+struct rec_406  {
+    struct rec_405 x;
+    int y;
+};
+struct rec_407  {
+    struct rec_406 x;
+    int y;
+};
+struct rec_408  {
+    struct rec_407 x;
+    int y;
+};
+struct rec_409  {
+    struct rec_408 x;
+    int y;
+};
+struct rec_410  {
+    struct rec_409 x;
+    int y;
+};
+struct rec_411  {
+    struct rec_410 x;
+    int y;
+};
+struct rec_412  {
+    struct rec_411 x;
+    int y;
+};
+struct rec_413  {
+    struct rec_412 x;
+    int y;
+};
+struct rec_414  {
+    struct rec_413 x;
+    int y;
+};
+struct rec_415  {
+    struct rec_414 x;
+    int y;
+};
+struct rec_416  {
+    struct rec_415 x;
+    int y;
+};
+struct rec_417  {
+    struct rec_416 x;
+    int y;
+};
+struct rec_418  {
+    struct rec_417 x;
+    int y;
+};
+struct rec_419  {
+    struct rec_418 x;
+    int y;
+};
+struct rec_420  {
+    struct rec_419 x;
+    int y;
+};
+struct rec_421  {
+    struct rec_420 x;
+    int y;
+};
+struct rec_422  {
+    struct rec_421 x;
+    int y;
+};
+struct rec_423  {
+    struct rec_422 x;
+    int y;
+};
+struct rec_424  {
+    struct rec_423 x;
+    int y;
+};
+struct rec_425  {
+    struct rec_424 x;
+    int y;
+};
+struct rec_426  {
+    struct rec_425 x;
+    int y;
+};
+struct rec_427  {
+    struct rec_426 x;
+    int y;
+};
+struct rec_428  {
+    struct rec_427 x;
+    int y;
+};
+struct rec_429  {
+    struct rec_428 x;
+    int y;
+};
+struct rec_430  {
+    struct rec_429 x;
+    int y;
+};
+struct rec_431  {
+    struct rec_430 x;
+    int y;
+};
+struct rec_432  {
+    struct rec_431 x;
+    int y;
+};
+struct rec_433  {
+    struct rec_432 x;
+    int y;
+};
+struct rec_434  {
+    struct rec_433 x;
+    int y;
+};
+struct rec_435  {
+    struct rec_434 x;
+    int y;
+};
+struct rec_436  {
+    struct rec_435 x;
+    int y;
+};
+struct rec_437  {
+    struct rec_436 x;
+    int y;
+};
+struct rec_438  {
+    struct rec_437 x;
+    int y;
+};
+struct rec_439  {
+    struct rec_438 x;
+    int y;
+};
+struct rec_440  {
+    struct rec_439 x;
+    int y;
+};
+struct rec_441  {
+    struct rec_440 x;
+    int y;
+};
+struct rec_442  {
+    struct rec_441 x;
+    int y;
+};
+struct rec_443  {
+    struct rec_442 x;
+    int y;
+};
+struct rec_444  {
+    struct rec_443 x;
+    int y;
+};
+struct rec_445  {
+    struct rec_444 x;
+    int y;
+};
+struct rec_446  {
+    struct rec_445 x;
+    int y;
+};
+struct rec_447  {
+    struct rec_446 x;
+    int y;
+};
+struct rec_448  {
+    struct rec_447 x;
+    int y;
+};
+struct rec_449  {
+    struct rec_448 x;
+    int y;
+};
+struct rec_450  {
+    struct rec_449 x;
+    int y;
+};
+struct rec_451  {
+    struct rec_450 x;
+    int y;
+};
+struct rec_452  {
+    struct rec_451 x;
+    int y;
+};
+struct rec_453  {
+    struct rec_452 x;
+    int y;
+};
+struct rec_454  {
+    struct rec_453 x;
+    int y;
+};
+struct rec_455  {
+    struct rec_454 x;
+    int y;
+};
+struct rec_456  {
+    struct rec_455 x;
+    int y;
+};
+struct rec_457  {
+    struct rec_456 x;
+    int y;
+};
+struct rec_458  {
+    struct rec_457 x;
+    int y;
+};
+struct rec_459  {
+    struct rec_458 x;
+    int y;
+};
+struct rec_460  {
+    struct rec_459 x;
+    int y;
+};
+struct rec_461  {
+    struct rec_460 x;
+    int y;
+};
+struct rec_462  {
+    struct rec_461 x;
+    int y;
+};
+struct rec_463  {
+    struct rec_462 x;
+    int y;
+};
+struct rec_464  {
+    struct rec_463 x;
+    int y;
+};
+struct rec_465  {
+    struct rec_464 x;
+    int y;
+};
+struct rec_466  {
+    struct rec_465 x;
+    int y;
+};
+struct rec_467  {
+    struct rec_466 x;
+    int y;
+};
+struct rec_468  {
+    struct rec_467 x;
+    int y;
+};
+struct rec_469  {
+    struct rec_468 x;
+    int y;
+};
+struct rec_470  {
+    struct rec_469 x;
+    int y;
+};
+struct rec_471  {
+    struct rec_470 x;
+    int y;
+};
+struct rec_472  {
+    struct rec_471 x;
+    int y;
+};
+struct rec_473  {
+    struct rec_472 x;
+    int y;
+};
+struct rec_474  {
+    struct rec_473 x;
+    int y;
+};
+struct rec_475  {
+    struct rec_474 x;
+    int y;
+};
+struct rec_476  {
+    struct rec_475 x;
+    int y;
+};
+struct rec_477  {
+    struct rec_476 x;
+    int y;
+};
+struct rec_478  {
+    struct rec_477 x;
+    int y;
+};
+struct rec_479  {
+    struct rec_478 x;
+    int y;
+};
+struct rec_480  {
+    struct rec_479 x;
+    int y;
+};
+struct rec_481  {
+    struct rec_480 x;
+    int y;
+};
+struct rec_482  {
+    struct rec_481 x;
+    int y;
+};
+struct rec_483  {
+    struct rec_482 x;
+    int y;
+};
+struct rec_484  {
+    struct rec_483 x;
+    int y;
+};
+struct rec_485  {
+    struct rec_484 x;
+    int y;
+};
+struct rec_486  {
+    struct rec_485 x;
+    int y;
+};
+struct rec_487  {
+    struct rec_486 x;
+    int y;
+};
+struct rec_488  {
+    struct rec_487 x;
+    int y;
+};
+struct rec_489  {
+    struct rec_488 x;
+    int y;
+};
+struct rec_490  {
+    struct rec_489 x;
+    int y;
+};
+struct rec_491  {
+    struct rec_490 x;
+    int y;
+};
+struct rec_492  {
+    struct rec_491 x;
+    int y;
+};
+struct rec_493  {
+    struct rec_492 x;
+    int y;
+};
+struct rec_494  {
+    struct rec_493 x;
+    int y;
+};
+struct rec_495  {
+    struct rec_494 x;
+    int y;
+};
+struct rec_496  {
+    struct rec_495 x;
+    int y;
+};
+struct rec_497  {
+    struct rec_496 x;
+    int y;
+};
+struct rec_498  {
+    struct rec_497 x;
+    int y;
+};
+struct rec_499  {
+    struct rec_498 x;
+    int y;
+};
+struct rec_500  {
+    struct rec_499 x;
+    int y;
+};
+struct rec_501  {
+    struct rec_500 x;
+    int y;
+};
+struct rec_502  {
+    struct rec_501 x;
+    int y;
+};
+struct rec_503  {
+    struct rec_502 x;
+    int y;
+};
+struct rec_504  {
+    struct rec_503 x;
+    int y;
+};
+struct rec_505  {
+    struct rec_504 x;
+    int y;
+};
+struct rec_506  {
+    struct rec_505 x;
+    int y;
+};
+struct rec_507  {
+    struct rec_506 x;
+    int y;
+};
+struct rec_508  {
+    struct rec_507 x;
+    int y;
+};
+struct rec_509  {
+    struct rec_508 x;
+    int y;
+};
+struct rec_510  {
+    struct rec_509 x;
+    int y;
+};
+struct rec_511  {
+    struct rec_510 x;
+    int y;
+};
+struct rec_512  {
+    struct rec_511 x;
+    int y;
+};
+struct rec_513  {
+    struct rec_512 x;
+    int y;
+};
+struct rec_514  {
+    struct rec_513 x;
+    int y;
+};
+struct rec_515  {
+    struct rec_514 x;
+    int y;
+};
+struct rec_516  {
+    struct rec_515 x;
+    int y;
+};
+struct rec_517  {
+    struct rec_516 x;
+    int y;
+};
+struct rec_518  {
+    struct rec_517 x;
+    int y;
+};
+struct rec_519  {
+    struct rec_518 x;
+    int y;
+};
+struct rec_520  {
+    struct rec_519 x;
+    int y;
+};
+struct rec_521  {
+    struct rec_520 x;
+    int y;
+};
+struct rec_522  {
+    struct rec_521 x;
+    int y;
+};
+struct rec_523  {
+    struct rec_522 x;
+    int y;
+};
+struct rec_524  {
+    struct rec_523 x;
+    int y;
+};
+struct rec_525  {
+    struct rec_524 x;
+    int y;
+};
+struct rec_526  {
+    struct rec_525 x;
+    int y;
+};
+struct rec_527  {
+    struct rec_526 x;
+    int y;
+};
+struct rec_528  {
+    struct rec_527 x;
+    int y;
+};
+struct rec_529  {
+    struct rec_528 x;
+    int y;
+};
+struct rec_530  {
+    struct rec_529 x;
+    int y;
+};
+struct rec_531  {
+    struct rec_530 x;
+    int y;
+};
+struct rec_532  {
+    struct rec_531 x;
+    int y;
+};
+struct rec_533  {
+    struct rec_532 x;
+    int y;
+};
+struct rec_534  {
+    struct rec_533 x;
+    int y;
+};
+struct rec_535  {
+    struct rec_534 x;
+    int y;
+};
+struct rec_536  {
+    struct rec_535 x;
+    int y;
+};
+struct rec_537  {
+    struct rec_536 x;
+    int y;
+};
+struct rec_538  {
+    struct rec_537 x;
+    int y;
+};
+struct rec_539  {
+    struct rec_538 x;
+    int y;
+};
+struct rec_540  {
+    struct rec_539 x;
+    int y;
+};
+struct rec_541  {
+    struct rec_540 x;
+    int y;
+};
+struct rec_542  {
+    struct rec_541 x;
+    int y;
+};
+struct rec_543  {
+    struct rec_542 x;
+    int y;
+};
+struct rec_544  {
+    struct rec_543 x;
+    int y;
+};
+struct rec_545  {
+    struct rec_544 x;
+    int y;
+};
+struct rec_546  {
+    struct rec_545 x;
+    int y;
+};
+struct rec_547  {
+    struct rec_546 x;
+    int y;
+};
+struct rec_548  {
+    struct rec_547 x;
+    int y;
+};
+struct rec_549  {
+    struct rec_548 x;
+    int y;
+};
+struct rec_550  {
+    struct rec_549 x;
+    int y;
+};
+struct rec_551  {
+    struct rec_550 x;
+    int y;
+};
+struct rec_552  {
+    struct rec_551 x;
+    int y;
+};
+struct rec_553  {
+    struct rec_552 x;
+    int y;
+};
+struct rec_554  {
+    struct rec_553 x;
+    int y;
+};
+struct rec_555  {
+    struct rec_554 x;
+    int y;
+};
+struct rec_556  {
+    struct rec_555 x;
+    int y;
+};
+struct rec_557  {
+    struct rec_556 x;
+    int y;
+};
+struct rec_558  {
+    struct rec_557 x;
+    int y;
+};
+struct rec_559  {
+    struct rec_558 x;
+    int y;
+};
+struct rec_560  {
+    struct rec_559 x;
+    int y;
+};
+struct rec_561  {
+    struct rec_560 x;
+    int y;
+};
+struct rec_562  {
+    struct rec_561 x;
+    int y;
+};
+struct rec_563  {
+    struct rec_562 x;
+    int y;
+};
+struct rec_564  {
+    struct rec_563 x;
+    int y;
+};
+struct rec_565  {
+    struct rec_564 x;
+    int y;
+};
+struct rec_566  {
+    struct rec_565 x;
+    int y;
+};
+struct rec_567  {
+    struct rec_566 x;
+    int y;
+};
+struct rec_568  {
+    struct rec_567 x;
+    int y;
+};
+struct rec_569  {
+    struct rec_568 x;
+    int y;
+};
+struct rec_570  {
+    struct rec_569 x;
+    int y;
+};
+struct rec_571  {
+    struct rec_570 x;
+    int y;
+};
+struct rec_572  {
+    struct rec_571 x;
+    int y;
+};
+struct rec_573  {
+    struct rec_572 x;
+    int y;
+};
+struct rec_574  {
+    struct rec_573 x;
+    int y;
+};
+struct rec_575  {
+    struct rec_574 x;
+    int y;
+};
+struct rec_576  {
+    struct rec_575 x;
+    int y;
+};
+struct rec_577  {
+    struct rec_576 x;
+    int y;
+};
+struct rec_578  {
+    struct rec_577 x;
+    int y;
+};
+struct rec_579  {
+    struct rec_578 x;
+    int y;
+};
+struct rec_580  {
+    struct rec_579 x;
+    int y;
+};
+struct rec_581  {
+    struct rec_580 x;
+    int y;
+};
+struct rec_582  {
+    struct rec_581 x;
+    int y;
+};
+struct rec_583  {
+    struct rec_582 x;
+    int y;
+};
+struct rec_584  {
+    struct rec_583 x;
+    int y;
+};
+struct rec_585  {
+    struct rec_584 x;
+    int y;
+};
+struct rec_586  {
+    struct rec_585 x;
+    int y;
+};
+struct rec_587  {
+    struct rec_586 x;
+    int y;
+};
+struct rec_588  {
+    struct rec_587 x;
+    int y;
+};
+struct rec_589  {
+    struct rec_588 x;
+    int y;
+};
+struct rec_590  {
+    struct rec_589 x;
+    int y;
+};
+struct rec_591  {
+    struct rec_590 x;
+    int y;
+};
+struct rec_592  {
+    struct rec_591 x;
+    int y;
+};
+struct rec_593  {
+    struct rec_592 x;
+    int y;
+};
+struct rec_594  {
+    struct rec_593 x;
+    int y;
+};
+struct rec_595  {
+    struct rec_594 x;
+    int y;
+};
+struct rec_596  {
+    struct rec_595 x;
+    int y;
+};
+struct rec_597  {
+    struct rec_596 x;
+    int y;
+};
+struct rec_598  {
+    struct rec_597 x;
+    int y;
+};
+struct rec_599  {
+    struct rec_598 x;
+    int y;
+};
+struct rec_600  {
+    struct rec_599 x;
+    int y;
+};
+struct rec_601  {
+    struct rec_600 x;
+    int y;
+};
+struct rec_602  {
+    struct rec_601 x;
+    int y;
+};
+struct rec_603  {
+    struct rec_602 x;
+    int y;
+};
+struct rec_604  {
+    struct rec_603 x;
+    int y;
+};
+struct rec_605  {
+    struct rec_604 x;
+    int y;
+};
+struct rec_606  {
+    struct rec_605 x;
+    int y;
+};
+struct rec_607  {
+    struct rec_606 x;
+    int y;
+};
+struct rec_608  {
+    struct rec_607 x;
+    int y;
+};
+struct rec_609  {
+    struct rec_608 x;
+    int y;
+};
+struct rec_610  {
+    struct rec_609 x;
+    int y;
+};
+struct rec_611  {
+    struct rec_610 x;
+    int y;
+};
+struct rec_612  {
+    struct rec_611 x;
+    int y;
+};
+struct rec_613  {
+    struct rec_612 x;
+    int y;
+};
+struct rec_614  {
+    struct rec_613 x;
+    int y;
+};
+struct rec_615  {
+    struct rec_614 x;
+    int y;
+};
+struct rec_616  {
+    struct rec_615 x;
+    int y;
+};
+struct rec_617  {
+    struct rec_616 x;
+    int y;
+};
+struct rec_618  {
+    struct rec_617 x;
+    int y;
+};
+struct rec_619  {
+    struct rec_618 x;
+    int y;
+};
+struct rec_620  {
+    struct rec_619 x;
+    int y;
+};
+struct rec_621  {
+    struct rec_620 x;
+    int y;
+};
+struct rec_622  {
+    struct rec_621 x;
+    int y;
+};
+struct rec_623  {
+    struct rec_622 x;
+    int y;
+};
+struct rec_624  {
+    struct rec_623 x;
+    int y;
+};
+struct rec_625  {
+    struct rec_624 x;
+    int y;
+};
+struct rec_626  {
+    struct rec_625 x;
+    int y;
+};
+struct rec_627  {
+    struct rec_626 x;
+    int y;
+};
+struct rec_628  {
+    struct rec_627 x;
+    int y;
+};
+struct rec_629  {
+    struct rec_628 x;
+    int y;
+};
+struct rec_630  {
+    struct rec_629 x;
+    int y;
+};
+struct rec_631  {
+    struct rec_630 x;
+    int y;
+};
+struct rec_632  {
+    struct rec_631 x;
+    int y;
+};
+struct rec_633  {
+    struct rec_632 x;
+    int y;
+};
+struct rec_634  {
+    struct rec_633 x;
+    int y;
+};
+struct rec_635  {
+    struct rec_634 x;
+    int y;
+};
+struct rec_636  {
+    struct rec_635 x;
+    int y;
+};
+struct rec_637  {
+    struct rec_636 x;
+    int y;
+};
+struct rec_638  {
+    struct rec_637 x;
+    int y;
+};
+struct rec_639  {
+    struct rec_638 x;
+    int y;
+};
+struct rec_640  {
+    struct rec_639 x;
+    int y;
+};
+struct rec_641  {
+    struct rec_640 x;
+    int y;
+};
+struct rec_642  {
+    struct rec_641 x;
+    int y;
+};
+struct rec_643  {
+    struct rec_642 x;
+    int y;
+};
+struct rec_644  {
+    struct rec_643 x;
+    int y;
+};
+struct rec_645  {
+    struct rec_644 x;
+    int y;
+};
+struct rec_646  {
+    struct rec_645 x;
+    int y;
+};
+struct rec_647  {
+    struct rec_646 x;
+    int y;
+};
+struct rec_648  {
+    struct rec_647 x;
+    int y;
+};
+struct rec_649  {
+    struct rec_648 x;
+    int y;
+};
+struct rec_650  {
+    struct rec_649 x;
+    int y;
+};
+struct rec_651  {
+    struct rec_650 x;
+    int y;
+};
+struct rec_652  {
+    struct rec_651 x;
+    int y;
+};
+struct rec_653  {
+    struct rec_652 x;
+    int y;
+};
+struct rec_654  {
+    struct rec_653 x;
+    int y;
+};
+struct rec_655  {
+    struct rec_654 x;
+    int y;
+};
+struct rec_656  {
+    struct rec_655 x;
+    int y;
+};
+struct rec_657  {
+    struct rec_656 x;
+    int y;
+};
+struct rec_658  {
+    struct rec_657 x;
+    int y;
+};
+struct rec_659  {
+    struct rec_658 x;
+    int y;
+};
+struct rec_660  {
+    struct rec_659 x;
+    int y;
+};
+struct rec_661  {
+    struct rec_660 x;
+    int y;
+};
+struct rec_662  {
+    struct rec_661 x;
+    int y;
+};
+struct rec_663  {
+    struct rec_662 x;
+    int y;
+};
+struct rec_664  {
+    struct rec_663 x;
+    int y;
+};
+struct rec_665  {
+    struct rec_664 x;
+    int y;
+};
+struct rec_666  {
+    struct rec_665 x;
+    int y;
+};
+struct rec_667  {
+    struct rec_666 x;
+    int y;
+};
+struct rec_668  {
+    struct rec_667 x;
+    int y;
+};
+struct rec_669  {
+    struct rec_668 x;
+    int y;
+};
+struct rec_670  {
+    struct rec_669 x;
+    int y;
+};
+struct rec_671  {
+    struct rec_670 x;
+    int y;
+};
+struct rec_672  {
+    struct rec_671 x;
+    int y;
+};
+struct rec_673  {
+    struct rec_672 x;
+    int y;
+};
+struct rec_674  {
+    struct rec_673 x;
+    int y;
+};
+struct rec_675  {
+    struct rec_674 x;
+    int y;
+};
+struct rec_676  {
+    struct rec_675 x;
+    int y;
+};
+struct rec_677  {
+    struct rec_676 x;
+    int y;
+};
+struct rec_678  {
+    struct rec_677 x;
+    int y;
+};
+struct rec_679  {
+    struct rec_678 x;
+    int y;
+};
+struct rec_680  {
+    struct rec_679 x;
+    int y;
+};
+struct rec_681  {
+    struct rec_680 x;
+    int y;
+};
+struct rec_682  {
+    struct rec_681 x;
+    int y;
+};
+struct rec_683  {
+    struct rec_682 x;
+    int y;
+};
+struct rec_684  {
+    struct rec_683 x;
+    int y;
+};
+struct rec_685  {
+    struct rec_684 x;
+    int y;
+};
+struct rec_686  {
+    struct rec_685 x;
+    int y;
+};
+struct rec_687  {
+    struct rec_686 x;
+    int y;
+};
+struct rec_688  {
+    struct rec_687 x;
+    int y;
+};
+struct rec_689  {
+    struct rec_688 x;
+    int y;
+};
+struct rec_690  {
+    struct rec_689 x;
+    int y;
+};
+struct rec_691  {
+    struct rec_690 x;
+    int y;
+};
+struct rec_692  {
+    struct rec_691 x;
+    int y;
+};
+struct rec_693  {
+    struct rec_692 x;
+    int y;
+};
+struct rec_694  {
+    struct rec_693 x;
+    int y;
+};
+struct rec_695  {
+    struct rec_694 x;
+    int y;
+};
+struct rec_696  {
+    struct rec_695 x;
+    int y;
+};
+struct rec_697  {
+    struct rec_696 x;
+    int y;
+};
+struct rec_698  {
+    struct rec_697 x;
+    int y;
+};
+struct rec_699  {
+    struct rec_698 x;
+    int y;
+};
+struct rec_700  {
+    struct rec_699 x;
+    int y;
+};
+struct rec_701  {
+    struct rec_700 x;
+    int y;
+};
+struct rec_702  {
+    struct rec_701 x;
+    int y;
+};
+struct rec_703  {
+    struct rec_702 x;
+    int y;
+};
+struct rec_704  {
+    struct rec_703 x;
+    int y;
+};
+struct rec_705  {
+    struct rec_704 x;
+    int y;
+};
+struct rec_706  {
+    struct rec_705 x;
+    int y;
+};
+struct rec_707  {
+    struct rec_706 x;
+    int y;
+};
+struct rec_708  {
+    struct rec_707 x;
+    int y;
+};
+struct rec_709  {
+    struct rec_708 x;
+    int y;
+};
+struct rec_710  {
+    struct rec_709 x;
+    int y;
+};
+struct rec_711  {
+    struct rec_710 x;
+    int y;
+};
+struct rec_712  {
+    struct rec_711 x;
+    int y;
+};
+struct rec_713  {
+    struct rec_712 x;
+    int y;
+};
+struct rec_714  {
+    struct rec_713 x;
+    int y;
+};
+struct rec_715  {
+    struct rec_714 x;
+    int y;
+};
+struct rec_716  {
+    struct rec_715 x;
+    int y;
+};
+struct rec_717  {
+    struct rec_716 x;
+    int y;
+};
+struct rec_718  {
+    struct rec_717 x;
+    int y;
+};
+struct rec_719  {
+    struct rec_718 x;
+    int y;
+};
+struct rec_720  {
+    struct rec_719 x;
+    int y;
+};
+struct rec_721  {
+    struct rec_720 x;
+    int y;
+};
+struct rec_722  {
+    struct rec_721 x;
+    int y;
+};
+struct rec_723  {
+    struct rec_722 x;
+    int y;
+};
+struct rec_724  {
+    struct rec_723 x;
+    int y;
+};
+struct rec_725  {
+    struct rec_724 x;
+    int y;
+};
+struct rec_726  {
+    struct rec_725 x;
+    int y;
+};
+struct rec_727  {
+    struct rec_726 x;
+    int y;
+};
+struct rec_728  {
+    struct rec_727 x;
+    int y;
+};
+struct rec_729  {
+    struct rec_728 x;
+    int y;
+};
+struct rec_730  {
+    struct rec_729 x;
+    int y;
+};
+struct rec_731  {
+    struct rec_730 x;
+    int y;
+};
+struct rec_732  {
+    struct rec_731 x;
+    int y;
+};
+struct rec_733  {
+    struct rec_732 x;
+    int y;
+};
+struct rec_734  {
+    struct rec_733 x;
+    int y;
+};
+struct rec_735  {
+    struct rec_734 x;
+    int y;
+};
+struct rec_736  {
+    struct rec_735 x;
+    int y;
+};
+struct rec_737  {
+    struct rec_736 x;
+    int y;
+};
+struct rec_738  {
+    struct rec_737 x;
+    int y;
+};
+struct rec_739  {
+    struct rec_738 x;
+    int y;
+};
+struct rec_740  {
+    struct rec_739 x;
+    int y;
+};
+struct rec_741  {
+    struct rec_740 x;
+    int y;
+};
+struct rec_742  {
+    struct rec_741 x;
+    int y;
+};
+struct rec_743  {
+    struct rec_742 x;
+    int y;
+};
+struct rec_744  {
+    struct rec_743 x;
+    int y;
+};
+struct rec_745  {
+    struct rec_744 x;
+    int y;
+};
+struct rec_746  {
+    struct rec_745 x;
+    int y;
+};
+struct rec_747  {
+    struct rec_746 x;
+    int y;
+};
+struct rec_748  {
+    struct rec_747 x;
+    int y;
+};
+struct rec_749  {
+    struct rec_748 x;
+    int y;
+};
+struct rec_750  {
+    struct rec_749 x;
+    int y;
+};
+struct rec_751  {
+    struct rec_750 x;
+    int y;
+};
+struct rec_752  {
+    struct rec_751 x;
+    int y;
+};
+struct rec_753  {
+    struct rec_752 x;
+    int y;
+};
+struct rec_754  {
+    struct rec_753 x;
+    int y;
+};
+struct rec_755  {
+    struct rec_754 x;
+    int y;
+};
+struct rec_756  {
+    struct rec_755 x;
+    int y;
+};
+struct rec_757  {
+    struct rec_756 x;
+    int y;
+};
+struct rec_758  {
+    struct rec_757 x;
+    int y;
+};
+struct rec_759  {
+    struct rec_758 x;
+    int y;
+};
+struct rec_760  {
+    struct rec_759 x;
+    int y;
+};
+struct rec_761  {
+    struct rec_760 x;
+    int y;
+};
+struct rec_762  {
+    struct rec_761 x;
+    int y;
+};
+struct rec_763  {
+    struct rec_762 x;
+    int y;
+};
+struct rec_764  {
+    struct rec_763 x;
+    int y;
+};
+struct rec_765  {
+    struct rec_764 x;
+    int y;
+};
+struct rec_766  {
+    struct rec_765 x;
+    int y;
+};
+struct rec_767  {
+    struct rec_766 x;
+    int y;
+};
+struct rec_768  {
+    struct rec_767 x;
+    int y;
+};
+struct rec_769  {
+    struct rec_768 x;
+    int y;
+};
+struct rec_770  {
+    struct rec_769 x;
+    int y;
+};
+struct rec_771  {
+    struct rec_770 x;
+    int y;
+};
+struct rec_772  {
+    struct rec_771 x;
+    int y;
+};
+struct rec_773  {
+    struct rec_772 x;
+    int y;
+};
+struct rec_774  {
+    struct rec_773 x;
+    int y;
+};
+struct rec_775  {
+    struct rec_774 x;
+    int y;
+};
+struct rec_776  {
+    struct rec_775 x;
+    int y;
+};
+struct rec_777  {
+    struct rec_776 x;
+    int y;
+};
+struct rec_778  {
+    struct rec_777 x;
+    int y;
+};
+struct rec_779  {
+    struct rec_778 x;
+    int y;
+};
+struct rec_780  {
+    struct rec_779 x;
+    int y;
+};
+struct rec_781  {
+    struct rec_780 x;
+    int y;
+};
+struct rec_782  {
+    struct rec_781 x;
+    int y;
+};
+struct rec_783  {
+    struct rec_782 x;
+    int y;
+};
+struct rec_784  {
+    struct rec_783 x;
+    int y;
+};
+struct rec_785  {
+    struct rec_784 x;
+    int y;
+};
+struct rec_786  {
+    struct rec_785 x;
+    int y;
+};
+struct rec_787  {
+    struct rec_786 x;
+    int y;
+};
+struct rec_788  {
+    struct rec_787 x;
+    int y;
+};
+struct rec_789  {
+    struct rec_788 x;
+    int y;
+};
+struct rec_790  {
+    struct rec_789 x;
+    int y;
+};
+struct rec_791  {
+    struct rec_790 x;
+    int y;
+};
+struct rec_792  {
+    struct rec_791 x;
+    int y;
+};
+struct rec_793  {
+    struct rec_792 x;
+    int y;
+};
+struct rec_794  {
+    struct rec_793 x;
+    int y;
+};
+struct rec_795  {
+    struct rec_794 x;
+    int y;
+};
+struct rec_796  {
+    struct rec_795 x;
+    int y;
+};
+struct rec_797  {
+    struct rec_796 x;
+    int y;
+};
+struct rec_798  {
+    struct rec_797 x;
+    int y;
+};
+struct rec_799  {
+    struct rec_798 x;
+    int y;
+};
+struct rec_800  {
+    struct rec_799 x;
+    int y;
+};
+struct rec_801  {
+    struct rec_800 x;
+    int y;
+};
+struct rec_802  {
+    struct rec_801 x;
+    int y;
+};
+struct rec_803  {
+    struct rec_802 x;
+    int y;
+};
+struct rec_804  {
+    struct rec_803 x;
+    int y;
+};
+struct rec_805  {
+    struct rec_804 x;
+    int y;
+};
+struct rec_806  {
+    struct rec_805 x;
+    int y;
+};
+struct rec_807  {
+    struct rec_806 x;
+    int y;
+};
+struct rec_808  {
+    struct rec_807 x;
+    int y;
+};
+struct rec_809  {
+    struct rec_808 x;
+    int y;
+};
+struct rec_810  {
+    struct rec_809 x;
+    int y;
+};
+struct rec_811  {
+    struct rec_810 x;
+    int y;
+};
+struct rec_812  {
+    struct rec_811 x;
+    int y;
+};
+struct rec_813  {
+    struct rec_812 x;
+    int y;
+};
+struct rec_814  {
+    struct rec_813 x;
+    int y;
+};
+struct rec_815  {
+    struct rec_814 x;
+    int y;
+};
+struct rec_816  {
+    struct rec_815 x;
+    int y;
+};
+struct rec_817  {
+    struct rec_816 x;
+    int y;
+};
+struct rec_818  {
+    struct rec_817 x;
+    int y;
+};
+struct rec_819  {
+    struct rec_818 x;
+    int y;
+};
+struct rec_820  {
+    struct rec_819 x;
+    int y;
+};
+struct rec_821  {
+    struct rec_820 x;
+    int y;
+};
+struct rec_822  {
+    struct rec_821 x;
+    int y;
+};
+struct rec_823  {
+    struct rec_822 x;
+    int y;
+};
+struct rec_824  {
+    struct rec_823 x;
+    int y;
+};
+struct rec_825  {
+    struct rec_824 x;
+    int y;
+};
+struct rec_826  {
+    struct rec_825 x;
+    int y;
+};
+struct rec_827  {
+    struct rec_826 x;
+    int y;
+};
+struct rec_828  {
+    struct rec_827 x;
+    int y;
+};
+struct rec_829  {
+    struct rec_828 x;
+    int y;
+};
+struct rec_830  {
+    struct rec_829 x;
+    int y;
+};
+struct rec_831  {
+    struct rec_830 x;
+    int y;
+};
+struct rec_832  {
+    struct rec_831 x;
+    int y;
+};
+struct rec_833  {
+    struct rec_832 x;
+    int y;
+};
+struct rec_834  {
+    struct rec_833 x;
+    int y;
+};
+struct rec_835  {
+    struct rec_834 x;
+    int y;
+};
+struct rec_836  {
+    struct rec_835 x;
+    int y;
+};
+struct rec_837  {
+    struct rec_836 x;
+    int y;
+};
+struct rec_838  {
+    struct rec_837 x;
+    int y;
+};
+struct rec_839  {
+    struct rec_838 x;
+    int y;
+};
+struct rec_840  {
+    struct rec_839 x;
+    int y;
+};
+struct rec_841  {
+    struct rec_840 x;
+    int y;
+};
+struct rec_842  {
+    struct rec_841 x;
+    int y;
+};
+struct rec_843  {
+    struct rec_842 x;
+    int y;
+};
+struct rec_844  {
+    struct rec_843 x;
+    int y;
+};
+struct rec_845  {
+    struct rec_844 x;
+    int y;
+};
+struct rec_846  {
+    struct rec_845 x;
+    int y;
+};
+struct rec_847  {
+    struct rec_846 x;
+    int y;
+};
+struct rec_848  {
+    struct rec_847 x;
+    int y;
+};
+struct rec_849  {
+    struct rec_848 x;
+    int y;
+};
+struct rec_850  {
+    struct rec_849 x;
+    int y;
+};
+struct rec_851  {
+    struct rec_850 x;
+    int y;
+};
+struct rec_852  {
+    struct rec_851 x;
+    int y;
+};
+struct rec_853  {
+    struct rec_852 x;
+    int y;
+};
+struct rec_854  {
+    struct rec_853 x;
+    int y;
+};
+struct rec_855  {
+    struct rec_854 x;
+    int y;
+};
+struct rec_856  {
+    struct rec_855 x;
+    int y;
+};
+struct rec_857  {
+    struct rec_856 x;
+    int y;
+};
+struct rec_858  {
+    struct rec_857 x;
+    int y;
+};
+struct rec_859  {
+    struct rec_858 x;
+    int y;
+};
+struct rec_860  {
+    struct rec_859 x;
+    int y;
+};
+struct rec_861  {
+    struct rec_860 x;
+    int y;
+};
+struct rec_862  {
+    struct rec_861 x;
+    int y;
+};
+struct rec_863  {
+    struct rec_862 x;
+    int y;
+};
+struct rec_864  {
+    struct rec_863 x;
+    int y;
+};
+struct rec_865  {
+    struct rec_864 x;
+    int y;
+};
+struct rec_866  {
+    struct rec_865 x;
+    int y;
+};
+struct rec_867  {
+    struct rec_866 x;
+    int y;
+};
+struct rec_868  {
+    struct rec_867 x;
+    int y;
+};
+struct rec_869  {
+    struct rec_868 x;
+    int y;
+};
+struct rec_870  {
+    struct rec_869 x;
+    int y;
+};
+struct rec_871  {
+    struct rec_870 x;
+    int y;
+};
+struct rec_872  {
+    struct rec_871 x;
+    int y;
+};
+struct rec_873  {
+    struct rec_872 x;
+    int y;
+};
+struct rec_874  {
+    struct rec_873 x;
+    int y;
+};
+struct rec_875  {
+    struct rec_874 x;
+    int y;
+};
+struct rec_876  {
+    struct rec_875 x;
+    int y;
+};
+struct rec_877  {
+    struct rec_876 x;
+    int y;
+};
+struct rec_878  {
+    struct rec_877 x;
+    int y;
+};
+struct rec_879  {
+    struct rec_878 x;
+    int y;
+};
+struct rec_880  {
+    struct rec_879 x;
+    int y;
+};
+struct rec_881  {
+    struct rec_880 x;
+    int y;
+};
+struct rec_882  {
+    struct rec_881 x;
+    int y;
+};
+struct rec_883  {
+    struct rec_882 x;
+    int y;
+};
+struct rec_884  {
+    struct rec_883 x;
+    int y;
+};
+struct rec_885  {
+    struct rec_884 x;
+    int y;
+};
+struct rec_886  {
+    struct rec_885 x;
+    int y;
+};
+struct rec_887  {
+    struct rec_886 x;
+    int y;
+};
+struct rec_888  {
+    struct rec_887 x;
+    int y;
+};
+struct rec_889  {
+    struct rec_888 x;
+    int y;
+};
+struct rec_890  {
+    struct rec_889 x;
+    int y;
+};
+struct rec_891  {
+    struct rec_890 x;
+    int y;
+};
+struct rec_892  {
+    struct rec_891 x;
+    int y;
+};
+struct rec_893  {
+    struct rec_892 x;
+    int y;
+};
+struct rec_894  {
+    struct rec_893 x;
+    int y;
+};
+struct rec_895  {
+    struct rec_894 x;
+    int y;
+};
+struct rec_896  {
+    struct rec_895 x;
+    int y;
+};
+struct rec_897  {
+    struct rec_896 x;
+    int y;
+};
+struct rec_898  {
+    struct rec_897 x;
+    int y;
+};
+struct rec_899  {
+    struct rec_898 x;
+    int y;
+};
+struct rec_900  {
+    struct rec_899 x;
+    int y;
+};
+struct rec_901  {
+    struct rec_900 x;
+    int y;
+};
+struct rec_902  {
+    struct rec_901 x;
+    int y;
+};
+struct rec_903  {
+    struct rec_902 x;
+    int y;
+};
+struct rec_904  {
+    struct rec_903 x;
+    int y;
+};
+struct rec_905  {
+    struct rec_904 x;
+    int y;
+};
+struct rec_906  {
+    struct rec_905 x;
+    int y;
+};
+struct rec_907  {
+    struct rec_906 x;
+    int y;
+};
+struct rec_908  {
+    struct rec_907 x;
+    int y;
+};
+struct rec_909  {
+    struct rec_908 x;
+    int y;
+};
+struct rec_910  {
+    struct rec_909 x;
+    int y;
+};
+struct rec_911  {
+    struct rec_910 x;
+    int y;
+};
+struct rec_912  {
+    struct rec_911 x;
+    int y;
+};
+struct rec_913  {
+    struct rec_912 x;
+    int y;
+};
+struct rec_914  {
+    struct rec_913 x;
+    int y;
+};
+struct rec_915  {
+    struct rec_914 x;
+    int y;
+};
+struct rec_916  {
+    struct rec_915 x;
+    int y;
+};
+struct rec_917  {
+    struct rec_916 x;
+    int y;
+};
+struct rec_918  {
+    struct rec_917 x;
+    int y;
+};
+struct rec_919  {
+    struct rec_918 x;
+    int y;
+};
+struct rec_920  {
+    struct rec_919 x;
+    int y;
+};
+struct rec_921  {
+    struct rec_920 x;
+    int y;
+};
+struct rec_922  {
+    struct rec_921 x;
+    int y;
+};
+struct rec_923  {
+    struct rec_922 x;
+    int y;
+};
+struct rec_924  {
+    struct rec_923 x;
+    int y;
+};
+struct rec_925  {
+    struct rec_924 x;
+    int y;
+};
+struct rec_926  {
+    struct rec_925 x;
+    int y;
+};
+struct rec_927  {
+    struct rec_926 x;
+    int y;
+};
+struct rec_928  {
+    struct rec_927 x;
+    int y;
+};
+struct rec_929  {
+    struct rec_928 x;
+    int y;
+};
+struct rec_930  {
+    struct rec_929 x;
+    int y;
+};
+struct rec_931  {
+    struct rec_930 x;
+    int y;
+};
+struct rec_932  {
+    struct rec_931 x;
+    int y;
+};
+struct rec_933  {
+    struct rec_932 x;
+    int y;
+};
+struct rec_934  {
+    struct rec_933 x;
+    int y;
+};
+struct rec_935  {
+    struct rec_934 x;
+    int y;
+};
+struct rec_936  {
+    struct rec_935 x;
+    int y;
+};
+struct rec_937  {
+    struct rec_936 x;
+    int y;
+};
+struct rec_938  {
+    struct rec_937 x;
+    int y;
+};
+struct rec_939  {
+    struct rec_938 x;
+    int y;
+};
+struct rec_940  {
+    struct rec_939 x;
+    int y;
+};
+struct rec_941  {
+    struct rec_940 x;
+    int y;
+};
+struct rec_942  {
+    struct rec_941 x;
+    int y;
+};
+struct rec_943  {
+    struct rec_942 x;
+    int y;
+};
+struct rec_944  {
+    struct rec_943 x;
+    int y;
+};
+struct rec_945  {
+    struct rec_944 x;
+    int y;
+};
+struct rec_946  {
+    struct rec_945 x;
+    int y;
+};
+struct rec_947  {
+    struct rec_946 x;
+    int y;
+};
+struct rec_948  {
+    struct rec_947 x;
+    int y;
+};
+struct rec_949  {
+    struct rec_948 x;
+    int y;
+};
+struct rec_950  {
+    struct rec_949 x;
+    int y;
+};
+struct rec_951  {
+    struct rec_950 x;
+    int y;
+};
+struct rec_952  {
+    struct rec_951 x;
+    int y;
+};
+struct rec_953  {
+    struct rec_952 x;
+    int y;
+};
+struct rec_954  {
+    struct rec_953 x;
+    int y;
+};
+struct rec_955  {
+    struct rec_954 x;
+    int y;
+};
+struct rec_956  {
+    struct rec_955 x;
+    int y;
+};
+struct rec_957  {
+    struct rec_956 x;
+    int y;
+};
+struct rec_958  {
+    struct rec_957 x;
+    int y;
+};
+struct rec_959  {
+    struct rec_958 x;
+    int y;
+};
+struct rec_960  {
+    struct rec_959 x;
+    int y;
+};
+struct rec_961  {
+    struct rec_960 x;
+    int y;
+};
+struct rec_962  {
+    struct rec_961 x;
+    int y;
+};
+struct rec_963  {
+    struct rec_962 x;
+    int y;
+};
+struct rec_964  {
+    struct rec_963 x;
+    int y;
+};
+struct rec_965  {
+    struct rec_964 x;
+    int y;
+};
+struct rec_966  {
+    struct rec_965 x;
+    int y;
+};
+struct rec_967  {
+    struct rec_966 x;
+    int y;
+};
+struct rec_968  {
+    struct rec_967 x;
+    int y;
+};
+struct rec_969  {
+    struct rec_968 x;
+    int y;
+};
+struct rec_970  {
+    struct rec_969 x;
+    int y;
+};
+struct rec_971  {
+    struct rec_970 x;
+    int y;
+};
+struct rec_972  {
+    struct rec_971 x;
+    int y;
+};
+struct rec_973  {
+    struct rec_972 x;
+    int y;
+};
+struct rec_974  {
+    struct rec_973 x;
+    int y;
+};
+struct rec_975  {
+    struct rec_974 x;
+    int y;
+};
+struct rec_976  {
+    struct rec_975 x;
+    int y;
+};
+struct rec_977  {
+    struct rec_976 x;
+    int y;
+};
+struct rec_978  {
+    struct rec_977 x;
+    int y;
+};
+struct rec_979  {
+    struct rec_978 x;
+    int y;
+};
+struct rec_980  {
+    struct rec_979 x;
+    int y;
+};
+struct rec_981  {
+    struct rec_980 x;
+    int y;
+};
+struct rec_982  {
+    struct rec_981 x;
+    int y;
+};
+struct rec_983  {
+    struct rec_982 x;
+    int y;
+};
+struct rec_984  {
+    struct rec_983 x;
+    int y;
+};
+struct rec_985  {
+    struct rec_984 x;
+    int y;
+};
+struct rec_986  {
+    struct rec_985 x;
+    int y;
+};
+struct rec_987  {
+    struct rec_986 x;
+    int y;
+};
+struct rec_988  {
+    struct rec_987 x;
+    int y;
+};
+struct rec_989  {
+    struct rec_988 x;
+    int y;
+};
+struct rec_990  {
+    struct rec_989 x;
+    int y;
+};
+struct rec_991  {
+    struct rec_990 x;
+    int y;
+};
+struct rec_992  {
+    struct rec_991 x;
+    int y;
+};
+struct rec_993  {
+    struct rec_992 x;
+    int y;
+};
+struct rec_994  {
+    struct rec_993 x;
+    int y;
+};
+struct rec_995  {
+    struct rec_994 x;
+    int y;
+};
+struct rec_996  {
+    struct rec_995 x;
+    int y;
+};
+struct rec_997  {
+    struct rec_996 x;
+    int y;
+};
+struct rec_998  {
+    struct rec_997 x;
+    int y;
+};
+struct rec_999  {
+    struct rec_998 x;
+    int y;
+};
+struct rec_1000  {
+    struct rec_999 x;
+    struct rand l;
+    int y;
+};
+
+
+int main() {
+    return 0;
+}

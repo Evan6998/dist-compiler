@@ -1,0 +1,38 @@
+//test typecheck
+
+struct Node {
+  int value;
+};
+
+typedef struct Node d0;
+
+struct Depth1 {
+  d0 *left;
+  d0 *right;
+};
+
+typedef struct Depth1 d1;
+
+struct Depth2 {
+  d1 *left;
+  d1 *right;
+};
+
+typedef struct Depth2 d2;
+
+int sum_tree_d0(d0 *tree) {
+  return tree->value;
+}
+
+int sum_tree_d1(d1 *tree) {
+  return sum_tree_d0(tree->left) + sum_tree_d0(tree->right);
+}
+
+int sum_tree(d2 *tree) {
+  return sum_tree_d1(tree->left) + sum_tree_d1(tree->right);
+}
+
+int main() {
+  d2 *dummy = NULL;
+  return sum_tree(dummy);
+}

@@ -1,0 +1,29 @@
+//test return 733334
+
+void fizzbuzz(int[] b, int n)
+{
+    for (int i = 0; i < n; i++) {
+        if (i % 3 == 0 && i % 5 == 0) 
+            b[i] = 3;
+        else if (i % 5 == 0)
+            b[i] = 2;
+        else if (i % 3 == 0)
+            b[i] = 1;
+        else b[i] = 0;
+    }
+}
+
+void sum(int* res, int[] b, int n){
+    for(int i = 0; i < n; i++){
+        *res += b[i];
+    }
+}
+
+int main() {
+    int n = 1000000;
+    int[] b = alloc_array(int, n);
+    fizzbuzz(b, n);
+    int *res = alloc(int);
+    sum(res, b, n);
+    return *res;
+}

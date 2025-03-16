@@ -1,0 +1,11 @@
+//test error
+
+typedef int foo;
+
+int main() {
+    int foo = 1;
+    int bar = 2;
+    foo * bar;
+    assert(foo * bar == 2);
+    return 0;
+}

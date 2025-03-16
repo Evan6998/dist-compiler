@@ -1,0 +1,28 @@
+//test abort
+
+typedef struct list_node* list;
+
+struct list_node {
+    int head;
+    list tail;
+};
+
+list cons(int x, list L) {
+    list M = alloc(struct list_node);
+    M->head = x;
+    M->tail = L;
+    return M;
+}
+
+int length(list L) {
+    if (L == NULL)
+        return 0;
+    else
+        return 1 + length(L->tail);
+}
+
+int main() {
+    if (length(NULL) != 0) 1/0;
+    assert(length(cons(1, cons(2, cons(3, NULL)))) != 3);
+    return 0;
+}

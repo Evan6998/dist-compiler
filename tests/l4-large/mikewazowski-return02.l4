@@ -1,0 +1,19 @@
+//test return 6000
+
+typedef int nom;
+
+struct wawa {
+    int[] wiwi;
+    bool cat;
+    bool nom;
+};
+
+int main() {
+    struct wawa* cat = alloc(struct wawa);
+    cat->cat = true;
+    cat->wiwi = alloc_array(int, 2*2);
+    if (!cat->nom) {
+        (*cat).wiwi[0] = 6000;
+    }
+    return cat->wiwi[0];
+}

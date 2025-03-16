@@ -1,0 +1,14 @@
+//test return 0
+
+struct my_struct {
+  int * x;
+  int * y;
+  int * z;
+  int * a;
+};
+
+int main() {
+  struct my_struct[] S = alloc_array(struct my_struct, 2);
+  S[1].y = alloc(int);
+  return 0;
+}

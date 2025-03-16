@@ -1,0 +1,11 @@
+//test memerror
+
+int[] f() {
+    return alloc_array(int, 1);
+}
+
+int main() {
+    int[] f_ret = f(); // OUT OF BOUNDS
+    f_ret[1] = 42;
+    return f_ret[1];
+}

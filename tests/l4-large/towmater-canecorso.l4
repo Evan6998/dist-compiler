@@ -1,0 +1,21 @@
+//test error
+
+/* this should fail because test->f2 is "large"
+   even though we're not assigning test->f2 to a variable, just
+   having it there as an expression is a no-no */
+   
+typedef struct wah s1;
+typedef struct bleh s2;
+
+struct wah {
+    int f1;
+};
+struct bleh {
+    struct wah f2;
+};
+
+int main() {
+    s2* test = alloc(s2);
+    test->f2;
+    return 0;
+}

@@ -1,0 +1,13 @@
+//test compile
+
+struct simple_struct { 
+    int* b;
+    int c;
+};
+
+int main() {
+    struct simple_struct* simp = alloc(struct simple_struct);
+    simp->c = 10;
+    simp->b = alloc(int);
+    return (simp->c);
+}

@@ -1,0 +1,28 @@
+//test div-by-zero
+
+int divide(int x, int y) {
+    return x / y;  // Causes division error if y == 0
+}
+
+int compute(int[] arr, int n) {
+    int sum = 0;
+    for (int i = 0; i < n; i++) {
+        sum += arr[i];
+    }
+
+    int divisor = sum % n;
+    return divide(100, divisor);
+}
+
+int main() {
+    int[] values = alloc_array(int, 5);
+
+    // Initialize array with values such that sum % n = 0
+    values[0] = 2;
+    values[1] = 4;
+    values[2] = 6;
+    values[3] = 8;
+    values[4] = 10;  // sum = 30, n = 5 → divisor = 30 % 5 = 0 (division by zero)
+
+    return compute(values, 5);  //Causes division error in `divide()`
+}

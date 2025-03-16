@@ -1,0 +1,15 @@
+//test div-by-zero
+
+int main() {
+    int[] x = alloc_array(int, 10);
+    int[] y = alloc_array(int, 10);
+    for (int i = 0; i < 10; i++) {
+        x[i] = i + 1;
+        y[i] = i + 1;
+    }
+    x[4] = 0;
+    for (int i = 0; i < 10; i++) {
+        y[i] / x[4];
+    }
+    return 0;
+}

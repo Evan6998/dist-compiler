@@ -1,0 +1,5 @@
+//test error
+
+int main() {
+    return *(true ? true ? true ? NULL : NULL : NULL : NULL);
+}

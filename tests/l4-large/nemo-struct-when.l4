@@ -1,0 +1,27 @@
+//test return 42
+
+struct A{
+    int a;
+    bool y;
+    int *aa;
+    bool *yy;
+    int []asl;
+};
+
+struct A* hello(struct A* a, int x){
+    a->a += x;
+    a->aa = alloc(int);
+    *(a->aa) += x;
+    return a;
+}
+
+int main(){
+    struct A* a = alloc(struct A);
+    
+    hello(a, 10);
+    hello(a, 20);
+    hello(a, 30);
+    a = hello(a, -9);
+    return a->a + *(a->aa);
+}
+

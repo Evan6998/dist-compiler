@@ -1,0 +1,9 @@
+//test memerror
+
+int main() {
+    int* s = alloc(int);
+    *s = 8;
+    int** s2 = alloc(int*);
+    **s2 = 8;
+    return 0;
+}

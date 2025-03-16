@@ -1,0 +1,13 @@
+//test typecheck
+struct Person {
+    int age;
+    int* height;
+};
+
+int main() {
+    struct Person* p = alloc(struct Person);
+    p->age = 25;
+    p->height = alloc(int);
+    *(p->height) = 180;
+    return *(p->height);
+}

@@ -1,0 +1,21 @@
+//test memerror
+
+// check default values
+
+struct error_struct {
+  int a;
+  bool b;
+  int *c;
+  int[] d;
+  struct error_struct *e;
+};
+
+int main() {
+  struct error_struct *bar = alloc(struct error_struct);
+  assert(bar->a == 0);
+  assert(!(bar->b));
+  assert(bar->c == NULL);
+  assert(bar->e == NULL);
+  assert(bar->d[0] == 0); // raise a memerror here
+  return 0;
+}

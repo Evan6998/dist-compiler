@@ -1,0 +1,8 @@
+//test return 0
+
+int main() {
+    int[] x = alloc_array(int, 0);
+    int[] y = alloc_array(int, 0);
+
+    return (x != y) ? 0 : 1;
+}

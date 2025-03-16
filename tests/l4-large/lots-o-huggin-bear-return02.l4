@@ -1,0 +1,14 @@
+//test return 1
+
+int identity(int x) {
+    return x;
+}
+
+int main() {
+    int x = 0;
+    for (int i = 1; i <= 1; i++) {
+        x += identity(i);
+    }
+    return x;
+}
+

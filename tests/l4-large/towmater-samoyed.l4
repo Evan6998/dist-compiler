@@ -1,0 +1,17 @@
+//test error
+
+/* the size of struct whee is relevant, so it needs to be
+   defined before it's used */
+   
+void foo(struct whee* arg1) {
+    arg1->x = 7;
+}
+
+struct whee { 
+    int x; 
+};
+
+int main() {
+    foo(NULL);
+    return 0;
+}

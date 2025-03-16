@@ -1,0 +1,19 @@
+//test memerror
+
+void less_than_next (int[] x, bool[] y){
+    for (int i = 0; i < 10; i++){
+        y[i] = (x[i] < x[i + 1]);
+    }
+}
+
+int main(){
+    int[] x;
+    bool[] y;
+    
+    x = alloc_array(int, 10);
+    y = alloc_array(bool, 10);
+
+    less_than_next (x, y);
+
+    return 0;
+}

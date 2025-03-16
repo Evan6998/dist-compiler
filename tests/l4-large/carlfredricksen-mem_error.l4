@@ -1,0 +1,9 @@
+//test memerror
+
+
+// consists both div-by-0 error and memrror, but must throw memerror
+int main() {
+    int **p = NULL;
+    **p = 1/0;
+    return **p;
+}

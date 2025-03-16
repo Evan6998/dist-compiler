@@ -1,0 +1,14 @@
+//test error
+//structs can only be defined once
+
+struct foo {
+    int foo;
+}
+
+struct foo {
+    int bar;
+}
+
+int main() {
+    return 0;
+}

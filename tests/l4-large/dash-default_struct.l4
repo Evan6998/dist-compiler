@@ -1,0 +1,24 @@
+//test return 0
+
+typedef int i;
+
+struct s {
+    i i;
+    i *ip;
+};
+
+int main () {
+    i *n = alloc(i);
+    i **p = alloc(i*);
+    *p = alloc(i);
+    i **np = alloc(i*);
+    struct s *s = alloc(struct s);
+
+    assert(*n == 0);
+    assert(**p == 0);
+    assert(*np == NULL);
+    assert(s->i == 0);
+    assert(s->ip == NULL);
+
+    return 0;
+}

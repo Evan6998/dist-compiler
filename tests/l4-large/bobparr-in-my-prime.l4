@@ -1,0 +1,29 @@
+//test return 12
+
+// (n^2-1)! / (n!)^n is not an integer iff n is prime or n = 4
+
+int main() {
+    int N = 500;
+    bool[] not_prime = alloc_array(bool, N);
+    not_prime[0] = true;
+    not_prime[1] = true;
+    // generate composites
+    for (int i = 2; i < N; i++) {
+        if (!not_prime[i]) {
+            for (int j = 2*i; j < N; j += i) {
+                not_prime[j] = true;
+            }
+        }
+    }
+    assert(not_prime[4]);
+   
+    int n = 15;
+    int x = 1;
+    while (n > 3) {
+        x *= n * (n-1) * (n-2) * (n-3);
+        x /= 24;
+        n -= 4;
+    }
+    x *= 3 * 2 * 1;
+    return x % 24;
+}

@@ -1,0 +1,33 @@
+//test return 6
+struct coordinate
+{
+    int x;
+    int y;
+    int z;
+    int[] w;
+    bool a;
+};
+
+struct coordinate* help()
+{
+    struct coordinate *c;
+    c = alloc(struct coordinate);
+    c->x = 1;
+    c->y = 2;
+    c->z = 3;
+    c->w = alloc_array(int, 4);
+    c->w[0] = 4;
+    c->w[1] = 5;
+    c->w[2] = 6;
+    c->w[3] = 7;
+    c->a = true;
+    return c;
+}
+
+int main()
+{
+    struct coordinate *c;
+    c = alloc(struct coordinate);
+    c = help();
+    return c->w[2];
+}

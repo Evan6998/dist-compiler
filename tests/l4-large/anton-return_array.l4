@@ -1,0 +1,16 @@
+//test return 90
+
+int main() {
+    int[] x = alloc_array(int, 10);
+    int[] y = alloc_array(int, 10);
+    for (int i = 0; i < 10; i++) {
+        x[i] = i;
+        y[i] = i;
+    }
+    int accum = 0;
+    for (int i = 0; i < 10; i++) {
+        accum += x[i];
+        accum += y[i];
+    }
+    return accum;
+}

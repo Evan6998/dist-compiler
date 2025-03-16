@@ -1,0 +1,21 @@
+//test abort
+int main() {
+    int[] a = alloc_array(int, 64);
+    int[] b = alloc_array(int, 64);
+    int[] c = alloc_array(int, 64);
+
+    a[0] = 88;
+    a[63] += a[0];
+
+    b[0] = 99;
+    b[63] += 99;
+
+    c[0] = a[0] + b[0];
+    c[63] += a[0] + b[0];
+
+    assert(a[0] == a[63]);
+    assert(b[0] == b[63]);
+    assert(c[0] != c[63]);
+
+    return 0;
+}

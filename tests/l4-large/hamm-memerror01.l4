@@ -1,0 +1,8 @@
+//test memerror
+
+int main () {
+  int *p = NULL;
+
+  int c = *p;
+  return c;
+}

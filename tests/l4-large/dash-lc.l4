@@ -1,0 +1,91 @@
+//test typecheck
+
+lam_term *make_var(int v) {
+    lam_term *t = alloc(lam_term);
+    t->kind = 0;
+    t->var = alloc(int);
+    *(t->var) = v;
+    t->func = NULL;
+    t->application = NULL;
+    return t;
+}
+
+lam_term *make_lam(int var, lam_term *body) {
+    lam_term *t = alloc(lam_term);
+    t->kind = 1;
+    t->var = NULL;
+    t->func = alloc(lam);
+    t->func->var = var;
+    t->func->body = body;
+    t->application = NULL;
+    return t;
+}
+
+lam_term *make_app(lam_term *op1, lam_term *op2) {
+    lam_term *t = alloc(lam_term);
+    t->kind = 2;
+    t->var = NULL;
+    t->func = NULL;
+    t->application = alloc(app);
+    t->application->op1 = op1;
+    t->application->op2 = op2;
+    return t;
+}
+
+lam_term *encode_pair(lam_term *l, lam_term *r) {
+    // Assume fresh variables: f = 0
+    int f = 0;
+
+    lam_term *f_var = make_var(f);
+
+    lam_term *app_f_l = make_app(f_var, l);
+    lam_term *app_f_l_r = make_app(app_f_l, r);
+
+    return make_lam(f, app_f_l_r);
+}
+
+lam_term *fst(lam_term *pair) {
+    int p = 1;
+    int x = 2;
+    int y = 3;
+
+    lam_term *x_var = make_var(x);
+    lam_term *inner_lam_y = make_lam(y, x_var);
+    lam_term *inner_lam_x_y = make_lam(x, inner_lam_y);
+
+    lam_term *p_var = make_var(p);
+    lam_term *app_p_inner = make_app(p_var, inner_lam_x_y);
+
+    return make_lam(p, app_p_inner);
+}
+
+lam_term *snd(lam_term *pair) {
+    int p = 4;
+    int x = 5;
+    int y = 6;
+
+    lam_term *y_var = make_var(y);
+    lam_term *inner_lam_y = make_lam(y, y_var);
+    lam_term *inner_lam_x_y = make_lam(x, inner_lam_y);
+
+    lam_term *p_var = make_var(p);
+    lam_term *app_p_inner = make_app(p_var, inner_lam_x_y);
+
+    return make_lam(p, app_p_inner);
+}
+
+
+int main() {
+    lam_term *x = make_var(1);
+    lam_term *lamy_x = make_lam(2, x);
+    lam_term *lamx_y_x = make_lam (1, lamy_x);
+
+    lam_term *y = make_var (2);
+    lam_term *lamx_y = make_lam(1, y);
+    lam_term *lamy_x_y = make_lam (2, lamx_y);
+
+    lam_term *pair = encode_pair (lamy_x_y, lamx_y_x);
+    assert(term_equal (beta_reduce(fst(pair)), lamy_x_y));
+    assert(term_equal (beta_reduce(snd(pair)), lamx_y_x));
+    return 0;
+}

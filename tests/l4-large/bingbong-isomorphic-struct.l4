@@ -1,0 +1,24 @@
+//test error
+
+struct my_struct1 {
+  int a;
+  int b;
+};
+
+struct my_struct2 {
+  int a;
+  int b;
+};
+
+int main() {
+  struct my_struct1* x = alloc(struct my_struct1);
+  x->a = 5;
+  x->b = 8;
+  struct my_struct2* y = alloc(struct my_struct2);
+  y->a = 5;
+  y->b = 8;
+  bool b = x == y;
+  return 0;
+}
+
+

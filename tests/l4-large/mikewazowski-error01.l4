@@ -1,0 +1,13 @@
+//test error
+
+struct cat {
+    bool meow;
+    struct cat parent;
+};
+
+typedef struct cat kitten;
+
+int main() {
+    struct cat* laila = NULL;
+    return 0;
+}

@@ -1,0 +1,16 @@
+//test compile
+
+
+struct Struct5 {
+    int value;
+};
+
+
+int main() {
+
+    struct Struct5[] x = alloc_array(struct Struct5, 10);
+
+    x[0].value = 3;
+
+    return x[0].value;
+}

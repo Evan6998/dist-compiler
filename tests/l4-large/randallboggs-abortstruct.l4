@@ -1,0 +1,15 @@
+//test abort
+//Testing program abort with struct values
+
+struct programtest {
+    int *checkval;
+    bool *checkbool;
+};
+
+typedef struct programtest *hola;
+int main() {
+    hola holastruct = alloc(struct programtest);
+    holastruct->checkval = NULL;
+    assert(holastruct->checkval != NULL);
+    return 5;
+}

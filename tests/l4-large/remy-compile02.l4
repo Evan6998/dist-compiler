@@ -1,0 +1,20 @@
+//test compile
+
+struct remy {
+    int year;
+};
+
+struct remy2 {
+    int year;
+};
+
+int main() {
+    struct remy *r1;
+    struct remy2 *r2;
+    r1 = alloc(struct remy);
+    r2 = alloc(struct remy2);
+    r1->year = 2020;
+    r2->year = 2021;
+
+    return r1->year + r2->year;
+}

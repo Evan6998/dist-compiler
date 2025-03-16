@@ -1,0 +1,13 @@
+//test typecheck
+struct my_struct {
+    int a;
+};
+
+typedef struct my_struct S;
+int main(){
+    int t = 10;
+    S* s = alloc(S);
+    (*s).a = t * t;
+
+    return 0;
+}

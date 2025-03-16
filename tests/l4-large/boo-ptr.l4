@@ -1,0 +1,15 @@
+//test abort
+
+int main(){
+    int* a = alloc(int);
+    int* b = a;
+
+    assert(a == b);
+
+    int[] c = alloc_array(int, 0);
+    int[] d = alloc_array(int, 0);
+
+    assert(c == d); // Should cause an abort
+
+    return 0;
+}

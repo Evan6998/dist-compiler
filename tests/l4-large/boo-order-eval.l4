@@ -1,0 +1,10 @@
+//test div-by-zero
+
+void f(int x, int y) {
+}
+
+int main() {
+    int* null_ptr = NULL;
+    f(1/0, *null_ptr);
+    return -1;
+}

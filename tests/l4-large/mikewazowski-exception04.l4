@@ -1,0 +1,16 @@
+//test div-by-zero
+
+typedef int romaromama;
+
+int main() {
+    int***** p = alloc(int****);
+    *p = alloc(int***);
+    *(*p) = alloc(int**);
+    ***p = alloc(int*);
+    ****p = alloc(int);
+    *****p = 0;
+    romaromama * q;
+    q = alloc(int);
+    *q = 1;
+    return (*q)/(*****p);
+}

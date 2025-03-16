@@ -1,0 +1,33 @@
+//test return 39782736
+
+// Group heimlich from compilers fall 2038
+// estimation of bitcoin's price in our timeline
+
+int main() {
+    int start_yr = 2024;
+    int end_yr = 2038;
+    int start_px = 81666;
+    int end_px;
+
+    int[][] pnls = alloc_array(int[], 15);
+
+    for (int yr = start_yr; yr <= end_yr; yr++) {
+        pnls[yr-start_yr] = alloc_array(int, 12);
+        for (int mt = 0; mt <= 11; mt++) {
+            if (mt >= 2) {
+                pnls[yr-start_yr][mt] = 1001 * (pnls[yr-start_yr][mt-1] / 97) * pnls[yr-start_yr][mt-2] / 1000;
+            } else {
+                pnls[yr-start_yr][mt] = 1000;
+            }
+        }
+    }
+    
+    end_px = start_px;
+    for (int yr = start_yr; yr <= end_yr; yr++) {
+        for (int mt = 0; mt <= 11; mt++) {
+            end_px += pnls[yr-start_yr][mt];
+        }
+    }
+
+    return end_px;
+}

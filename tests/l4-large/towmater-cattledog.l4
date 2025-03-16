@@ -1,0 +1,15 @@
+//test memerror
+
+void foo(struct whee* arg1) {
+    int* x = NULL;
+    *x = 2;
+}
+
+struct whee { 
+    int x; 
+};
+
+int main() {
+    foo(NULL);
+    return 0;
+}

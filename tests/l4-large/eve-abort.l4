@@ -1,0 +1,7 @@
+//test abort
+
+int main () {
+   int[] a = alloc_array(int, 10);
+   assert(a[0] == 20);
+   return (a[2]);
+}

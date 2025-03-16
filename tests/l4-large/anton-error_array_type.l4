@@ -1,0 +1,9 @@
+//test error
+
+int main() {
+    bool[] x = alloc_array(int, 10);
+
+    x[5] = true;
+    x[2] = false;
+    return 0;
+}

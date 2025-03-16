@@ -1,0 +1,21 @@
+//test compile
+
+typedef int size_t;
+
+struct long {
+    int one;
+    int two;
+};
+
+struct double;
+
+typedef struct long long;
+
+int main() {
+    int short = 0;
+    short * short;
+    long * byte;
+    struct double * single;
+    size_t * i;
+    return 0;
+}

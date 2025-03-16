@@ -1,0 +1,12 @@
+//test return 100
+struct Point {
+    int x;
+    int y;
+};
+
+int main() {
+    struct Point* p = alloc(struct Point);
+    p->x = 50;
+    p->y = 100;
+    return p->y;
+}

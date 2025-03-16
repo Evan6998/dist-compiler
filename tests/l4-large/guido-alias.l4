@@ -1,0 +1,9 @@
+//test div-by-zero
+
+int main() {
+    int *a = alloc(int);
+    int *b = a;
+    *a = 1;
+    *b = 0;
+    return *a / *b;
+}

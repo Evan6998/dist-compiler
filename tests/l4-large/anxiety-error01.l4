@@ -1,0 +1,9 @@
+//test error
+// declaration of struct node but no definition before accessing field
+
+struct node;
+int main() {
+    node *n = alloc(node);
+    n->val = 11;
+    return 1;
+}

@@ -1,0 +1,22 @@
+//test return 2
+
+typedef int* foo;
+typedef bool* boo;
+
+typedef boo* boof;
+
+
+int main(){
+
+    bool x = false;
+
+    boo ptrptr = alloc(bool);
+    *ptrptr = x;
+
+    boof ptrptrptrnew = alloc(boo);
+
+    *ptrptrptrnew = ptrptr;
+
+    return 2;
+
+}

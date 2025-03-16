@@ -1,0 +1,13 @@
+//test return 1
+
+struct s {
+    int a;
+};
+
+int main() {
+    struct s* first = alloc(struct s);
+
+    (*first).a = 1;
+
+    return (*first).a;
+}

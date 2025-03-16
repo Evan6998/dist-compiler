@@ -1,0 +1,15 @@
+//test memerror
+
+int add_points (int* x, int* y){
+    return *x + *y;
+}
+
+int main()
+{
+    int* x;
+    int* y;
+    y = alloc(int);
+    *y = 5;
+    x = NULL;
+    return add_points(x, y);
+}

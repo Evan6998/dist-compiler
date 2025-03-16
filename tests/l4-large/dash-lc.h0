@@ -1,0 +1,26 @@
+struct lam_term_struct;
+typedef struct lam_term_struct lam_term;
+
+struct lam_struct {
+    int var;
+    lam_term *body;
+};
+typedef struct lam_struct lam;
+struct app_struct {
+    lam_term *op1;
+    lam_term *op2;
+};
+
+typedef struct app_struct app;
+struct lam_term_struct {
+    int kind;
+    int *var;
+    lam *func;
+    app *application;
+};
+
+lam_term *whnf (lam_term *term);
+
+lam_term *beta_reduce (lam_term *term);
+
+bool term_equal (lam_term *term1, lam_term *term2);

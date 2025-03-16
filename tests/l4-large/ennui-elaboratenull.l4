@@ -1,0 +1,11 @@
+//test memerror
+
+int main() {
+	int* ptr = NULL;
+	if (1 > 2 && ptr != alloc(int)) {
+	   ptr = alloc(int);
+	} else if (false) {
+	   *ptr = *alloc(int);
+	}	
+	return *ptr;
+}

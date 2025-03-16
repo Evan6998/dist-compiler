@@ -1,0 +1,26 @@
+//test div-by-zero
+
+typedef struct list_node node;
+
+struct list_node {
+    int value;
+    node* next;
+};
+
+int main() {
+    node* node1 = alloc(node);
+    (*node1).value = 122;
+    (*node1).next = alloc(node);
+    node1->next->value = 150;
+    node1->next->next = alloc(node);
+
+    node* curr = node1;
+
+    while (true) {
+        int z = curr->value * 3;
+        int x = 4 / z;
+        curr = curr->next;
+    }
+
+    return 0;
+}

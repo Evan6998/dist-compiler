@@ -1,0 +1,13 @@
+//test memerror
+
+/* When we see *(exp1) = exp2, we execute it by:
+   1. Evaluating exp1
+   2. Evaluating exp2
+   3. Dereferencing the value of exp1 and setting it equal to the value of exp2 */
+
+int main() {
+    int **woof = NULL;
+    **woof = 1/0;
+
+    return **woof;
+}

@@ -1,0 +1,12 @@
+//test return 0
+
+int main() {
+    int[] woof = alloc_array(int, 3);
+    int bark = 0;
+    woof[0];
+    woof[0] += 1;
+    int* ruff = alloc(int);
+    *ruff = 122;
+    int x = *ruff;
+    return bark;
+}

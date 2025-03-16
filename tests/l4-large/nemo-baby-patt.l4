@@ -1,0 +1,13 @@
+//test memerror
+
+int main(){
+  int *****p = alloc(int ****);
+  int *****q = alloc(int ****);
+  if (p != q){
+    return *****p + *****q;
+  }else{
+    return 1 / 0;
+  }
+    *****p + *****q / *****p + 12;
+}
+

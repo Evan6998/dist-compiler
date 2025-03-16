@@ -1,0 +1,37 @@
+//test memerror
+// Accessing next of placeholder tail
+
+struct node {
+  struct node* next;
+  int val;
+};
+
+struct linked_list {
+  struct node* head;
+  struct node* tail;
+};
+
+typedef struct node node_t;
+typedef struct linked_list linked_list_t;
+
+linked_list_t* new() {
+  linked_list_t* list = alloc(linked_list_t);
+  node_t* head;
+  node_t* tail;
+
+  // Creating placeholder head and tail nodes
+  head = alloc(node_t);
+  tail = alloc(node_t);
+  head->next = tail;
+  list->head = head;
+  list->tail = tail;
+  return list;
+}
+
+int main() {
+  linked_list_t* list = new();
+
+  node_t* bad_access = list->tail->next->next->next->next->next;
+
+  return 0;
+}

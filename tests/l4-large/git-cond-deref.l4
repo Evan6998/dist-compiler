@@ -1,0 +1,12 @@
+//test div-by-zero
+
+int* what_to_deref(int** first, int** second) {
+    return *(*first == *second ? first : second);
+}
+
+int main() {
+    int** first = alloc(int*);
+    *first = alloc(int);
+    int** second = first;
+    return 1 / *what_to_deref(first, second);
+}

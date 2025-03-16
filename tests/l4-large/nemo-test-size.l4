@@ -1,0 +1,19 @@
+//test error
+
+struct B;
+
+struct A {
+    int b;
+    struct B bb;
+};
+
+struct B {
+    int a;
+    struct A aa;
+    struct B *bb;
+};
+
+int main(){
+    return 0;
+}
+

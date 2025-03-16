@@ -1,0 +1,17 @@
+//test div-by-zero
+
+void update_divide (int* x, int* y) {
+    *x = *x / *y;
+}
+
+int main()
+{
+    int* a;
+    int* b;
+
+    a = alloc(int);
+    b = alloc(int);
+    update_divide(a, b);
+
+    return 0;
+}

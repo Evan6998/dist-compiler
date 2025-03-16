@@ -1,0 +1,28 @@
+//test return 36
+
+struct node {
+    int* value;
+    struct node* next;
+};
+
+typedef struct node* node_t;
+
+int main() {
+    node_t head = alloc(struct node);
+    node_t curr = head;
+    for(int i = 0; i < 10; i++) {
+        (*curr).value = alloc(int);
+        *(curr->value) = i+1;
+        node_t next = alloc(struct node);
+        curr->next = next;
+        curr = next;
+    }
+
+    int x = 0;
+    node_t c = head;
+    while (x < 33) {
+        x += *(c->value);
+        c = c->next;
+    }
+    return x;
+}

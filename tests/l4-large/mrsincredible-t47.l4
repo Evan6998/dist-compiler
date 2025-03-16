@@ -1,0 +1,12 @@
+//test compile
+int main() {
+    int*[] pa = alloc_array(int*, 10);
+    int i = 0;
+    while (i < 3) {
+        pa[i] = alloc(int);
+        *pa[i] = i * 10;
+        i += 1;
+    }
+    int sum = *pa[0] + *pa[1] + *pa[2];
+    return sum;
+}

@@ -1,0 +1,15 @@
+//test typecheck
+
+int main() {
+  bool[] arr = alloc_array(bool, 100);
+  for (int i = 0; i < 1000; i++) {
+    int idx = rand(i, 0, 99);
+    arr[idx] = true;
+  }
+  bool res = true;
+  for (int i = 0; i < 100; i++) {
+    res = res && arr[i];
+  }
+  if (res) return 1;
+  return 0;
+}

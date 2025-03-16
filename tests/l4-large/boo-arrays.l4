@@ -1,0 +1,21 @@
+//test return 0
+
+struct bar {
+    int[] arr;
+};
+
+struct bar2 {
+    int[] arr;
+};
+
+int main () {
+    struct bar* y = alloc(struct bar);
+    struct bar2* z = alloc(struct bar2);
+    
+    int[] arr = alloc_array(int, 0);
+
+    assert(y->arr == z->arr);
+    assert(y->arr != arr);
+    
+    return 0;
+}

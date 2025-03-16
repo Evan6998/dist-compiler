@@ -1,0 +1,11 @@
+//test typecheck
+
+struct foo {
+    int foo;
+    struct fum* fi;
+};
+
+int main() {
+    struct fum* fi = NULL;
+    return 0;
+}

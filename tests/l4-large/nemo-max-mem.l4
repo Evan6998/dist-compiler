@@ -1,0 +1,17 @@
+//test memerror
+
+// I hope one day this test case returns zero.
+// You could achieve that (maybe) with garbage collection
+
+int main(){
+
+    int []arr = alloc_array(int, 1);
+    int o_my_lord_saviour_dont_optimise_me = 0;
+    for(int i = 0; i < 1000; i++){
+        arr = alloc_array(int, 2147483647);
+        o_my_lord_saviour_dont_optimise_me += arr[i];
+    }
+
+    return o_my_lord_saviour_dont_optimise_me;
+}
+

@@ -1,0 +1,15 @@
+//test abort
+//Assert statement utilizing array values
+
+struct arrstruct {
+    int[] hola;
+};
+
+int main() {
+    struct arrstruct *megusta; 
+    megusta = alloc(struct arrstruct);
+    megusta->hola = alloc_array(int, 5);
+    megusta->hola[3] = 3;
+    assert(megusta->hola[3] == 2);
+    return 5;
+}

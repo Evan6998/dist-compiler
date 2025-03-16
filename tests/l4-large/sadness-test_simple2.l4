@@ -1,0 +1,21 @@
+//test return 10
+
+struct a {
+	bool b;
+	bool c;
+	int d;
+    int[] e;
+};
+
+int main() {
+	struct a[] b = alloc_array(struct a, 100);
+
+    for (int i = 0; i < 100; i++) {
+        b[i].b = true;
+        b[i].c = false;
+        b[i].d = 10;
+        b[i].e = alloc_array(int, 100);
+    }
+
+    return b[50].d;
+}

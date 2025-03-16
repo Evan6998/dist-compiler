@@ -1,0 +1,142 @@
+//test return 4006872;
+
+// If you found this years in the future, I'm sorry
+
+int[] generate(int word) {
+    int[] w = alloc_array(int, 7);
+    if (word == 0) {
+        // i m a g i n e
+        // 105 109 97 103 105 110 101
+        w[0] = 105;
+        w[1] = 109;
+        w[2] = 97;
+        w[3] = 103;
+        w[4] = 105;
+        w[5] = 110;
+        w[6] = 101;
+    }
+    else if (word == 1) {
+        // i f
+        // 105 102
+        w[0] = 105;
+        w[1] = 102;
+    }
+    else if (word == 2) {
+        // n i n j a
+        // 110 105 110 106 97
+        w[0] = 110;
+        w[1] = 105;
+        w[2] = 110;
+        w[3] = 106;
+        w[4] = 97;
+    }
+    else if (word == 3) {
+        // g o t
+        // 103 111 116
+        w[0] = 103;
+        w[1] = 111;
+        w[2] = 116;
+    }
+    else if (word == 4) {
+        // a
+        // 97
+        w[0] = 97;
+    }
+    else if (word == 5) {
+        // l o w
+        // 108 111 119
+        w[0] = 108;
+        w[1] = 111;
+        w[2] = 119;
+    }
+    else if (word == 6) {
+        // t a p e r
+        // 116 97 112 101 114
+        w[0] = 116;
+        w[1] = 97;
+        w[2] = 112;
+        w[3] = 101;
+        w[4] = 114;
+    }
+    else {
+        // f a d e
+        // 102 97 100 101
+        w[0] = 102;
+        w[1] = 97;
+        w[2] = 100;
+        w[3] = 101;
+    }
+    return w;
+}
+
+bool check_word(int[] w, int word) {
+    if (word == 0) {
+        // i m a g i n e -> 105 109 97 103 105 110 101
+        return w[0] == 105 && w[1] == 109 && w[2] == 97 && w[3] == 103 && w[4] == 105 && w[5] == 110 && w[6] == 101;
+    }
+    else if (word == 1) {
+        // i f -> 105 102
+        return w[0] == 105 && w[1] == 102;
+    }
+    else if (word == 2) {
+        // n i n j a -> 110 105 110 106 97
+        return w[0] == 110 && w[1] == 105 && w[2] == 110 && w[3] == 106 && w[4] == 97;
+    }
+    else if (word == 3) {
+        // g o t -> 103 111 116
+        return w[0] == 103 && w[1] == 111 && w[2] == 116;
+    }
+    else if (word == 4) {
+        // a -> 97
+        return w[0] == 97;
+    }
+    else if (word == 5) {
+        // l o w -> 108 111 119
+        return w[0] == 108 && w[1] == 111 && w[2] == 119;
+    }
+    else if (word == 6) {
+        // t a p e r -> 116 97 112 101 114
+        return w[0] == 116 && w[1] == 97 && w[2] == 112 && w[3] == 101 && w[4] == 114;
+    }
+    else if (word == 7) {
+        // f a d e -> 102 97 100 101
+        return w[0] == 102 && w[1] == 97 && w[2] == 100 && w[3] == 101;
+    }
+    return false;
+}
+
+int main() {
+    // M A S S I V E -> 77 65 83 83 73 86 69
+    int seed = 77 * 65 * 83 * 83 * 73 * 86 * 69;
+
+    int iterations = 0;
+    int similarities = 0;
+    while (true) {
+        iterations++;
+
+        int[][] sentence = alloc_array(int[], 8);
+        for (int i = 0; i < 8; i++) {
+            int a = (((seed / 7) - (3 * seed - i)) + i - 1) % 8;
+            a = a < 0 ? -a : a;
+            sentence[i] = generate(a);
+
+            seed -= (i + 1);
+            seed *= 287569127;
+            seed += 813759815;
+        }
+
+        int similarity = 0;
+        for (int i = 0; i < 8; i++) {
+            similarity += check_word(sentence[i], i) ? 1 : 0;
+        }
+
+        if (similarity >= 7) {
+            similarities++;
+        }
+
+        if (similarities >= 10) {
+            return iterations;
+        }
+    }
+    return -1;
+}

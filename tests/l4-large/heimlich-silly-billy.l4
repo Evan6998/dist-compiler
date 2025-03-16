@@ -1,0 +1,16 @@
+//test return 1337
+
+// Group heimlich from compilers fall 2038
+// idk, it's just silly
+
+typedef int a;
+typedef a b;
+
+int main() {
+    a*bb;
+    b*aa;
+    bb = alloc(b);
+    aa = alloc(a);
+    for (*aa = 0; *aa < 7; *aa += 1) for (*bb = 0; *bb < 191; *bb += 1) {}
+    return *aa**bb;
+}

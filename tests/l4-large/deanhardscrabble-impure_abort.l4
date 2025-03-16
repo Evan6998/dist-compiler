@@ -1,0 +1,14 @@
+//test abort
+
+
+int f(int x) {
+    assert(x != 3);
+    return x;
+}
+int main() {
+    int[] arr = alloc_array(int, 25);
+    for(int i = 0; i < 25; i ++){
+        arr[f(i)] = 0;
+    }
+    return 0;
+}

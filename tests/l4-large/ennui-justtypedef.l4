@@ -1,0 +1,11 @@
+//test error
+
+struct int {
+  int p1;
+  int p2;  
+};
+
+int main() {
+	struct int* bigint = alloc(struct int);
+	return bigint->p1 + bigint->p2;
+}

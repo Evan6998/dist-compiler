@@ -1,0 +1,19 @@
+//test return 6s
+struct one {
+    int x;
+    int y;
+};
+
+struct two {
+    struct one* o;
+    int z;
+};
+
+int main() {
+    struct two* t = alloc(struct two);
+    t->o = alloc(struct one);
+    t->o->x = 1;
+    t->o->y = 2;
+    t->z = 3;
+    return t->o->x + t->o->y + t->z;
+}

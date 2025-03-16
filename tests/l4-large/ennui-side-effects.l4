@@ -1,0 +1,15 @@
+//test return 4
+
+int f(int* x) {
+  *x += 1;
+  return 1;
+}
+
+int main() {
+	int[] A = alloc_array(int, 4);
+	int* x = alloc(int);
+	A[f(x)] += 4;
+	assert(*x == 1);
+	assert(A[1] == 4);
+	return 4;
+}

@@ -1,0 +1,7 @@
+//test memerror
+int main() {
+    int[] arr = alloc_array(int, 2);
+    arr[0] = 1;
+    arr[1] = 2;
+    return arr[5]; // Out-of-bounds access
+}

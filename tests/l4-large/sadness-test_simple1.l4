@@ -1,0 +1,14 @@
+//test return 1
+
+int main () {
+	bool *p = alloc(bool);
+	*p = true;
+	bool *q = p;
+	*q = false;
+	if (p==q) {
+		return 1;
+	}
+	else {
+		return 0;
+	}
+}

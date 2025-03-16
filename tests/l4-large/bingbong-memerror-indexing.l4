@@ -1,0 +1,20 @@
+//test memerror
+int foo(int* i) {
+    if (*i == -3) {
+        assert(false);
+    }
+
+    int old_i = *i;
+    *i -= 2; //should be -1
+    return old_i;
+}
+
+int main() {
+    int[] a = alloc_array(int, 10);
+    int* i = alloc(int);
+    *i = 1;
+
+    a[foo(i)] += a[foo(i)];
+    // a[foo(i)] = a[foo(i)] + a[foo(i)]; triggers abort
+    return 0;
+}

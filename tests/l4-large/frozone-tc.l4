@@ -1,0 +1,20 @@
+//test typecheck
+
+struct structname;
+typedef struct structname chung;
+typedef int hello;
+
+struct structname {
+    int x;
+};
+
+int main() {
+    hello* hi;
+    chung* bye = alloc(chung);
+    hello*[] nihao = alloc_array(hello*, 10);
+    hello** hola;
+    bye->x;
+    (*bye).x;
+
+    return 0;
+}

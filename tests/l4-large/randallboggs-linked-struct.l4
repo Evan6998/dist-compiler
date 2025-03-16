@@ -1,0 +1,18 @@
+//test return 5
+//Lil chill programski using linked lists
+
+struct linkedlist {
+    int val;
+    struct linkedlist *next;
+};
+
+int main() {
+    struct linkedlist *list = alloc(struct linkedlist);
+    list->val = 0;
+    list->next = alloc(struct linkedlist);
+    list->next->val = 1;
+    list->next->next = alloc(struct linkedlist);
+    list->next->next->val = 5;
+    list->next->next->next = NULL;
+    return list->next->next->val;
+}

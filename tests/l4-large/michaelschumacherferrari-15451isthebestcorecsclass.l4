@@ -1,0 +1,114 @@
+//test return 55
+
+/*
+foxes for the win ------------------------
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣯⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⣠⣶⠀⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠹⠿⠿⠿⠿⠿⠟⣠⣾⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⡇⣾⡆⣿⣿⡿⣛⠻⣷⣶⣄⡀⠙⢿⠀⠿⠿⠿⠿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣆⢿⣧⣀⣠⣾⣿⣿⣿⣿⣤⣶⣾⣿⣿⣷⠀⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣇⢹⣿⣿⣆⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠀⣾⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⢻⣿⣿⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠛⣠⣾⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡀⢻⣿⡇⣿⣿⣿⣿⣿⣿⣿⠟⠋⣠⣾⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⣿⡇⣿⣿⣿⣿⣿⣿⣿⠀⣾⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⣰⣿⡇⣼⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⡇⣴⣿⣿⡟⣸⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⡇⣽⣿⣿⠇⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⡇⢽⣿⡟⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⢻⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⡇⢿⣿⠇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⡄⢻⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⢿⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣆⠹⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⢿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⠿⠿⠋⠉⠀⠀⠛⠛⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿
+⣿⣿⡿⠟⣉⣴⣶⣾⣿⣿⣿⣿⣧⠀⣶⣦⣄⡀⠀⠻⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿
+⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣶⣄⠙⢿⣿⣿⣿⣿⣿⠀⣿⣿
+⣿⣿⣄⠹⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣷⣄⠙⣿⣿⣿⣿⠀⣿⣿
+⣿⣿⣿⣦⠀⠻⣿⣿⣿⣿⣿⣿⠃⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣿⣿⠇⣰⣿⣿
+⣿⣿⣿⣿⣿⣦⣄⠙⠿⣿⣿⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⣴⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣶⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣤⣾⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+https://emojicombos.com/fox-ascii-art
+Pseudocode from lecture 6 of https://www.cs.cmu.edu/~15451-f24/schedule.html
+- Tanisha Saxena <tsaxena@> 10:59:59pm, March 10th 2025, 15451 TA :)
+- Jack Wu <jackwu@>
+*/
+
+struct st_SegTree
+{
+    int len;
+    int[] tree;
+};
+
+typedef struct st_SegTree* SegTree;
+
+SegTree initialze(int size)
+{
+    int[] ret = alloc_array(int, 2*size);
+    for (int i = 0; i < 2*size; i++){
+        ret[i] = 0;
+    }
+    SegTree ret_seg = alloc(struct st_SegTree);
+    ret_seg->tree = ret;
+    ret_seg->len = size;
+    return ret_seg;
+}
+
+int left(int u) { return (2 * u + 1); }
+int right(int u) { return (2 * u + 2); }
+int parent(int u) { return ((u - 1) / 2); }
+
+int combine(int a, int b)
+{
+    return a+b;
+}
+
+void assign(int i, int x, SegTree st)
+{
+    int node = i + st->len - 1;
+    st->tree[node] = x;
+    while (node > 0)
+    {
+        node = parent(node);
+        st->tree[node] = combine(st->tree[left(node)], st->tree[right(node)]);
+    }
+}
+
+int rangeQueryHelp(int node, int i, int j, int L, int R, SegTree st)
+{
+    if (i == j)
+        return 0;
+    if (i <= L && R <= j)
+        return st->tree[node];
+
+    int mid = (L + R) / 2;
+    if (i >= mid)
+        return rangeQueryHelp(right(node), i, j, mid, R, st);
+    else if (j <= mid)
+        return rangeQueryHelp(left(node), i, j, L, mid, st);
+    else
+    {
+        int le = rangeQueryHelp(left(node), i, j, L, mid, st);
+        int ri = rangeQueryHelp(right(node), i, j, mid, R, st);
+        return combine(le, ri);
+    }
+}
+
+
+int rangeQuery(int i, int j, SegTree st)
+{
+    return rangeQueryHelp(0, i, j, 0, st->len, st);
+}
+
+int main()
+{
+    int len = 10;
+    SegTree st = initialze(len);
+    
+    for (int i_love_451 = 1; i_love_451 <= len; i_love_451++){
+        assign(i_love_451-1, i_love_451, st);
+        assert(rangeQuery(0, len, st) == (i_love_451 * (i_love_451 + 1) / 2));
+    }
+
+    return rangeQuery(0, len, st);
+}

@@ -1,0 +1,6 @@
+//test memerror
+int main() {
+    int* ptr = alloc(int);
+    ptr = NULL;
+    return *ptr;
+}

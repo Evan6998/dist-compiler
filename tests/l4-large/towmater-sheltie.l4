@@ -1,0 +1,9 @@
+//test error
+
+struct dog {
+    bool good_boy;
+};
+
+int main() {
+    return 0;
+}

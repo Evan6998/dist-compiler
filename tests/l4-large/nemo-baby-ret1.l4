@@ -1,0 +1,35 @@
+//test return 90218
+
+typedef int myint1;
+
+struct gpa {
+  myint1 cum;
+  myint1 sem;
+};
+typedef struct gpa gpa_t;
+
+struct student{
+  myint1 id;
+  struct gpa g;
+};
+
+typedef struct student student_t;
+
+int main(){
+  student_t*[] cmu_students = alloc_array(student_t*, 10);
+
+  student_t* s1 = alloc(student_t);
+  s1->id = 90210;
+
+  gpa_t* s1_gpa = alloc(gpa_t);
+  s1_gpa->cum = 4;
+  s1_gpa->sem = 4;
+  s1->g.cum = s1_gpa->cum;
+  s1->g.sem = s1_gpa->sem;
+
+  student_t* s1_p = s1;
+  cmu_students[0] = s1;
+
+  return cmu_students[0]->id + cmu_students[0]->g.cum + cmu_students[0]->g.sem;
+}
+

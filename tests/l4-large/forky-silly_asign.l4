@@ -1,0 +1,87 @@
+//test error
+
+struct s1 {
+    int a; 
+};
+
+struct s2 {
+    int a;
+};
+
+typedef struct s1 S1;
+typedef struct s2 S2;
+
+
+int main() {
+    S1 *x1 = alloc(struct s1);
+    S1 *x2 = alloc(S1);
+    S2 *x3 = alloc(struct s2);
+    S2 *x4= alloc(S2);
+    x3->a = 5559;
+    (*x4).a = 5559;
+    (*x1).a = 5558;
+    (*x2).a = 5557;
+    S1 *tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    assert(x1 != x2);
+    assert(x2 == tmp);
+    assert(x1->a == 5557);
+    assert(x2->a == 5558);
+    assert(x4->a == x3->a);
+
+
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+    tmp = x1; 
+    x1 = x2;
+    x2 = tmp;
+
+    x3 = x4;
+    x1 = x3;
+
+    return 1;
+}

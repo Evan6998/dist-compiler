@@ -1,0 +1,6 @@
+//test error
+
+int main() {
+    int[] hi = alloc_array(int, *main);
+    return 123;
+}

@@ -1,0 +1,6 @@
+//test compile
+
+int main() {
+	int *y = NULL;
+	return *y;
+}

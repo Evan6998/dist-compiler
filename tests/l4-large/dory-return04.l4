@@ -1,0 +1,40 @@
+//test return 21
+// while loop + if condition + non-reachable okay
+
+struct l {
+	int val0;
+	int val1;
+	int val2;
+	int val3;
+	int val4;
+	int val5;
+	int val6;
+	int val7;
+	int val8;
+};
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+int main() { 
+    int a;
+    int b;
+    int c;
+    bool check;
+    int s = sum(0, 10);
+    check = true;
+    a = 10;
+    while (check) {
+        a += 1;
+        if (a > 20) {
+            assert(true);
+            return a;
+        }
+    }
+    int q = sum(0, 10);
+    return a/0;
+    }

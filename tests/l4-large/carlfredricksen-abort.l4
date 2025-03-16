@@ -1,0 +1,9 @@
+//test abort
+
+
+int main() {
+    int* p = alloc(int);
+    int* q = alloc(int);
+    assert(p == q);
+    return 1;
+}

@@ -1,0 +1,21 @@
+//test return 3
+int main() {
+    int[][] grid = alloc_array(int[], 2);
+    grid[0] = alloc_array(int, 3);
+    grid[1] = alloc_array(int, 3);
+    
+    int i = 0;
+    while (i <= 2) {
+        grid[0][i] = 0;
+        grid[1][i] = 1;
+        i += 1;
+    }
+    
+    int sum = 0;
+    i = 0;
+    while (i <= 2) {
+        sum += grid[0][i] + grid[1][i];
+        i += 1;
+    }
+    return sum;
+}

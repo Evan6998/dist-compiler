@@ -1,0 +1,14 @@
+//test return 1
+
+int zero(int *p) {
+    *p = 0;
+    return 1;
+}
+
+int main() {
+    int* ptr;
+    ptr = alloc(int);
+    *ptr = 1;
+    (*ptr) = zero(ptr) + *ptr;
+    return *ptr;
+}

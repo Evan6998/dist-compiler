@@ -1,0 +1,14 @@
+//test div-by-zero
+
+struct my_struct {
+  int a;
+};
+
+int main () {
+  struct my_struct[] arr = alloc_array(struct my_struct, 10);
+  int res = 10;
+  for (int i = 0; i < 10; i++) {
+    res /= arr[i].a;  // div by zero
+  }
+  return res;
+}

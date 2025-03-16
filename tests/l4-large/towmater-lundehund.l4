@@ -1,0 +1,8 @@
+//test error
+
+int main() {
+    int* woof;
+    woof = alloc(int);
+    *woof++;
+    return *woof;
+}

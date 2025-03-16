@@ -1,0 +1,7 @@
+//test div-by-zero
+
+int main(){
+
+    int[] x = alloc_array(int, 5);
+    return 4/x[1];
+}

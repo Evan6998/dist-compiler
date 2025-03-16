@@ -1,0 +1,16 @@
+//test memerror
+//Dereference a null pointer :o
+
+struct hola {
+    int minecraft;
+    int is;
+    int awesome;
+    bool trollface;
+    bool joacoski;
+};
+
+int main() {
+    struct hola *minombre = NULL;
+    minombre->is = 0;
+    return minombre->is;
+}

@@ -1,0 +1,7 @@
+//test abort
+
+int main() {
+    bool[] b = alloc_array(bool, 1);
+    assert(b[0]);
+    return 0;
+}

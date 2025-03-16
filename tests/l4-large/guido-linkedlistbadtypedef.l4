@@ -1,0 +1,20 @@
+//test error
+// Creates a linked list and finds the length
+
+struct node {
+  struct node* next;
+  int val;
+};
+
+struct linked_list {
+  struct node* head;
+  struct node* tail;
+};
+
+typedef node node_t;
+typedef linked_list linked_list_t;
+
+int main() {
+  linked_list_t* list = alloc(linked_list_t)
+  return 0;
+}

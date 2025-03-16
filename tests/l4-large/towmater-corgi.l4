@@ -1,0 +1,16 @@
+//test return 1
+
+struct cmu_student {
+    int gpa;
+    int hours_slept;
+};
+
+typedef struct cmu_student student;
+
+int main () {
+    student* student1 = alloc(student);
+    student[] aiv_ring = alloc_array(student, 3);
+    aiv_ring[1].gpa = 0;
+    aiv_ring[2].gpa = 1;
+    return aiv_ring[2].gpa;
+}

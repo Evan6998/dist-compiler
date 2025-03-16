@@ -1,0 +1,21 @@
+//test error 
+
+// In C0, arrays are distinct from pointers! We can't compare them to NULL
+
+struct mleh {
+    int x;
+};
+
+struct whee {
+    struct mleh bleh;
+};
+
+int main() {
+    struct whee[] a = alloc_array(struct whee, 3);
+    struct whee[] b = alloc_array(struct whee, 3);
+    assert(a != NULL);
+    return 0;
+}
+
+int main();
+int main();

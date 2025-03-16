@@ -1,0 +1,8 @@
+//test error
+
+int main() {
+    int* x1 = NULL;
+    int** x2 = NULL;
+    assert(x1 == x2);
+    return 0;
+}

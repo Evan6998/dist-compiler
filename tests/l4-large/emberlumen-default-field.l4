@@ -1,0 +1,13 @@
+//test return 0
+
+struct mys {
+  int a;
+  bool b;
+};
+
+typedef struct mys mys;
+
+int main() {
+  mys* p = alloc(mys);
+  return p->a;
+}

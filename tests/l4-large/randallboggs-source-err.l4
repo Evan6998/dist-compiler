@@ -1,0 +1,13 @@
+//test error
+//Trying to compare two pointers of different types
+
+int main() {
+    int **hola = alloc(*int);
+    bool **adios = alloc(*bool);
+    if (hola == adios) {
+        return 5;
+    }
+    **hola = 5;
+    **adios = false;
+    return **hola;
+}

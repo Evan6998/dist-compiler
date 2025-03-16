@@ -1,0 +1,9 @@
+//test typecheck
+
+struct ricky {
+    struct the* not_declared;
+};
+
+int main() {
+    return 1+1;
+}

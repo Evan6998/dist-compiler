@@ -1,0 +1,18 @@
+//test div-by-zero
+
+// an array of size zero does NOT have the same value as an array's default value
+
+int main() {
+    int[][] woof = alloc_array(int[], 3);
+    assert(woof[0] == woof[1]);
+
+    int[][] bark = alloc_array(int[], 3);
+    assert(woof[0] == bark[0]);
+
+    int[] meow = alloc_array(int, 0);
+
+    if (woof[0] != meow) {
+        1 / 0;
+    }
+    return 0;
+}

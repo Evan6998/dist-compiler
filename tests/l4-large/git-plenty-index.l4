@@ -1,0 +1,16 @@
+//test abort
+
+int identity(int i) {
+    return i;
+}
+
+int main() {
+    int*[] A = alloc_array(int*, 8);
+    for (int i = 0; i < 8; i++) {
+        A[i] = alloc(int);
+        *A[i] = i;
+        *A[*A[identity(i)]] = *A[*A[identity(i)]] * -1;
+    }
+    assert(*A[7] > 0);
+    return 0;
+}

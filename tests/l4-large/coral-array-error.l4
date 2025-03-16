@@ -1,0 +1,5 @@
+//test error 
+int main() {
+    int x = alloc_array(int, 5);
+    return 1;
+}

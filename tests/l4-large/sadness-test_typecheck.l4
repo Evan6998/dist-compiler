@@ -1,0 +1,55 @@
+//test typecheck
+
+struct sad1 {
+    struct sad2* sad;
+};
+
+struct sad2 {
+    struct sad3* sad;
+};
+
+struct sad3 {
+    struct sad4* sad;
+};
+
+struct sad4 {
+    struct sad5* sad;
+};
+
+struct sad5 {
+    struct sad6* sad;
+};
+
+struct sad6 {
+    struct sad7* sad;
+};
+
+struct sad7 {
+    struct sad8* sad;
+};
+
+struct sad8 {
+    struct sad1* sad;
+};
+
+int main() {
+    struct sad1 *s1 = alloc(struct sad1);
+    struct sad2 *s2 = alloc(struct sad2);
+    struct sad3 *s3 = alloc(struct sad3);
+    struct sad4 *s4 = alloc(struct sad4);
+    struct sad5 *s5 = alloc(struct sad5);
+    struct sad6 *s6 = alloc(struct sad6);
+    struct sad7 *s7 = alloc(struct sad7);
+    struct sad8 *s8 = alloc(struct sad8);
+
+    s1->sad = s2;
+    s2->sad = s3;
+    s3->sad = s4;
+    s4->sad = s5;
+    s5->sad = s6;
+    s6->sad = s7;
+    s7->sad = s8;
+    s8->sad = s1;
+
+    return 123;
+}

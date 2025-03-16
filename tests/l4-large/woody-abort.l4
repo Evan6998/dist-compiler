@@ -1,0 +1,7 @@
+//test abort
+
+int main () {
+    int *ptr = alloc(int);
+    assert(ptr == NULL);
+    return 0;
+}

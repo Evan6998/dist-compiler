@@ -1,0 +1,252 @@
+//test memerror
+
+// Base structure
+struct x1 {
+    int x;
+    int y;
+};
+
+// x2 contains 2^2 = 4 integers
+struct x2 {
+    struct x1 x1x;
+    struct x1 x1y;
+};
+
+// x3 contains 2^3 = 8 integers
+struct x3 {
+    struct x2 x;
+    struct x2 y;
+};
+
+// x4 contains 2^4 = 16 integers
+struct x4 {
+    struct x3 x;
+    struct x3 y;
+};
+
+// x5 contains 2^5 = 32 integers
+struct x5 {
+    struct x4 x;
+    struct x4 y;
+};
+
+// x6 contains 2^6 = 64 integers
+struct x6 {
+    struct x5 x;
+    struct x5 y;
+};
+
+// x7 contains 2^7 = 128 integers
+struct x7 {
+    struct x6 x;
+    struct x6 y;
+};
+
+// x8 contains 2^8 = 256 integers
+struct x8 {
+    struct x7 x;
+    struct x7 y;
+};
+
+// x9 contains 2^9 = 512 integers
+struct x9 {
+    struct x8 x;
+    struct x8 y;
+};
+
+// x10 contains 2^10 = 1,024 integers
+struct x10 {
+    struct x9 x;
+    struct x9 y;
+};
+
+// x11 contains 2^11 = 2,048 integers
+struct x11 {
+    struct x10 x;
+    struct x10 y;
+};
+
+// x12 contains 2^12 = 4,096 integers
+struct x12 {
+    struct x11 x;
+    struct x11 y;
+};
+
+// x13 contains 2^13 = 8,192 integers
+struct x13 {
+    struct x12 x;
+    struct x12 y;
+};
+
+// x14 contains 2^14 = 16,384 integers
+struct x14 {
+    struct x13 x;
+    struct x13 y;
+};
+
+// x15 contains 2^15 = 32,768 integers
+struct x15 {
+    struct x14 x;
+    struct x14 y;
+};
+
+// x16 contains 2^16 = 65,536 integers
+struct x16 {
+    struct x15 x;
+    struct x15 y;
+};
+
+// x17 contains 2^17 = 131,072 integers
+struct x17 {
+    struct x16 x;
+    struct x16 y;
+};
+
+// x18 contains 2^18 = 262,144 integers
+struct x18 {
+    struct x17 x;
+    struct x17 y;
+};
+
+// x19 contains 2^19 = 524,288 integers
+struct x19 {
+    struct x18 x;
+    struct x18 y;
+};
+
+// x20 contains 2^20 = 1,048,576 integers
+struct x20 {
+    struct x19 x;
+    struct x19 y;
+};
+
+// x21 contains 2^21 = 2,097,152 integers
+struct x21 {
+    struct x20 x;
+    struct x20 y;
+};
+
+// x22 contains 2^22 = 4,194,304 integers
+struct x22 {
+    struct x21 x;
+    struct x21 y;
+};
+
+// x23 contains 2^23 = 8,388,608 integers
+struct x23 {
+    struct x22 x;
+    struct x22 y;
+};
+
+// x24 contains 2^24 = 16,777,216 integers
+struct x24 {
+    struct x23 x;
+    struct x23 y;
+};
+
+// x25 contains 2^25 = 33,554,432 integers
+struct x25 {
+    struct x24 x;
+    struct x24 y;
+};
+
+// x26 contains 2^26 = 67,108,864 integers
+struct x26 {
+    struct x25 x;
+    struct x25 y;
+};
+
+// x27 contains 2^27 = 134,217,728 integers
+struct x27 {
+    struct x26 x;
+    struct x26 y;
+};
+
+// x28 contains 2^28 = 268,435,456 integers
+struct x28 {
+    struct x27 x;
+    struct x27 y;
+};
+
+// x29 contains 2^29 = 536,870,912 integers
+struct x29 {
+    struct x28 x;
+    struct x28 y;
+};
+
+// x30 contains 2^30 = 1,073,741,824 integers
+struct x30 {
+    struct x29 x;
+    struct x29 y;
+};
+
+// x31 contains 2^31 = 2,147,483,648 integers
+struct x31 {
+    struct x30 x;
+    struct x30 y;
+};
+
+// x32 contains 2^32 = 4,294,967,296 integers
+struct x32 {
+    struct x31 x;
+    struct x31 y;
+};
+
+// x33 contains 2^33 = 8,589,934,592 integers
+struct x33 {
+    struct x32 x;
+    struct x32 y;
+};
+
+// x34 contains 2^34 = 17,179,869,184 integers
+struct x34 {
+    struct x33 x;
+    struct x33 y;
+};
+
+// x35 contains 2^35 = 34,359,738,368 integers
+struct x35 {
+    struct x34 x;
+    struct x34 y;
+};
+
+// x36 contains 2^36 = 68,719,476,736 integers
+struct x36 {
+    struct x35 x;
+    struct x35 y;
+};
+
+// x37 contains 2^37 = 137,438,953,472 integers
+struct x37 {
+    struct x36 x;
+    struct x36 y;
+};
+
+// x38 contains 2^38 = 274,877,906,944 integers
+struct x38 {
+    struct x37 x;
+    struct x37 y;
+};
+
+// x39 contains 2^39 = 549,755,813,888 integers
+struct x39 {
+    struct x38 x;
+    struct x38 y;
+};
+
+// x40 contains 2^40 = 1,099,511,627,776 integers
+struct x40 {
+    struct x39 x;
+    struct x39 y;
+    int z;
+};
+
+int helper(struct x40[] A) {
+  return A[1].z;
+}
+
+int main() {
+  struct x40* ptr = alloc(struct x40);
+  struct x40[] A = alloc_array(struct x40, 2);
+  return helper(A);
+}

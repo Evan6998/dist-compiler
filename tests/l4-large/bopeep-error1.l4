@@ -1,0 +1,11 @@
+//test error
+struct cat;
+
+struct dog {
+    bool barks;
+    struct cat ok;
+};
+
+int main() {
+    return 1;
+}

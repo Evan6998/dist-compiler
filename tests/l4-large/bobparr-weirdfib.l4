@@ -1,0 +1,76 @@
+//test return 877762978
+
+
+struct ListNode {
+  int data1;
+  int idx;
+  bool data2;
+  struct ListNode *next;
+};
+
+typedef struct ListNode ListNode;
+
+typedef ListNode* ListNode_t;
+
+int fib(int n, struct LinkedList* l);
+
+struct LinkedList {
+  ListNode* start;
+};
+
+typedef struct LinkedList* LinkedList_t;
+
+int main () {
+  int* fibamount = alloc(int);
+  *fibamount = 12345;
+
+  int[] useless = alloc_array(int, 10000);
+  LinkedList_t l = alloc(struct LinkedList);
+  l->start = alloc(ListNode);
+  l->start->data1 = 1;
+  l->start->next = alloc(ListNode);
+  l->start->next->data1 = 1;
+  useless[fib(1, NULL)] += fib(*fibamount, l);
+  return useless[fib(1, NULL)];
+}
+
+int searchLL(int n, struct LinkedList*l, bool* success);
+
+int fib(int n, struct LinkedList*l) {
+  if (n <= 2) return 1;
+  else {
+    bool* success = alloc(bool);
+    int mayberet = searchLL(n, l, success);
+    ListNode * two;
+    if (*success) return mayberet;
+  }
+  int[] recurs = alloc_array(int, 2);
+  recurs[0] = fib(n - 1, l);
+  recurs[1] = fib(n - 2, l);
+  for (int i = 1; i < 2; i++) {
+    recurs[0] += recurs[i];
+  }
+  ListNode* temp = l->start;
+  while (temp->next != NULL) {
+    temp = temp->next;
+  }
+  temp->next = alloc(ListNode);
+  temp->next->data1 = recurs[0];
+  return recurs[0];
+}
+
+int searchLL(int n, struct LinkedList* l, bool *success) {
+  ListNode* temp = l->start;
+  int ct = 1;
+  while (temp->next != NULL) {
+    if (ct == n) {
+      *success = true;
+      return temp->data1;
+    }
+
+    temp = (*temp).next;
+    ct++;
+  }
+  return -1;
+}
+

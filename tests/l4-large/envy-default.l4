@@ -1,0 +1,11 @@
+//test memerror
+
+void f(int[] A) {
+    A[0] = 0;
+}
+
+int main() {
+    int[]* A = alloc(int[]);
+    f(*A);
+    return (*A)[0];
+}

@@ -1,0 +1,22 @@
+//test return 19
+struct Node {
+    int val;
+    struct Node* next;
+};
+
+int main() {
+    struct Node* n1 = alloc(struct Node);
+    struct Node* n2 = alloc(struct Node);
+    struct Node* n3 = alloc(struct Node);
+    
+    n1->val = 6;
+    n2->val = 9;
+    n3->val = 4;
+    
+    n1->next = n2;
+    n2->next = n3;
+    n3->next = NULL;
+    
+    int sum = n1->val + n2->val + n3->val;
+    return sum;
+}

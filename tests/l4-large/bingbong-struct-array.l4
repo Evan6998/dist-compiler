@@ -1,0 +1,13 @@
+//test error
+
+struct my_struct {
+  int[4] b;
+  int a[4];
+  int i;
+};
+
+int main(struct my_struct* sptr) {
+  return sptr->a[2];
+}
+
+

@@ -1,0 +1,10 @@
+//test error
+
+
+// pointer arithmetic not allowed
+
+int main() {
+    int *a = alloc(int);
+    *a = a * 100;
+    return *a;
+}

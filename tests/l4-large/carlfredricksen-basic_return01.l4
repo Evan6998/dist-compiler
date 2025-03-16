@@ -1,0 +1,17 @@
+//test return 100
+
+// basic test case
+
+struct a {
+    int a;
+    int b;
+};
+
+int main() {
+    struct a* s;
+    s = alloc(struct a);
+    s->a = 55;
+    s->b = 45;
+    return (s->a + s->b);
+}
+

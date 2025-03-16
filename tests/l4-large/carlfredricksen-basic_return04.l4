@@ -1,0 +1,12 @@
+//test return 0
+
+
+// checks for basic NULL allocation and equivalence
+
+int main() {
+    int *a = alloc(int);
+    if(*a == 0) {
+        return 0;
+    }
+    return 1;
+}

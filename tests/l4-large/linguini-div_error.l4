@@ -1,0 +1,19 @@
+//test div-by-zero
+
+
+typedef int intptr;
+
+int main(){
+
+    int[] myarr = alloc_array(int, 25);
+
+    int x = 220;
+
+    intptr result = x / 20;
+
+    intptr mydivresult = x / myarr[result];
+
+    return 2;
+
+}
+

@@ -1,0 +1,11 @@
+//test memerror
+
+struct yeet {
+    int* skrrt;
+};
+
+int main() {
+    struct yeet* ya = alloc(struct yeet);
+    // pointer inside struct not alloc'd!
+    return *(ya->skrrt);
+}

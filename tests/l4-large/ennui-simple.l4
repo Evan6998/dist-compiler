@@ -1,0 +1,29 @@
+//test typecheck
+
+void dup_self(struct bar* thing) {
+	 thing->num_selves += 1;
+	 struct bar[] old = thing->selves;
+	 thing->selves = alloc_array(struct bar, thing->num_selves);
+    	for (int i = 0; i < thing->num_selves-1; i++) {
+	 	 thing->selves[i].num_selves = old[i].num_selves;
+		 thing->selves[i].selves = old[i].selves;
+	 }
+	 thing->selves[thing->num_selves-1].num_selves = thing->num_selves;
+	 thing->selves[thing->num_selves-1].selves = thing->selves; 
+    }
+
+void do_nothing(struct foo* foo) {
+	 foo->a = NULL;
+	 assert(foo->b != NULL);
+}
+
+int main() {
+	struct bar* ptr = alloc(struct bar) ;
+	ptr->selves = alloc_array(struct bar, 1);
+	ptr->num_selves = 1;
+	ptr->selves[0].num_selves = ptr->num_selves;
+    ptr->selves[0].selves = ptr->selves;
+	dup_self(ptr);
+	do_nothing(alloc(struct foo));
+	return 1;
+}

@@ -1,0 +1,6 @@
+//test error
+
+struct dog {
+    int age;
+    bool good_boy;
+};

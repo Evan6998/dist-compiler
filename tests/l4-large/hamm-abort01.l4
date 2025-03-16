@@ -1,0 +1,17 @@
+//test abort
+
+struct foo {
+    int initTime;
+    bool inUse;
+};
+
+int main () {
+  struct foo *foo1;
+  foo1 = alloc(struct foo);
+
+  struct foo *foo2;
+  foo2 = alloc(struct foo);
+
+  assert (foo1 == foo2);
+  return 0;
+}

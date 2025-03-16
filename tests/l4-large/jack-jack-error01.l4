@@ -1,0 +1,15 @@
+//test error
+
+struct something {
+    int x;
+    bool y;
+    int* z;
+}
+
+typedef struct something something_else;
+
+int main() {
+    something_else x;
+
+    return 0;
+}

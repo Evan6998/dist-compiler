@@ -1,0 +1,14 @@
+//test typecheck
+
+struct testType {
+    int[] array;
+    bool flag;
+};
+
+int main() {
+    struct testType *x = alloc(struct testType);
+    x->array = alloc_array(int, 10);
+    x->flag = false;
+    int ret = (x->array)[2];
+	return 0;
+}

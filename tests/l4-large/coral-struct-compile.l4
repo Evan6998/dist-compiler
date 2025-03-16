@@ -1,0 +1,18 @@
+//test compile 
+
+struct pt {
+    int x;
+    int y;
+};
+
+int main() {
+    struct pt* p1 = alloc(struct pt);
+    p1->x = 1;
+    p1->y = 1;
+
+    struct pt* p2 = alloc(struct pt);
+    p2->x = 2;
+    p2->y = 3;
+
+    return p1->y + p2->y;
+}

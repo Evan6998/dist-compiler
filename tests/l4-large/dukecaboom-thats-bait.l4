@@ -1,0 +1,13 @@
+//test return 15411
+
+int main() {
+    int[] hehehe = alloc_array(int, 1);
+    hehehe[0] = 15411;
+
+    if (hehehe[0] != 15411) {
+        return hehehe[1];
+    }
+    else {
+        return hehehe[0];
+    }
+}

@@ -1,0 +1,1 @@
+int rand(int seed, int lo, int hi);

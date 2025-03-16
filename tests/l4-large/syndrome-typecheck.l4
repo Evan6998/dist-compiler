@@ -1,0 +1,42 @@
+//test typecheck
+
+struct doll {
+  int a;
+};
+
+typedef struct doll doll;
+
+typedef doll* doll_1;
+
+typedef doll_1* doll_2;
+
+typedef doll_2* doll_3;
+
+typedef doll_3* doll_4;
+
+typedef doll_4* doll_5;
+
+typedef doll_5* doll_6;
+
+typedef doll_6* doll_7;
+
+typedef doll_7* doll_8;
+
+typedef doll_8* doll_9;
+
+typedef doll_9* doll_10;
+
+int main() {
+  doll_10 *d10 = alloc(doll_10);
+  doll_9 *d9 = *d10;
+  doll_8 *d8 = *d9;
+  doll_7 *d7 = *d8;
+  doll_6 *d6 = *d7;
+  doll_5 *d5 = *d6;
+  doll_4 *d4 = *d5;
+  doll_3 *d3 = *d4;
+  doll_2 *d2 = *d3;
+  doll_1 *d1 = *d2;
+  doll *d = *d1;
+  return d->a;
+}

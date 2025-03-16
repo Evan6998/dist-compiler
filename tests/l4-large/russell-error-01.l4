@@ -1,0 +1,9 @@
+//test error
+
+struct arcane {
+  int aot;
+}
+
+int main() {
+  return 0;
+}

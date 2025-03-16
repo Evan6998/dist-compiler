@@ -1,0 +1,15 @@
+//test div-by-zero
+
+void foo(struct whee* arg1) {
+    1/0;
+}
+
+struct whee { 
+    int x; 
+};
+
+int main() {
+    struct whee* this_language_sucks = alloc(struct whee);
+    foo(this_language_sucks);
+    return 0;
+}

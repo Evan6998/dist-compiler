@@ -1,0 +1,10 @@
+//test div-by-zero
+
+
+// has div by zero error and memerror, but must throw div by zero error in this cases
+
+int main() {
+    int *p = NULL;
+    *p = 1/0;
+    return *p;
+}

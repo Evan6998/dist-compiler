@@ -1,0 +1,10 @@
+//test return 0
+
+int main() {
+
+  int[] x = alloc_array(int, 5);
+  int[] y = alloc_array(int, 8);
+  bool b = x == y;
+  return 0;
+}
+

@@ -1,0 +1,12 @@
+//test memerror
+
+int main() {
+	int[]*[][][][]*[][][][]*[]*[] mess
+	  = alloc_array(int[]*[][][][]*[][][][]*[]*, 107);
+	if (*alloc(int) > *alloc(int)) {
+	   (*(*mess[2])[0])[1];
+	   return 2;
+	} else {
+	  return *((true) ? NULL : alloc(int));
+	}	
+}

@@ -1,0 +1,10 @@
+//test return 1337
+
+typedef int[][] intarr;
+
+int main() {
+    intarr arr = alloc_array(int[], 4);
+    arr[0] = alloc_array(int, 2);
+    arr[0][1] = 1337;
+    return arr[0][1];
+}

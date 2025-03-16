@@ -1,0 +1,19 @@
+//test error
+
+struct s1 {
+    int x;
+    int y;
+};
+
+struct s2 {
+    int x;
+    struct s1 s;
+};
+
+int main() {
+    struct s2 * a = alloc(struct s2);
+    struct s2 * b = alloc(struct s2);
+
+    a->s = b->s;
+    return 0;
+}

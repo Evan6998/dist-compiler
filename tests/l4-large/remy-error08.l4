@@ -1,0 +1,10 @@
+//test error
+
+struct remy {
+    struct remy { // should not have nested struct
+    };
+};
+
+int main() {
+    return 0;
+}

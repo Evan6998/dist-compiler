@@ -1,0 +1,10 @@
+//test typecheck
+
+typedef int* foo;
+
+
+foo** f(foo* x, foo y);
+
+int main() {
+    return 0;
+}

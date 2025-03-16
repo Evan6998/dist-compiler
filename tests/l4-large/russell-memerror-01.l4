@@ -1,0 +1,8 @@
+//test memerror
+// eval order and mem safety
+
+int main() {
+    int* pointer = NULL;
+    assert(*pointer == 0);
+    return 70-1;
+}

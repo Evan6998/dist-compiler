@@ -1,0 +1,15 @@
+//test error
+
+struct woo {
+    bool b;
+};
+
+struct whee {
+    struct woo a;
+};
+
+int main() {
+    struct whee* x = alloc(struct whee);
+    (*x).a.b += 30;
+    return 0;
+}

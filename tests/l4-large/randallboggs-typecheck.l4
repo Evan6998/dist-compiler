@@ -1,0 +1,24 @@
+//test typecheck
+//Normal asf program with no particular oddities :/
+
+struct numstatus {
+    int totalones;
+    bool recone;
+};
+
+typedef struct numstatus* binone;
+
+int main() {
+    binone calcstatus = alloc(struct numstatus);
+    int checknum = 0xFF04;
+    while (checknum > 0) {
+        int currval = checknum & 0x1;
+        if (currval == 1) {
+            calcstatus->totalones++;
+            calcstatus->recone = true;
+        } else {
+            calcstatus->recone = false;
+        }
+    }
+    return calcstatus->totalones;
+}

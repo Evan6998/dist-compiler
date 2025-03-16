@@ -1,0 +1,21 @@
+//test return 42
+
+int dang();
+
+int main(){
+    int k = dang();
+    return k;
+}
+int dang() {
+  int x = 0;
+  int [][]arr = alloc_array(int[], 3);
+  for (int i = 0; i < 3; i++) {
+    arr[i] = alloc_array(int, 3);
+    for (int j = 0; j < 3; j++) {
+      arr[i][j] = i + j;
+      x += arr[i][j];
+    }
+  }
+  return (x >> arr[0][0]) + 24;
+}
+

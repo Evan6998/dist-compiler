@@ -1,0 +1,119 @@
+//test return 68584
+
+// stupid RNG
+int get_rand(int *seed) {
+  *seed = ((*seed) * 123 + 456789) % 1234567;
+  return *seed;
+}
+
+// yay!
+struct implicit_segtree;
+typedef struct implicit_segtree ist;
+struct implicit_segtree {
+  int value;
+  int lval;
+  int rval;
+  ist *left;
+  ist *right;
+};
+
+ist * new_node(int lft, int rgt) {
+  ist * ans = alloc(ist);
+  ans->left = NULL;
+  ans->right = NULL;
+  ans->value = 0;
+  ans->lval = lft;
+  ans->rval = rgt;
+  return ans;
+}
+
+// create the left or right nodes if they don't exist
+ist * get_left(ist * node) {
+  assert(node != NULL);
+  int mid = (node->lval + node->rval) / 2;
+  if (node->left == NULL) {
+    node->left = new_node(node->lval, mid);
+  }
+  return node->left;
+}
+
+ist * get_right(ist * node) {
+  assert(node != NULL);
+  int mid = (node->lval + node->rval) / 2;
+  if (node->right == NULL) {
+    node->right = new_node(mid + 1, node->rval);
+  }
+  return node->right;
+}
+
+// recurse to find the updated index, updating all node values along the way.
+void update(ist * node, int ind, int val) {
+  if (node->lval == node->rval) {
+    assert(ind == (node->lval));
+    node->value += val;
+  }
+  else {
+    int mid = (node->lval + node->rval) / 2;
+    if (ind <= mid) {
+      update(get_left(node), ind, val);
+    }
+    else {
+      update(get_right(node), ind, val);
+    }
+
+    // pull up any updates that might've been made
+    node->value = (node->left == NULL ? 0 : node->left->value) +
+                  (node->right == NULL ? 0 : node->right->value);
+
+  }
+
+  // avoid overflow
+  node->value %= 100000;
+}
+
+int query(ist * node, int l, int r) {
+  if (node == NULL) return 0;
+  if (l <= (node->lval) && (node->rval) <= r) {
+    return node->value;
+  }
+  if (l > (node->rval) || r < (node->lval)) {
+    return 0;
+  }
+  int mid = (node->lval + node->rval) / 2;
+  return query(node->left, l, mid) + query(node->right, mid + 1, r);
+}
+
+int main() {
+
+  int *rand_seed = alloc(int);
+  *rand_seed = 0;
+
+  int N = 100000;
+  int Q = 1000;
+
+  ist * root = new_node(0, N - 1);
+
+  int ans = 0;
+  for (int it = 0; it < Q; it++) {
+    int ty = get_rand(rand_seed) % 2;
+    if (ty == 0) { // update
+      int id = get_rand(rand_seed) % N;
+      int val = get_rand(rand_seed) % 100000;
+      update(root, id, val);
+    }
+    else { // query
+      int l = get_rand(rand_seed) % N;
+      int r = get_rand(rand_seed) % N;
+      if (l > r) {
+        int tmp = l;
+        l = r;
+        r = tmp;
+      }
+      ans += query(root, l, r);
+      ans %= 100000;
+    }
+  }
+
+  return ans;
+
+}

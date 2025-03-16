@@ -1,0 +1,16 @@
+//test return 0
+
+int* f(int* idx) {
+    (*idx)--;
+    return idx;
+}
+
+int main () {
+    int*[] arr = alloc_array(int*, 1);
+    int* idx = alloc(int);
+    *idx = 1;
+    arr[0] = alloc(int);
+    *arr[0] = 0;
+    *arr[*f(idx)] += 10; // Hopefully you don't compute f twice
+    return 0;
+}

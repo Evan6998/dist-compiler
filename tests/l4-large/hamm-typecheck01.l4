@@ -1,0 +1,23 @@
+//test typecheck
+
+struct node {
+    int val;
+    struct node * nextNode;
+};
+
+int main () {
+  struct node * top;
+  top = alloc(struct node);
+
+  struct node * curr = top;
+
+  for (int i = 0; i < 100; i++) {
+    if (curr == NULL) {
+      curr = alloc(struct node);
+    }
+    curr->val = i;
+    curr = curr->nextNode;
+  }
+
+  return top->nextNode->nextNode->nextNode->nextNode->val;
+}

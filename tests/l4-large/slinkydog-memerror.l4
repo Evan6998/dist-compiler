@@ -1,0 +1,8 @@
+//test memerror
+
+int main() {
+    int n = 10;
+    int[] a = alloc_array(int,n);
+    a[n] = 23;
+    return a[n];
+}

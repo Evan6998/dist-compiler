@@ -1,0 +1,15 @@
+//test error
+
+struct S {
+  int x;
+  int y;
+};
+
+typedef struct S current;
+
+int main() {
+  current* s = alloc(current);
+  int current = 5;
+  int y = 5;
+  return current * y;
+}

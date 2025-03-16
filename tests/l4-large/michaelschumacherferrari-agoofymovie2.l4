@@ -1,0 +1,39 @@
+//test return 60
+
+/*
+https://en.wikipedia.org/wiki/Goofy
+- Tanisha Saxena <tsaxena@> 09:05:52pm, March 10th 2025
+- Jack Wu <jackwu@>
+*/
+
+typedef int* x86_64;
+
+struct silly_string {
+    x86_64 goofy;
+    x86_64* maximilian;
+    x86_64** goofilia;
+    x86_64*** pattonleather;
+};
+
+typedef struct silly_string* silly;
+typedef silly[] silliest;
+
+int main() {
+    int not_so_funny = -15;
+    silly hehe = alloc(struct silly_string);
+    hehe->goofy = alloc(int);
+    hehe->maximilian = alloc(x86_64);
+    hehe->goofilia = alloc(x86_64*);
+    hehe->pattonleather = alloc(x86_64**);
+    *(hehe->goofy) = not_so_funny;
+    *(hehe->maximilian) = hehe->goofy;
+    *(hehe->goofilia) = hehe->maximilian;
+    *(hehe->pattonleather) = hehe->goofilia;
+    silliest hawhaw = alloc_array(silly, 5);
+    hawhaw[2*2] = hehe;
+
+    x86_64 fam_mem = alloc(int);
+    *fam_mem = -1;
+    int val = (*fam_mem * *hawhaw[2*2]->goofy) + (*fam_mem * **hawhaw[2*2]->maximilian) + (*fam_mem * ***hawhaw[2*2]->goofilia) + (*fam_mem * ****hawhaw[2*2]->pattonleather);
+    return val;
+}

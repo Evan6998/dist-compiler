@@ -1,0 +1,8 @@
+//test typecheck
+// out of bounds access
+
+int main() {
+	int[] arr = alloc_array(int, 5);
+	int ret = arr[70-1];
+	return 0;
+}

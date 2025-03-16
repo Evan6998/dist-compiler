@@ -1,0 +1,17 @@
+//test typecheck
+
+struct cat {
+    struct cat* clone;
+};
+
+struct dog {
+    bool barks;
+    struct cat fear;
+    struct dog * self;
+};
+
+typedef struct dog cat;
+
+int main() {
+    return 0;
+}

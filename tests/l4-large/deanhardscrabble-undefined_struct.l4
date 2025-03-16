@@ -1,0 +1,17 @@
+//test typecheck
+
+
+struct b {
+    int elem;
+};
+struct a {
+    struct b *elem;
+};
+
+int main (){
+    struct a *a_point = alloc(struct a);
+    struct b **b_point = alloc(struct b *);
+    *b_point = a_point->elem;
+
+    return (*b_point)->elem;
+}

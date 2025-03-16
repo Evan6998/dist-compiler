@@ -1,0 +1,11 @@
+//test abort
+
+int main(){
+    
+    int* y;
+
+    y = alloc(int);
+
+    assert(*y != 0);
+    return 69;
+}

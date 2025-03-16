@@ -1,0 +1,13 @@
+//test return 0
+
+struct linked_list {
+    int val;
+    struct linked_list* next;
+};
+
+typedef struct linked_list list;
+
+int main() {
+    list[] arr = alloc_array(list, 4);
+    return arr[0].val;
+}

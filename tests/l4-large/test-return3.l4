@@ -1,0 +1,27 @@
+//test return 10
+
+struct node;
+
+struct node {
+    int val;
+    struct node* next;
+};
+
+
+
+int main() {
+    struct node* start = alloc(struct node);
+    struct node* cur = start;
+    for (int i = 0; i < 5; i++) {
+        cur->val = i;
+        cur->next = alloc(struct node);
+        cur = cur->next;
+    }
+    int sum = 0;
+    cur = start;
+    while (cur != NULL) {
+        sum += cur->val;
+        cur = cur->next;
+    }
+    return sum;
+}

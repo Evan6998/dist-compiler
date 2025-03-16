@@ -1,0 +1,7 @@
+//test memerror
+
+int main() {
+   int[] y = alloc_array(int, 10);
+   y[12] = 0;
+   return (y[0]);
+}

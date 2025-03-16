@@ -1,0 +1,4 @@
+struct dog {
+    int age;
+    int num_treats;
+};

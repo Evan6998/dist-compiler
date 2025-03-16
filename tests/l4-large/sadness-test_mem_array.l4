@@ -1,0 +1,7 @@
+//test return 1
+
+int main() {
+	int[] asdf = alloc_array(int, 1000);
+    asdf[400]++;
+	return asdf[400];
+}

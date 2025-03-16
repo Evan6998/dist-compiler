@@ -1,0 +1,39 @@
+//test return 1
+// referenced from 15-122 linked list lecture code
+typedef struct list_node list;
+struct list_node {
+  int data;
+  list* next;
+};
+
+bool is_acyclic(list* start) {
+  if (start == NULL) return true;
+  list* h = start->next;
+  list* t = start;
+  while (h != t) {
+    if (h == NULL || h->next == NULL) return true;
+    h = h->next->next;
+    assert(t != NULL);
+    t = t->next;
+  }
+  assert(h == t);
+  return false;
+}
+
+int main() {
+    list* n1 = alloc(list);
+    n1->data = 1;
+    n1->next = NULL;
+    list* n2 = alloc(list);
+    n2->data = 2;
+    n2->next = n1;
+    list* n3 = alloc(list);
+    n3->data = 3;
+    n3->next = n2;
+    n1->next = n3;
+    if (is_acyclic(n1)) {
+        return 0;
+    } else {
+        return 1;
+    }
+}

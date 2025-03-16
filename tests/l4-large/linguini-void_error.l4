@@ -1,0 +1,29 @@
+//test error
+typedef int foo;
+typedef foo**** boo;
+
+typedef boo***** loo;
+typedef bool loob;
+
+
+void func(){
+
+    return;
+    return;
+
+}
+
+typedef void***** v;
+
+v func2(){
+
+    int x = 2;
+
+    return;
+}
+
+int main(){
+
+    return 0xDEADBEEF;
+
+}

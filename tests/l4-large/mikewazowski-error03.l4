@@ -1,0 +1,11 @@
+//test error
+
+struct me {
+    int moi;
+};
+
+int main() {
+    struct me* mike = alloc(struct me);
+    mike.moi = 0;
+    return mike.moi;
+}

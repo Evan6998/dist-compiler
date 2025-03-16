@@ -1,0 +1,22 @@
+//test typecheck
+
+struct point {
+   int x;
+   int y;
+};
+
+int distance(struct point* first, struct point* second) {
+    int x_dist = (first->x - second->x) * (first->x - second->x);
+    int y_dist = (first->y - second->y) * (first->y - second->y);
+    return (x_dist + y_dist); 
+}
+
+int main() {
+    struct point* pt1 = alloc(struct point);
+    struct point* pt2 = alloc(struct point);
+    pt1->x = 10;
+    pt1->y = 20;
+    pt2->x = 30;
+    pt2->y = 40;
+    return(distance(pt1, pt2));
+}

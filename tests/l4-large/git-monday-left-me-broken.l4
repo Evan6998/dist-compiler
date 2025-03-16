@@ -1,0 +1,25 @@
+//test return -34
+
+struct weather {
+    int temp;
+    int chance_of_rain;
+};
+
+int main() {
+    struct weather[] week = alloc_array(struct weather, 7);
+    week[6].temp = 76;
+    week[6].chance_of_rain = 25;
+    week[5].temp = 73;
+    week[5].chance_of_rain = 45;
+    week[4].temp = 72;
+    week[4].chance_of_rain = 12;
+    week[3].temp = 71;
+    week[3].chance_of_rain = 30;
+    week[2].temp = 68;
+    week[2].chance_of_rain = 10;
+    week[1].temp = 71;
+    week[1].chance_of_rain = 5;
+    week[0].temp = 34;
+    week[0].chance_of_rain = 85;
+    return (week[0].chance_of_rain < 50) ? week[0].temp : -week[0].temp;
+}

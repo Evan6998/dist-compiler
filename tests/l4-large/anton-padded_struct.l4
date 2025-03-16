@@ -1,0 +1,69 @@
+//test return 450
+
+struct padded 
+{
+    bool x1;
+    int x2;
+    bool x3;
+    int x4;
+    bool x5;
+    int x6;
+    bool x7;
+    int x8;
+    bool x9;
+    int x10;
+    bool x11;
+    int x12;
+    bool x13;
+    int x14;
+    bool x15;
+    int x16;
+    bool x17;
+    int x18;
+    bool x19;
+    int x20;
+};
+
+int main()
+{
+    struct padded[] x;
+    x = alloc_array(struct padded, 10);
+    for(int i =0;i<10;i++)
+    {
+        x[i].x1 = true;
+        x[i].x2 = i;
+        x[i].x3 = true;
+        x[i].x4 = 1;
+        x[i].x5 = true;
+        x[i].x6 = 1;
+        x[i].x7 = true;
+        x[i].x8 = 1;
+        x[i].x9 = true;
+        x[i].x10 = 1;
+        x[i].x11 = true;
+        x[i].x12 = 1;
+        x[i].x13 = true;
+        x[i].x14 = 1;
+        x[i].x15 = true;
+        x[i].x16 = 1;
+        x[i].x17 = true;
+        x[i].x18 = 1;
+        x[i].x19 = true;
+        x[i].x20 = 1;
+    }
+    struct padded[][] y;
+    y = alloc_array(struct padded[], 10);
+    for(int i =0;i<10;i++)
+    {
+        y[i] = x;
+    }
+    int sum = 0;
+    for(int i =0;i<10;i++)
+    {
+        for(int j =0;j<10;j++)
+        {
+            sum += y[i][j].x2;
+        }
+    }
+    return sum;
+}

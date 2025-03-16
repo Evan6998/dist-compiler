@@ -1,0 +1,19 @@
+//test typecheck
+
+struct a {
+    int x;
+    int y;
+    struct b* z;
+};
+
+struct b {
+    int x;
+};
+
+int main()
+{
+    struct a* x = alloc(struct a);
+    struct b* y = alloc(struct b);
+
+    return x->x + y->x;
+}

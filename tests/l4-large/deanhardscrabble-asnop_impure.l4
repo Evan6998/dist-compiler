@@ -1,0 +1,22 @@
+//test return 15
+
+int f(int** point) {
+    assert(**point == 5);
+    **point = 0;
+    return 0;
+}
+
+int main (){
+    
+    int [] arr = alloc_array(int, 1);
+    arr[0] = 12;
+
+    int *elem = alloc(int);
+    *elem = 5;
+    int **point = alloc(int *);
+    *point = elem;
+
+    arr[f(point)] += 3;
+
+    return arr[0];
+}

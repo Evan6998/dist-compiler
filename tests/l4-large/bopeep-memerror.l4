@@ -1,0 +1,24 @@
+//test memerror
+
+struct cat {
+    struct cat* clone;
+};
+
+struct dog {
+    bool barks;
+    struct cat fear;
+    struct dog * self;
+};
+
+typedef struct dog cat;
+
+bool bidoof (cat * ptr) {
+    ptr->barks = false;
+    return ptr->barks;
+}
+
+int main() {
+    cat * dog = NULL;
+    bidoof(dog);
+    return 0;
+}

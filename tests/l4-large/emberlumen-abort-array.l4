@@ -1,0 +1,16 @@
+//test abort
+
+int main () {
+  int [] arr_a;
+  int [] arr_b;
+
+  arr_a = alloc_array(int, 5);
+  arr_b = arr_a;
+  assert(arr_a == arr_b);  // successful
+  assert(arr_a[0] == arr_b[0]);  // successful
+
+  arr_b = alloc_array(int, 5);
+  assert(arr_a == arr_b);  // fail
+
+  return 0;
+}

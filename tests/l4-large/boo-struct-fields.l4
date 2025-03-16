@@ -1,0 +1,37 @@
+//test error
+
+struct a {
+    int x;
+    int y;
+    int z;
+};
+
+struct b {
+    int x;
+    int y;
+    struct a z;
+};
+
+int sum_a(struct a* x) {
+    return x->x + x->y + x->z;
+}
+
+int sum_b(struct b* x) {
+    struct a* a_ptr = alloc(struct a);
+    a_ptr->x = (x->z).x;
+    a_ptr->y = (x->z).y;
+    a_ptr->z = (x->z).z;
+    return x->x + x->y + sum_a(a_ptr);
+}
+
+int main() {
+    struct b* b = alloc(struct b);
+    struct a* a = alloc(struct a);
+    a-> x = 5;
+    a->y = 4;
+    a->z = 3;
+    b->x = 6;
+    b->y = 7;
+    b->z = *a; // cannot pass or store structs in variables directly; use pointers
+    return sum_b(b);
+}

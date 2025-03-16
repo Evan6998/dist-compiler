@@ -1,0 +1,17 @@
+//test error
+
+struct long_long {
+    int a1;
+    int a2;
+    int a3;
+    int a4;
+}
+
+tyedef struct long_long* ll;
+
+int main() {
+    ll LL = alloc(struct long_long);
+    struct long_long Ll = *LL;
+    return LL->a1 + LL->a2 + LL->a3 + LL->a4;
+    struct long_long lL = *LL;
+}

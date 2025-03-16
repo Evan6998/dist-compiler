@@ -1,0 +1,57 @@
+//test return 0
+
+// memoized naive nim
+int populate(int[][][] grid, int x, int y, int z) {
+  if (x == 0 && y == 0 && z == 0) {
+    grid[x][y][z] = 0;
+  }
+  if (grid[x][y][z] != -1) {
+    return grid[x][y][z];
+  }
+  grid[x][y][z] = 0;
+  for (int i = 1; i <= x; i++) {
+    if (0 == populate(grid, x - i, y, z)) {
+      grid[x][y][z] = 1;
+    }
+  }
+  for (int i = 1; i <= y; i++) {
+    if (0 == populate(grid, x, y - i, z)) {
+      grid[x][y][z] = 1;
+    }
+  }
+  for (int i = 1; i <= z; i++) {
+    if (0 == populate(grid, x, y, z - i)) {
+      grid[x][y][z] = 1;
+    }
+  }
+  return grid[x][y][z];
+}
+
+int main() {
+
+  int N = 30;
+
+  int[][][] game_values = alloc_array(int[][], N);
+  for (int i = 0; i < N; i++) {
+    game_values[i] = alloc_array(int[], N);
+    for (int j = 0; j < N; j++) {
+      game_values[i][j] = alloc_array(int, N);
+      for (int k = 0; k < N; k++) {
+        game_values[i][j][k] = -1;
+      }
+    }
+  }
+
+  for (int i = N - 1; i >= 0; i--) {
+    for (int j = N - 1; j >= 0; j--) {
+      for (int k = N - 1; k >= 0; k--) {
+        int cur_value = populate(game_values, i, j, k);
+        bool winning = ((i ^ j ^ k) != 0);
+        assert(winning == (cur_value > 0));
+      }
+    }
+  }
+
+  return 0;
+
+}

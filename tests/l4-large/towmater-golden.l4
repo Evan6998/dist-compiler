@@ -1,0 +1,9 @@
+//test return 0
+
+struct meow;
+
+typedef struct meow meow;
+
+int main() {
+    return 0;
+}

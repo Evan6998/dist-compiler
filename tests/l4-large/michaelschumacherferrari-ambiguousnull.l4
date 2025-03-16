@@ -1,0 +1,20 @@
+//test memerror
+//Null type ambiguity resolution; this should typecheck
+//But null gets passed into function in runtime and dies
+
+/*
+- Tanisha Saxena <tsaxena@> 
+- Jack Wu <jackwu@> 08:43pm, March 10th 2025
+*/
+
+struct s {};
+struct t {int dummy;};
+
+int pointer_input (bool* a, int[]* b, int**[]* c, struct s* d, struct t* e){
+    return (*b)[5];
+}
+
+int main () {
+    int a = pointer_input (NULL, NULL, NULL, NULL, NULL);
+    return a;
+}

@@ -1,0 +1,16 @@
+//test error
+
+struct mys;
+
+typedef struct mys mys;
+
+struct mys {
+  int a;
+  int b;
+};
+
+int main() {
+  mys* p = alloc(mys);
+  *p += 1;    // pointer arithmatic should fail
+  return p->a;
+}

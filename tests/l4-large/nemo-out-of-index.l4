@@ -1,0 +1,14 @@
+//test memerror
+
+int main(){
+
+    int []arr = alloc_array(int, 65536);
+    for(int i = 0; i >= 0;  i++){
+        int idx = (i * 541) % 65536;
+
+        // One day this will generate out of order memory;
+        arr[idx]++;
+    }
+
+    return arr[0];
+}

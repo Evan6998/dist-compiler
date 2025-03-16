@@ -1,0 +1,44 @@
+//test memerror
+
+// Flatten binary tree into linked list with bug
+
+struct node {
+  int data;
+  struct node *left;
+  struct node *right;
+};
+
+struct node *newNode(int data) {
+  struct node *node = alloc(struct node);
+  node->data = data;
+  node->left = NULL;
+  node->right = NULL;
+  return node;
+}
+
+void flatten(struct node *root) {
+  struct node *curr = root;
+  while (curr != NULL) {
+    if (curr->left != NULL) {
+      struct node *runner = curr->left;
+      /* Should be runner->right, bug will cause access of null */
+      while (runner->left != NULL) {
+        runner = runner->right;
+      }
+      runner->right = curr->right;
+      curr->right = curr->left;
+      curr->left = NULL;
+    }
+    curr = curr->right;
+  }
+}
+
+int main() {
+  struct node *root = newNode(1);
+  root->left = newNode(2);
+  root->right = newNode(3);
+  root->left->left = newNode(4);
+  root->right->right = newNode(5);
+  flatten(root);
+  return 0;
+}

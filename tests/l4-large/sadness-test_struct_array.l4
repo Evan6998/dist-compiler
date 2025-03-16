@@ -1,0 +1,22 @@
+//test return 50
+
+struct a {
+	bool b;
+	bool c;
+	int d;
+    int[] e;
+};
+
+int main() {
+	struct a* disc = alloc(struct a);
+	disc->b = false;
+	disc->c = true;
+	disc->d = 1000;
+	disc->d++;
+
+    disc->e = alloc_array(int, 1000);
+    disc->e[500] = 49;
+    disc->e[500]++;
+
+	return disc->e[500];
+}

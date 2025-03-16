@@ -1,0 +1,19 @@
+//test typecheck
+
+typedef int foo;
+
+struct foo {
+    foo foo;
+    foo bar;
+    foo baz;
+};
+
+foo* bar() {
+    foo* baz = alloc(foo);  
+    *baz = 10;
+    return baz;
+}
+
+foo main() {
+    return *bar();
+}

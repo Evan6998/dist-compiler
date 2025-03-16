@@ -1,0 +1,36 @@
+//test compile 
+
+struct linked_list;
+struct linked_list {
+    int val;
+    struct linked_list* next;
+};
+struct dummy;
+struct foo {};
+
+typedef struct linked_list list;
+typedef struct dummy dummy;
+typedef struct foo foo;
+
+struct head_tail {
+    list* head;
+    list* tail;
+};
+
+typedef struct head_tail head_tail;
+
+int main() {
+    dummy* d = NULL;
+    foo* fo = alloc(foo);
+    
+    head_tail* ht = alloc(head_tail);
+    ht -> head = alloc(list);
+    // append more to list ...
+
+    ht -> tail = ht -> head;
+    while (ht -> tail -> next != NULL) {
+        ht -> tail = ht -> tail -> next;
+    }
+
+    return 0;
+}

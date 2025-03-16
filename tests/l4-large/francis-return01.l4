@@ -1,0 +1,22 @@
+//test return 0
+// reverse array algorithm from https://www.geeksforgeeks.org/in-place-algorithm/
+
+void reverseArray(int[] arr, int n)
+{
+  for (int i=0; i<n/2; i++) {
+    int temp = arr[i];
+    arr[i] = arr[n-i-1];
+    arr[n-i-1] = temp;
+  }
+}	 
+
+int main() 
+{
+	int n = 6;
+  int[] arr = alloc_array(int, n);
+  for (int i=0; i<n/2; i++)
+    arr[i] = i;
+
+	reverseArray(arr, n);	 
+	return arr[0];
+}

@@ -1,0 +1,35 @@
+//test return 25
+
+struct a {
+    int x;
+    int y;
+    int z;
+};
+
+struct b {
+    int x;
+    int y;
+    struct a z;
+};
+
+int sum_a(struct a* x) {
+    return x->x + x->y + x->z;
+}
+
+int sum_b(struct b* x) {
+    struct a* a_ptr = alloc(struct a);
+    a_ptr->x = (x->z).x;
+    a_ptr->y = (x->z).y;
+    a_ptr->z = (x->z).z;
+    return x->x + x->y + sum_a(a_ptr);
+}
+
+int main() {
+    struct b* b = alloc(struct b);
+    b->x = 6;
+    b->y = 7;
+    (b->z).x = 5;
+    (b->z).y = 4;
+    (b->z).z = 3;
+    return sum_b(b);
+}

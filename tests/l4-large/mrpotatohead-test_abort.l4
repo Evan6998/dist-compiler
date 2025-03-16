@@ -1,0 +1,5 @@
+//test abort
+int main() {
+    assert(false); // This will trigger an abort
+    return 0;
+}

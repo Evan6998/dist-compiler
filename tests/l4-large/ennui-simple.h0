@@ -1,0 +1,16 @@
+struct foo {
+  struct qux* a;
+  struct a* b;
+  struct d* c;  
+};
+
+typedef struct notreal notreal;
+
+struct bar {
+  struct foo[] foos;
+  struct foo*[] fooptrs;
+  struct bar[] selves;
+  int num_selves;
+};
+
+void ext(struct nop* thing);

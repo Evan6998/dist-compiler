@@ -1,0 +1,26 @@
+//test return 1
+
+int main() {
+  int[] a = alloc_array(int, 1000);
+  int[] b = alloc_array(int, 1000);
+  a[1] = 1;
+  int[] t = alloc_array(int, 8);
+  t[0] = 0;
+  t[1] = 1;
+  t[2] = 1;
+  t[3] = 1;
+  t[4] = 0;
+  t[5] = 1;
+  t[6] = 1;
+  t[7] = 0;
+  for (int r = 0; r < 1000; r++) {
+    for (int i = 1; i < 999; i++) {
+      int k = a[i-1] + 2 * a[i] + 4 * a[i+1];
+      b[i] = t[k];
+    }
+    for (int i = 1; i < 999; i++) {
+      a[i] = b[i];
+    }
+  }
+  return a[500];
+}

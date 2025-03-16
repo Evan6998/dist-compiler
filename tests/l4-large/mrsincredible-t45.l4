@@ -1,0 +1,8 @@
+//test error
+struct sstruct;
+
+int main() {
+    struct ssstruct x;
+    x.sssstruct = 0;
+    return 0;
+}

@@ -1,0 +1,10 @@
+//test return 0
+
+struct whee {
+    int a;
+};
+
+int main() {
+    int x = alloc(struct whee)->a;
+    return x;
+}

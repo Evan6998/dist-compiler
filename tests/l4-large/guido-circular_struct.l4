@@ -1,0 +1,13 @@
+//test compile
+
+struct foo {
+    struct bar *bar;
+};
+
+struct bar {
+    struct foo *foo;
+};
+
+int main() {
+    return 0;
+}

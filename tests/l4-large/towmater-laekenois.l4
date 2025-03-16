@@ -1,0 +1,16 @@
+//test return 30
+
+struct woo {
+    int b;
+};
+
+struct whee {
+    struct woo a;
+};
+
+int main() {
+    struct whee* x = alloc(struct whee);
+    (*x).a.b = 30;
+    int y = (*x).a.b;
+    return y;
+}

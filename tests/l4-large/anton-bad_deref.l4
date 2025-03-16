@@ -1,0 +1,11 @@
+//test memerror
+
+int main()
+{
+    int x;
+    int *y = NULL;
+    int z;
+    x = 5;
+    z = *y+x;
+    return 0;
+}

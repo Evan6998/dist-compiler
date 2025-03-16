@@ -1,0 +1,16 @@
+//test return 1001
+
+struct a {
+	bool b;
+	bool c;
+	int d;
+};
+
+int main() {
+	struct a* disc = alloc(struct a);
+	disc->b = false;
+	disc->c = true;
+	disc->d = 1000;
+	disc->d++;
+	return disc->d;
+}

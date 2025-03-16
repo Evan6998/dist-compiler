@@ -1,0 +1,15 @@
+//test return 4
+
+struct money {
+    int dollars;
+    int cents;
+};
+
+int main()
+{
+    struct money *d = alloc(struct money);
+    d->dollars = 2;
+    d->cents = 4;
+    int total = d->dollars + d->cents/2;
+    return total;
+}

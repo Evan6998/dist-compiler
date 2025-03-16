@@ -1,0 +1,7 @@
+//test memerror
+
+int main() {
+    int ****p = NULL;
+    ***p = alloc(int);
+    return 0;
+}

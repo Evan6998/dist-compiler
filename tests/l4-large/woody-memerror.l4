@@ -1,0 +1,9 @@
+//test memerror
+
+int *foo() {
+    return NULL;
+} 
+
+int main() {
+    return *foo();
+}

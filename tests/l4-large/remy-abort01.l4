@@ -1,0 +1,15 @@
+//test abort
+
+int recursive_function(int depth) {
+    assert(depth >= 0); // Ensures non-negative depth, but will fail later
+
+    return recursive_function(depth - 1) * 2;
+}
+
+
+int main() {
+
+    recursive_function(4);  // Negative depth assertion fails
+
+    return 0;
+}

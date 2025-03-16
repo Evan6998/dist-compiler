@@ -1,0 +1,17 @@
+//test div-by-zero
+
+typedef int name;
+struct name {
+  int name;
+  struct name* self;
+};
+
+name main() {
+	 name x = 1;
+	 struct name* ptr = alloc(struct name);
+	 struct name* ptr2 = alloc(struct name);
+	 ptr->name = x;
+	 ptr->self = ptr2;
+	 ptr2->name = 0;
+	 return ptr->name / ptr->self->name;
+}

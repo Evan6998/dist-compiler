@@ -1,0 +1,27 @@
+//test typecheck
+
+typedef int int_alias;
+typedef int_alias y;
+
+struct node {
+    int value;
+    struct node *next;
+};
+
+
+int main() {
+    int_alias num = 10;
+    struct node *head = alloc(struct node);
+    head->value = num;
+    head->next = NULL;
+
+    y remy = 15;
+
+    struct node *second = alloc(struct node);
+    second->value = remy;
+    second->next = NULL;
+
+    head->next = second;
+
+    return head->next->value;
+}

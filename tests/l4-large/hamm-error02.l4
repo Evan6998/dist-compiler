@@ -1,0 +1,7 @@
+//test error
+
+int main () {
+  int [] arr = alloc_array(bool, 4);
+  arr[3] = 5 == 3;
+  return 0;
+}

@@ -1,0 +1,22 @@
+//test typecheck
+
+struct linked_list {
+    int val;
+    struct linked_list* next;
+};
+
+typedef struct linked_list list;
+
+int main() {
+    int*[] ptr_arr= alloc_array(int*, 4);
+    int[]* arr_ptr = alloc(int[]);
+
+    int*[]* ptr_arr_ptr = alloc(int*[]);
+    int[]*[] arr_ptr_arr = alloc_array(int[]*, 4);
+
+    list* l= alloc(list);
+    l->val = 1;
+    l->next = l;
+
+    return 0;
+}

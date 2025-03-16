@@ -1,0 +1,11 @@
+//test memerror
+
+int happyness(int happy, int ness) {
+    return happy / ness;
+}
+
+int main() {
+    int[] sadness = alloc_array(int, 411);
+    assert(happyness(sadness[411], sadness[410]) == 0);
+    return happyness(213, 15);
+}

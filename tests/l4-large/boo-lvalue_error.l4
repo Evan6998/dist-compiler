@@ -1,0 +1,11 @@
+//test error
+
+int f(){
+    return 5;
+}
+
+int main () {
+    int* ptr = alloc(int);
+    f() += 3;
+    return *ptr;
+}

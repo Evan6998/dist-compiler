@@ -1,0 +1,39 @@
+//test typecheck
+
+struct mys;
+
+typedef struct mys mys1;
+typedef mys1* mys1p;
+typedef mys1p* mys1pp;
+typedef mys1pp* mys1ppp;
+typedef mys1ppp* mys1pppp;
+typedef mys1pppp* mys1ppppp;
+typedef mys1ppppp* mys1pppppp;
+
+int main() {
+  mys1p p1 = NULL;
+  mys1pp p2 = NULL;
+  mys1ppp p3 = NULL;
+  mys1pppp p4 = NULL;
+  mys1ppppp p5 = NULL;
+  mys1pppppp p6 = NULL;
+  if (p1 == NULL) {
+    if (p2 == NULL) {
+      if (p3 == NULL) {
+        if (p4 == NULL) {
+          if (p5 == NULL) {
+            if (p6 == NULL) {
+              assert(*p6 == p5);  // null pointer, but syntactically correct
+              assert(*p5 == p4);  // null pointer, but syntactically correct
+              assert(*p4 == p3);  // null pointer, but syntactically correct
+              assert(*p3 == p2);  // null pointer, but syntactically correct
+              assert(*p2 == p1);  // null pointer, but syntactically correct
+              return 0;
+            }
+          }
+        }
+      }
+    }
+  }
+  return -1;
+}

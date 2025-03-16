@@ -1,0 +1,11 @@
+//test typecheck
+
+typedef int foo;
+
+struct foo {
+    foo foo;
+};
+
+int main() {
+    return 0;
+}

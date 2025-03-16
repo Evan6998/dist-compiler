@@ -1,0 +1,27 @@
+//test typecheck 
+
+struct l {
+	int val0;
+	int val1;
+	int val2;
+	int val3;
+	int val4;
+	int val5;
+	int val6;
+	int val7;
+	int val8;
+};
+
+int sum(int i, int j) {
+  int sum = 0;
+  for (; i <= j; i+=1)
+    sum += i;
+  return sum;
+}
+
+typedef int new_type; 
+
+int main() {
+    new_type x = 1; 
+    return sum(0, 10); 
+}

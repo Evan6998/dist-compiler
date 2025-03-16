@@ -1,0 +1,26 @@
+//test compile
+
+struct node { int val; struct node* next; };
+typedef struct node* node_ptr;
+
+int length(node_ptr head);
+
+int main() {
+  node_ptr x = alloc(struct node);
+  x->val = 5;
+  x->next = NULL;
+
+  int[] arr = alloc_array(int, 10);
+  arr[0] = x->val;
+  arr[1] = length(x);
+  return 0;
+}
+
+int length(node_ptr head) {
+  int len = 0;
+  while (head != NULL) {
+    len += 1;
+    head = head->next;
+  }
+  return len;
+}

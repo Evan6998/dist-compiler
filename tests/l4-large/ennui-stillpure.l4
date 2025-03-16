@@ -1,0 +1,14 @@
+//test abort
+
+bool f() {
+	int* x = alloc(int);
+	return false;
+}
+
+int main() {
+	for (int i = 0; i < 10000000; i++) {
+		f();f();f();f();f();
+	}
+	assert(f());
+	return 0;
+}

@@ -1,0 +1,37 @@
+//test return 0
+
+int main();
+
+typedef int new_int;
+
+struct my_struct;
+
+struct my_inner_struct;
+
+struct my_inner_struct
+{
+    int a;
+    int b;
+    bool c;
+    int *p;
+};
+
+struct my_struct
+{
+    struct my_inner_struct inner;
+    new_int a;
+    new_int y;
+    new_int my_struct;
+};
+
+struct main
+{
+    struct my_struct a;
+    struct my_struct *p;
+    struct my_struct **pp;
+};
+
+int main()
+{
+    return 0;
+}

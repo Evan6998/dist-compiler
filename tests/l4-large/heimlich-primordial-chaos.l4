@@ -1,0 +1,29 @@
+//test div-by-zero
+
+// Group heimlich from compilers fall 2038
+// Elaborate testcase
+
+int f(int[] A, int i, int n) {
+    A[i] += i;
+    A[i] %= n;
+    return A[i];
+}
+
+int main() {
+    int n = 1000;
+    int[] A;
+    A = alloc_array(int, n);
+    for (int j = 0; j < 76000; j++) {
+        for (int i = 0; i < n; i++) {
+            A[f(A, i, n)] += A[f(A, f(A, i, n), n)];
+        }
+    }
+    int sum = 0;
+    for (int i = 0; i < n; i++) {
+        sum += A[i];
+    }
+    if (sum == 789227) {
+        1/0;
+    }
+    return 0;
+}

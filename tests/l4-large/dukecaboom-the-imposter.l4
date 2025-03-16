@@ -1,0 +1,18 @@
+//test error
+
+int main() {
+    int crewmateRed = 0;
+    int crewmateOrange = 1;
+    int crewmateYellow = 2;
+    bool imposterGreen = true;
+    int crewmateBlue = 4;
+    int crewmatePurple = 5;
+    int[] sussy = alloc_array(int, 6);
+    sussy[0] = crewmateRed;
+    sussy[1] = crewmateOrange;
+    sussy[2] = crewmateYellow;
+    sussy[3] = imposterGreen;
+    sussy[4] = crewmateBlue;
+    sussy[5] = crewmatePurple;
+    return sussy[0];
+}

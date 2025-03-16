@@ -1,0 +1,11 @@
+//test return 100000000
+
+int main() {
+    int i = 0;
+    while (i < 100000000) {
+        int *p = alloc(int);
+        assert (p != NULL);
+        i++;
+    }
+    return i;
+}

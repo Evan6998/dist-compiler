@@ -1,0 +1,14 @@
+//test return 1
+
+int mem(int n) {
+    int[] m;
+    m = alloc_array(int, n);
+    m[0] = 0;
+    m[1] = 1;
+    return m[n - 1];
+}
+
+int main()
+{
+    return mem(2);
+}

@@ -1,0 +1,11 @@
+//test typecheck
+
+typedef int t1;
+typedef t1 t2;
+struct t3 {
+    int x;
+};
+typedef struct t3[]** t4;
+int main(){
+    return 0;
+}

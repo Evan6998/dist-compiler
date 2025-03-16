@@ -1,0 +1,29 @@
+//test return 45
+
+typedef int** number_box_box;
+typedef int* number_box;
+typedef int number;
+
+number_box* add (number_box_box x, number_box y, number z)
+{
+    number_box* a = alloc(number_box);
+    *a = alloc(number);
+
+    **a = **x + *y + z;
+    return a;
+}
+
+int main()
+{
+    number_box* x = alloc(number_box);
+    *x = alloc(int);
+
+    int* y = alloc(int);
+
+    **x = 10;
+    *y = 5;
+
+    number_box* c = add(x, y, 30);
+
+    return **c;
+}

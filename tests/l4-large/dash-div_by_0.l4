@@ -1,0 +1,21 @@
+//test div-by-zero
+
+int main() {
+    int****** n1 = alloc(int*****);
+	*n1 = alloc(int****);
+	**n1 = alloc(int***);
+	***n1 = alloc(int**);
+	****n1 = alloc(int*);
+	*****n1 = alloc(int);
+	******n1 = 313;
+
+    int****** n2 = alloc(int*****);
+	*n2 = alloc(int****);
+	**n2 = alloc(int***);
+	***n2 = alloc(int**);
+	****n2 = alloc(int*);
+	*****n2 = alloc(int);
+	******n2 = -1;
+
+	return ******n1/(******n2 + 1);
+}

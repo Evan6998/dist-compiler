@@ -1,0 +1,18 @@
+//test compile
+int sum_array(int[] arr, int size) {
+    int sum = 0;
+    for (int i = 0; i < size; i = i + 1) {
+        sum = sum + arr[i];
+    }
+    return sum;
+}
+
+int main() {
+    int[] arr = alloc_array(int, 5);
+    arr[0] = 1;
+    arr[1] = 2;
+    arr[2] = 3;
+    arr[3] = 4;
+    arr[4] = 5;
+    return sum_array(arr, 5);
+}

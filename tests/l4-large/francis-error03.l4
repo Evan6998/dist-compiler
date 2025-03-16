@@ -1,0 +1,10 @@
+//test error
+
+struct A {
+  int *defined;
+};
+
+int main() {
+  struct A *tmp = alloc(struct A);
+  return *((*tmp).undefined);
+}

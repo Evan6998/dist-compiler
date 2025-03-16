@@ -1,0 +1,10 @@
+//test error
+
+// not a valid lvalue!
+
+int main() {
+    int x = 0;
+    int y = 3;
+    (true ? x : y) = 7;
+    return 0;
+}

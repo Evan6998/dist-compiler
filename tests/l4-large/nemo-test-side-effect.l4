@@ -1,0 +1,22 @@
+//test return 421
+
+int do_you_have_effect(int []arr, int idx){
+    arr[idx] = 1 / arr[idx];
+    return idx;
+}
+
+int main(){
+    int []arr = alloc_array(int, 10);
+
+    for(int i = 0; i < 10; i++){
+        arr[i] = 10 - i;
+        arr[do_you_have_effect(arr, i)] += 42;
+    }
+
+    int sum = 0;
+    for(int i = 0; i < 10; i++){
+        sum += arr[i];
+    }
+
+    return sum;
+}

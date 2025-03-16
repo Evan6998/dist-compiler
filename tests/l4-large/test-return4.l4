@@ -1,0 +1,16 @@
+//test return 181
+
+int main() {
+    int[] arr = alloc_array(int, 181);
+    for (int i = 0; i < 181; i++) {
+        arr[i] = 181 + 21 + i;
+    }
+    arr[21] = 181;
+    int min = 10000;
+    for (int i = 0; i < 181; i++) {
+        if (arr[i] < min) {
+            min = arr[i];
+        }
+    }
+    return min;
+}

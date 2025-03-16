@@ -1,0 +1,26 @@
+//test return 47106511
+
+typedef struct wah wah;
+typedef struct bleh bleh;
+
+struct wah {
+    int[] wah_field;
+};
+struct bleh {
+    struct wah bleh_field;
+};
+
+int main() {
+    bleh* test = alloc(bleh);
+    test->bleh_field.wah_field = alloc_array(int, 122);
+    test->bleh_field.wah_field[7] = 23553254;
+    test->bleh_field.wah_field[8] = 23553257;
+
+    while(test->bleh_field.wah_field[7] < (test->bleh_field.wah_field[7] < 5 ? 10 : 23553250)) {
+        1/0;
+    }
+
+    test->bleh_field.wah_field[8] += test->bleh_field.wah_field[7];
+    int res = test->bleh_field.wah_field[8];
+    return res;
+}

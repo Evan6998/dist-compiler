@@ -1,0 +1,12 @@
+//test error
+
+struct test {
+    int m;
+}
+
+int main (){
+    struct test = true ? alloc_array(int, 2) : alloc(struct test);
+    test[0] = 12;
+    test.m = 12;
+    return 0;
+}

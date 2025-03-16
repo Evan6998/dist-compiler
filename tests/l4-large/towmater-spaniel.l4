@@ -1,0 +1,19 @@
+//test error
+
+struct mleh {
+    int x;
+};
+
+struct whee {
+    struct mleh bleh;
+};
+
+int main() {
+    struct whee* a = alloc(struct whee);
+    struct whee* b = alloc(struct whee);
+    assert(a->bleh == b->bleh);
+    return 0;
+}
+
+int main();
+int main();

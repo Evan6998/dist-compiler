@@ -1,0 +1,85 @@
+//test compile
+
+int main() {
+    // Test fixed-point operations
+    print_int(123);
+    print_fpt(itof(5));
+    
+    fpt pancake = itof(10);
+    fpt waffle = itof(5);
+    
+    print_fpt(pancake);
+    print_fpt(waffle);
+    
+    // Test basic fixed-point arithmetic
+    fpt chunkySum = fadd(pancake, waffle);
+    fpt skinnySub = fsub(pancake, waffle);
+    fpt chonkyProduct = fmul(pancake, waffle);
+    fpt tinySlice = fdiv(pancake, waffle);
+    
+    print_fpt(chunkySum);      // Should be ~15
+    print_fpt(skinnySub);     // Should be ~5
+    print_fpt(chonkyProduct);     // Should be ~50
+    print_fpt(tinySlice); // Should be ~2
+    
+    // Test fixed-point comparison
+    if (fless(pancake, waffle)) {
+        print_int(1);    // Not expected to print
+    } else {
+        print_int(0);    // Expected to print 0
+    }
+    
+    if (fless(waffle, pancake)) {
+        print_int(1);    // Expected to print 1
+    } else {
+        print_int(0);    // Not expected to print
+    }
+    
+    // Test double-precision operations
+    dub bigBoi = itod(10);
+    dub smolBoi = itod(5);
+    
+    print_dub(bigBoi);
+    print_dub(smolBoi);
+    
+    // Test basic double-precision arithmetic
+    dub megaChonk = dadd(bigBoi, smolBoi);
+    dub skeletor = dsub(bigBoi, smolBoi);
+    dub absoluteUnit = dmul(bigBoi, smolBoi);
+    dub crumb = ddiv(bigBoi, smolBoi);
+    
+    print_dub(megaChonk);      // Should be ~15
+    print_dub(skeletor);     // Should be ~5
+    print_dub(absoluteUnit);     // Should be ~50
+    print_dub(crumb); // Should be ~2
+    
+    // Test double-precision comparison
+    if (dless(bigBoi, smolBoi)) {
+        print_int(1);    // Not expected to print
+    } else {
+        print_int(0);    // Expected to print 0
+    }
+    
+    if (dless(smolBoi, bigBoi)) {
+        print_int(1);    // Expected to print 1
+    } else {
+        print_int(0);    // Not expected to print
+    }
+    
+    // Test conversions between types
+    int boringNumber = ftoi(pancake);
+    int plainJane = dtoi(bigBoi);
+    
+    print_int(boringNumber);    // Should be 10
+    print_int(plainJane);    // Should be 10
+    print_hex(boringNumber);    // Print hexadecimal representation
+    
+    // Test more complex expressions
+    fpt mathSpaghetti = fadd(fmul(pancake, waffle), fsub(pancake, waffle));
+    print_fpt(mathSpaghetti);  // Should be ~55 (10*5 + (10-5))
+    
+    dub brainMelter = dadd(dmul(bigBoi, smolBoi), dsub(bigBoi, smolBoi));
+    print_dub(brainMelter);  // Should be ~55 (10*5 + (10-5))
+    
+    return 0;
+}

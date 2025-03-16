@@ -1,0 +1,29 @@
+//test memerror
+// outrageously return 0
+
+struct abc {
+    int a;
+    bool b;
+    struct y* c;
+};
+
+struct x {
+    int[] x;
+    struct abc abc;
+};
+
+struct y {
+    struct x* y;
+};
+
+struct z {
+    struct y z;
+};
+
+int main() {
+    struct z* z = alloc(struct z);
+    struct z* z1 = alloc(struct z);
+    return z->z.y->x[
+        z1->z.y->abc.c->y->abc.a
+    ];
+}

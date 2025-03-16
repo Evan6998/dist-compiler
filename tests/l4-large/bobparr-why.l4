@@ -1,0 +1,55 @@
+//test typecheck
+
+// All of these should typecheck
+
+typedef int x;
+
+int ohno (struct point* a) {
+    int *four = alloc(int);
+    *four = 4;
+    bool *untrue = NULL;
+    return 8;
+}
+
+struct point;
+
+struct nothing {};
+
+struct how {
+    struct what b;
+};
+
+struct point;
+
+struct point {
+    x x;
+    int y;
+};
+
+int alloc_zero() {
+    struct nothing *d = alloc(struct nothing);
+    assert(d != NULL);
+    return 0;
+}
+
+void arrays() {
+    int[] arr = alloc_array(int, 3);
+    arr[1] = ~arr[0];
+}
+
+int main() {
+    alloc_zero();
+    struct point *p = alloc(struct point);
+    int*[] a = alloc_array(int*, 0);
+    int[]* b = alloc(int[]);
+    x * z;
+    int point = 3;
+    z = alloc(x);
+    *z = 4;
+    x ** y = alloc(x*);
+    *y = alloc(x);
+    **y = 2;
+    **y = **y * **y;
+    (p)->x = 1;
+    return **y + *z + point + ohno(p);
+}

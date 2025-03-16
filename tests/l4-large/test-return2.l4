@@ -1,0 +1,12 @@
+//test return 1738
+
+int main() {
+    int* x = alloc(int);
+    *x = 21;
+    bool* y = alloc(bool);
+    *y = true;
+    if (*y) {
+        *x = 1738;
+    }
+    return *x;
+}

@@ -1,0 +1,12 @@
+//test return 2
+
+typedef int foo_t;
+
+int main() {
+    int foo = 1;
+    int bar = 2;
+    int prod = foo * bar;
+
+    foo_t * bar_p = alloc(int);
+    return prod;
+}

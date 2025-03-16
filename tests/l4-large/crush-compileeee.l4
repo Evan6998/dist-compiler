@@ -1,0 +1,15 @@
+//test compile 
+
+struct Struct5 {
+    int value;
+};
+
+int main() {
+    struct Struct5 *e;
+
+    while (true) {
+        e = alloc(struct Struct5);
+    }
+
+    return 0;
+}

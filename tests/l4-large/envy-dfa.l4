@@ -1,0 +1,34 @@
+//test return 1707981152
+
+int delta(int[][] dfa, int q, int x) {
+    if (x == 0)
+        return q;
+    else
+        return dfa[delta(dfa, q, x >> 1)][x & 1];
+}
+
+bool accepts(int[][] dfa, int x) {
+    return delta(dfa, 0, x) == 0;
+}
+
+int main() {
+    int[][] dfa = alloc_array(int[], 13);
+    for (int i = 0; i < 13; i++) {
+        dfa[i] = alloc_array(int, 2);
+        dfa[i][0] = 2*i % 13;
+        dfa[i][1] = (2*i + 1) % 13;
+    }
+
+    int total = 0;
+    for (int x = 0; x < 13000000; x++) {
+        if (x % 13 == 0) {
+            assert(accepts(dfa, x));
+            total += x;
+        }
+        else {
+            assert(!accepts(dfa, x));
+        }
+    }
+
+    return total;
+}

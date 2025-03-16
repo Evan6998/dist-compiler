@@ -1,0 +1,20 @@
+//test compile
+
+struct dub {
+  struct dub* os_ver;
+  int cost;
+  bool good;
+};
+
+int main() {
+	struct dub* linux = alloc(struct dub);
+	linux->cost = 0;
+	linux->os_ver = itod(6);
+	linux->good = true;
+	struct dub* osx = alloc(struct dub);
+	osx->good = false;
+	osx->os_ver = itod(15);
+	osx->cost = 1500;
+	dadd(linux, dmul(osx, linux));
+	return 1;	
+}

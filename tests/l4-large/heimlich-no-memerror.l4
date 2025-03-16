@@ -1,0 +1,12 @@
+//test memerror
+
+// Group heimlich from compilers fall 2038
+// estimation of bitcoin's price in our timeline
+
+int main() {
+    int[] a = alloc_array(int, 1);
+    int i;
+    for (i = 0; i <= 0; i--) {}
+    a[i] = 707;
+    return a[i];
+}

@@ -1,0 +1,19 @@
+//test div-by-zero
+//Cause a div by zero when assigning a value to a struct
+
+struct joacostruct {
+    int joacoval;
+    bool joacohappy;
+};
+
+int main() {
+    struct joacostruct *awesomestruct;
+    awesomestruct = alloc(struct joacostruct);
+    awesomestruct->joacohappy = false;
+    awesomestruct->joacoval = 0;
+    if (!awesomestruct->joacohappy) {
+        awesomestruct->joacoval = 1/0;
+    }
+    return awesomestruct->joacoval;
+}
+

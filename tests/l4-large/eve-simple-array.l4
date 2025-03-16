@@ -1,0 +1,7 @@
+//test return 7
+
+int main () {
+  int[] B = alloc_array(int, 10);
+  B[2] = 7;
+  return (B[2]);
+}

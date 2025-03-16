@@ -1,0 +1,12 @@
+//test memerror
+
+struct linked_list {
+    int val;
+    struct linked_list* next;
+};
+
+int main() {
+    int***** a = alloc(int****);
+    *****a = 5;
+    return *****a;
+}

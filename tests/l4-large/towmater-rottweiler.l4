@@ -1,0 +1,16 @@
+//test memerror
+
+/* struct types may be referred to without having been previously declared if their size
+   info is not needed */
+
+int main() {
+    struct s* meow;
+    int x = 7 - 2;
+    int[] woof = alloc_array(int, x);
+
+    for (int i = 0; i < 10; i++) {
+        woof[i] = 3;
+    }
+
+    return 0;
+}

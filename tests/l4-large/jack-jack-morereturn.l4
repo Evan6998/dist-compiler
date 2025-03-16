@@ -1,0 +1,19 @@
+//test return 4
+
+struct human {
+    int name;
+    int limbs;
+    int heads;
+};
+
+int main()
+{
+    struct human *David = alloc(struct human);
+    David->heads = 1;
+    David->limbs = 4;
+    int total = David->name + David->limbs;
+    David->name = 1;
+    int Tommy = total;
+    Tommy *= David->name;
+    return Tommy;
+}

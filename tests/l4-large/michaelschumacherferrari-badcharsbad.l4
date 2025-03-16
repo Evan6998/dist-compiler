@@ -1,0 +1,32 @@
+//test div-by-zero
+
+/*
+https://en.wikipedia.org/wiki/Character_(computing)
+Because chars are for losers...
+- Tanisha Saxena <tsaxena@> 09:24:53pm, March 10th 2025
+- Jack Wu <jackwu@>
+*/
+
+struct wannabe_int {
+    int wannabe_int;
+};
+
+struct wannabe_int* hwhy(struct wannabe_int* not_a_char) {
+    if((*not_a_char).wannabe_int == 0) {
+        int err = 5 / (*not_a_char).wannabe_int;
+        return not_a_char;
+    }
+    else {
+        (*not_a_char).wannabe_int = (*not_a_char).wannabe_int - 1;
+        return not_a_char;
+    }
+}
+
+int main() {
+    struct wannabe_int* not_a_char = alloc(struct wannabe_int);
+    not_a_char->wannabe_int = 10;
+    while(not_a_char != NULL) {
+        not_a_char = hwhy(not_a_char);
+    }
+    return 0;
+}

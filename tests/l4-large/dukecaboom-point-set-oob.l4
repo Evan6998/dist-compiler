@@ -1,0 +1,58 @@
+//test memerror
+
+struct point
+{
+    int x;
+    int y;
+};
+
+struct point_set
+{
+    struct point*[] points;
+    int num_points;
+};
+
+struct point *get_point(struct point_set *points, int idx) {
+    return points->points[idx];             // Out-of-bounds here
+}
+
+struct point_set *create_point_set(int num_points) {
+    struct point_set *points = alloc(struct point_set);
+    points->points = alloc_array(struct point*, num_points);
+    points->num_points = num_points;
+
+    return points;
+}
+
+void add_point(struct point_set *points, int idx, int x, int y) {
+    if (0 <= idx && idx < points->num_points) {
+        points->points[idx] = alloc(struct point);
+        points->points[idx]->x = x;
+        points->points[idx]->y = y;
+    }
+}
+
+int main()
+{
+    struct point_set *points;
+    points = create_point_set(10);
+    add_point(points, 0, 5, 22);
+    add_point(points, 1, -2, -35);
+    add_point(points, 2, 25, 85);
+    add_point(points, 3, 446, 392);
+    add_point(points, 4, -133, -82);
+    add_point(points, 5, -333, -595);
+    add_point(points, 6, -95, 24414);
+    add_point(points, 7, -21133333, 5155);
+    add_point(points, 8, 4, 0);
+    add_point(points, 9, 898, 141);
+
+    int count = 0;
+    for (int i = 0; i < points->num_points + 1; i++) {
+        if (get_point(points, i)->x >= 0) {
+            count += 1;
+        }
+    }
+
+    return count;
+}

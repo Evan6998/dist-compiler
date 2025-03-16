@@ -1,0 +1,25 @@
+//test abort
+
+// struct declarations are not semantically meaningful
+// field names occupy their own namespace
+
+struct meow;
+struct meow;
+struct meow;
+
+struct meow {
+    int nya;
+};
+
+struct meow;
+struct meow;
+struct meow;
+
+typedef struct meow * nya;
+
+int main () {
+    nya cat = alloc(struct meow);
+    cat->nya = 3;
+    assert(cat->nya == 4);
+    return 0;
+}

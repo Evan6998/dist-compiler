@@ -1,0 +1,10 @@
+//test memerror
+
+struct dub {
+    dub dub;
+};
+
+int main() {
+    dub d = alloc(struct dub);
+    return dtoi(d->dub->dub->dub->dub->dub->dub->dub);
+}

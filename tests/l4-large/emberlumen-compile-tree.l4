@@ -1,0 +1,29 @@
+//test compile
+
+struct node {
+  int node;  // seperate name space
+  struct node* lc;
+  struct node* rc;
+};
+
+typedef struct node node;
+
+node* get_node() {
+  node* n = alloc(node);
+  (*n).node = 0;
+  n->lc = NULL;
+  node* rc = n->rc;
+  rc = NULL;  // Not effective to `n`, but syntactically correct
+  return n;
+}
+
+int main() {
+  node*[] tree_roots = alloc_array(node*, 5);
+  int*[] value_ptrs = alloc_array(int*, 5);
+  for (int i = 0; i < 5; i++) {
+    tree_roots[i] = get_node();
+    *value_ptrs[i] = tree_roots[i]->node;  // uinitialized
+  }
+  return 0;
+}
+

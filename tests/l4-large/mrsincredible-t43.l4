@@ -1,0 +1,9 @@
+//test abort
+int main() {
+    int[] arr = alloc_array(int, 2);
+    arr[0] = 15411;
+    arr[1] = 15410;
+    
+    assert(arr[0] - arr[1] > 1000);
+    return 96024;
+}

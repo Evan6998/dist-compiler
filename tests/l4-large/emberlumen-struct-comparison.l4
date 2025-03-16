@@ -1,0 +1,35 @@
+//test return 0
+
+struct mys;
+
+struct mys {
+  int a;
+  bool b;
+  struct mys* s;
+};
+
+typedef struct mys mys;
+
+bool compare(struct mys* p1, mys* p2) {
+  if (p1->a == p2->a && p1->b == p2->b) {
+    return true;
+  } else {
+    return false;
+  }
+}
+
+int main() {
+  mys* p1 = alloc(mys);
+  p1->a = 1;
+  p1->b = true;
+  struct mys* p2 = alloc(struct mys);
+  p2->a = 0;
+  p2->b = false;
+  if (p1 == p2) {
+    return 1;
+  }
+  if (compare(p1, p2)) {
+    return 2;
+  }
+  return 0;
+}

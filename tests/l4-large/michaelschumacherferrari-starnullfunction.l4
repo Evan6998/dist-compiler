@@ -1,0 +1,17 @@
+//test error
+//c0 spec says that explicit *NULL should fail to typecheck
+// "The one exception to this rule is code of the form *NULL which could be used at an arbitrary type t. In order to avoid this typical ambiguity, it is an error to write *NULL in programs"
+// https://c0.cs.cmu.edu/docs/c0-reference.pdf
+
+/*
+- Tanisha Saxena <tsaxena@> 
+- Jack Wu <jackwu@> 09:26pm, March 10th 2025
+*/
+
+int ambiguous (int* pointer, int value) {
+    return 15411;
+}
+
+int main() {
+    return ambiguous (NULL, *NULL);
+}

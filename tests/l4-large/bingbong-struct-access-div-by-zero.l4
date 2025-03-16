@@ -1,0 +1,13 @@
+//test div-by-zero
+struct my_struct {
+    int a;
+    int b;
+};
+int main() {
+    struct my_struct* S = alloc(struct my_struct);
+    S->a = 1;
+    S->b = 1;
+    S->b -= 1;
+    return S->a / S->b;
+}
+
