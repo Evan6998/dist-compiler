@@ -108,10 +108,6 @@ uint64_t time_run();
 // This is _higher_ than the normal runtime's.
 #define stack_limit (8838608 * 4)
 
-_Alignas(16) char fake_stack[stack_limit];
-const char *fake_stack_top = fake_stack + stack_limit - 8;
-bool use_fake_stack = false;
-
 // Main routine
 int main(int argc, char *argv[]) {
   char c;
@@ -122,7 +118,10 @@ int main(int argc, char *argv[]) {
 
   // Set stack limit.
   struct rlimit rlimit = { .rlim_cur = stack_limit, .rlim_max = stack_limit };
-  use_fake_stack = setrlimit(RLIMIT_STACK, &rlimit) < 0;
+  if (setrlimit(RLIMIT_STACK, &rlimit) < 0) {
+    printf("ERROR: rlimit failed in bench.c/main\n");
+    exit(1);
+  }
 
   /* Initialization */
 
@@ -269,20 +268,6 @@ int length(void **A) {
   return *(int*)B;
 }
 
-extern void _c0_run_with_stack(void* data, int param, const void *stack_top);
-__asm__(R"(
-.global _c0_run_with_stack
-.type _c0_run_with_stack, @function
-
-_c0_run_with_stack:
-  mov %rsp, %rax
-  mov %rdx, %rsp
-  push %rax
-  call _c0_run
-  pop %rsp
-  ret
-)");
-
 /*
  * time_run - Time a benchmark
  */
@@ -293,13 +278,7 @@ uint64_t time_run(void* data, int param) {
   /* no input, so no need to rewind */
   /* rewind(stdin); */
   start_counter();
-
-  // run the benchmark, using fake stack if stack setrlimit failed earlier
-  if (use_fake_stack)
-    _c0_run_with_stack(data, param, fake_stack_top);
-  else
-    _c0_run(data, param);
-
+  _c0_run(data, param);
   cycles = get_counter();
   if (debug_level >= 2) fprintf(stderr, "%" PRIu64 " cycles\n", cycles);
   return cycles;
