@@ -351,11 +351,13 @@ int *foo(int *p) {
     return p;
 }
 
-// this exposes a potential bug
 int copy() {
     int *p = alloc(int);
     *p += 1;
-    *p += *foo(p) * *foo(p);
+    // explicitly order this so that gcc's order of evaluation doesn't
+    // mess it up
+    int temp = *foo(p) * *foo(p);
+    *p += temp;
     return *p;
 }
 
