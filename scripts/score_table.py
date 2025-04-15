@@ -8,12 +8,12 @@ import sys, json
 #
 # You can do:
 #
-# ../timecompiler --autograde | tee /dev/tty | tail -n 1 | python3 ../score_table.py
+# ../timecompiler --autograde | tee /dev/tty | tail -n 1 | python3 ../scripts/score_table.py
 #
 # OR
 #
 # ../timecompiler --autograde | tail -n 1 > res.txt
-# python3 ../score_table.py res.txt
+# python3 ../scripts/score_table.py res.txt
 #
 # Note that the runtime of the benchmarks on your local computer may be different
 # from the results Notolab gets from running your compiler on an AWS instance.
