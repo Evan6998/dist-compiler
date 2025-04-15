@@ -6,6 +6,7 @@ struct data {
   int result;
 };
 
+int _c0_fib3(int n);
 
 int _c0_fib(int n, int* p){
     if (n == 0 || n == 1){
